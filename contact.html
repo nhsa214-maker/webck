@@ -3,195 +3,331 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Xanh. - Đăng ký &amp; Liên hệ</title>
+  <title>Xanh. — Đăng ký &amp; Liên hệ</title>
+  <meta name="description" content="Đăng ký tham gia tình nguyện viên thu gom rác thải nhựa cùng Xanh hoặc tra cứu địa điểm, giờ nhận nhựa tái chế tại TP.HCM." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,500..600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" />
+  <link rel="stylesheet" href="css/style.css?v=12" />
+  <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
 
-  <header>
-    <a href="index.html">X</a>
+  <header id="site-header" class="site-header">
+    <div class="container-x header-inner">
+      <a href="index.html" class="brand" aria-label="Trang chủ Xanh.">X</a>
 
-    <nav aria-label="Menu chính">
-      <ul>
-        <li><a href="index.html">Trang chủ</a></li>
-        <li><a href="about.html">Về chúng tôi</a></li>
-        <li><a href="detail.html">Chiến dịch</a></li>
-        <li><a href="achievements.html">Thành tựu</a></li>
-        <li><a href="contact.html">Đăng ký &amp; Liên hệ</a></li>
-      </ul>
-    </nav>
-  </header>
-
-  <main class="registration">
-    <div class="registration-layout">
-      <section class="contact-info" aria-labelledby="tieu-de-lien-he">
-        <h1 id="tieu-de-lien-he">Chung tay cùng Xanh</h1>
-        <p>Chọn một buổi thu gom phù hợp với lịch của bạn. Bạn có thể tham gia một mình hoặc rủ thêm bạn bè, người thân.</p>
-        <a href="detail.html">Xem lịch và yêu cầu về độ tuổi</a>
-        <p>Liên hệ với Xanh</p>
-        <address class="contact-links">
-          Hotline <a href="tel:0346563">034 6563</a><br />
-          Email <a href="mailto:xanh@social.com">xanh@social.com</a>
-        </address>
-      </section>
-
-      <section class="registration-panel" id="dang-ky" aria-labelledby="tieu-de-dang-ky">
-        <h2 id="tieu-de-dang-ky">Đăng ký tham gia</h2>
-        <p id="huong-dan">Vui lòng điền các mục có dấu *.</p>
-        <form class="registration-form" action="contact.html#ban-do" method="get"
-              aria-describedby="huong-dan">
-          <p class="form-field">
-            <label for="ho-ten">Họ và tên *</label><br />
-            <input type="text" id="ho-ten" name="ho-ten" autocomplete="name" required
-                   maxlength="80" pattern=".*\S.*" title="Vui lòng nhập họ và tên." />
-          </p>
-
-          <p class="form-field">
-            <label for="dien-thoai">Số điện thoại *</label><br />
-            <input type="tel" id="dien-thoai" name="dien-thoai" autocomplete="tel" inputmode="tel" required
-                   pattern="0[0-9]{9}" title="Nhập 10 chữ số liền nhau, bắt đầu bằng số 0."
-                   aria-describedby="goi-y-dien-thoai" />
-            <small id="goi-y-dien-thoai">Nhập 10 chữ số liền nhau, bắt đầu bằng số 0.</small>
-          </p>
-
-          <p class="form-field">
-            <label for="email">Email (không bắt buộc)</label><br />
-            <input type="email" id="email" name="email" autocomplete="email" maxlength="100" />
-          </p>
-
-          <p class="form-field">
-            <label for="chien-dich">Chiến dịch *</label><br />
-            <select id="chien-dich" name="chien-dich" required>
-              <option value="">Chọn một buổi thu gom</option>
-              <option value="song-sai-gon">10/01/2027 – Hồi sinh dòng sông</option>
-              <option value="kenh-nhieu-loc">17/01/2027 – Vì một dòng kênh xanh</option>
-              <option value="bien-can-gio">24/01/2027 – Trả xanh cho biển</option>
-            </select>
-          </p>
-
-          <p class="form-field">
-            <label for="di-cung">Số người đi cùng</label><br />
-            <input type="number" id="di-cung" name="di-cung" value="0"
-                   min="0" max="5" step="1" aria-describedby="goi-y-di-cung" />
-            <small id="goi-y-di-cung">Bạn có thể đăng ký thêm tối đa 5 người. Nếu đi một mình, hãy để số 0.</small>
-          </p>
-
-          <p class="form-field">
-            <label for="ghi-chu">Ghi chú (không bắt buộc)</label><br />
-            <textarea id="ghi-chu" name="ghi-chu" rows="3" cols="25" maxlength="300"
-                      placeholder="Bạn cần hỗ trợ gì khi tham gia?"></textarea>
-          </p>
-
-          <div class="form-consent">
-            <input type="checkbox" id="dong-y" name="dong-y" required />
-            <label for="dong-y">Tôi đã đọc yêu cầu về độ tuổi và đồng ý làm theo hướng dẫn của ban tổ chức. *</label>
-          </div>
-
-          <button type="submit">Đăng ký ngay</button>
-        </form>
-      </section>
-    </div>
-
-    <section class="meeting-points" id="ban-do" tabindex="-1" aria-labelledby="tieu-de-ban-do">
-      <h2 id="tieu-de-ban-do">Điểm hẹn và giờ nhận nhựa</h2>
-      <p>Bạn có thể mang nhựa đến điểm thu gom mà không cần đăng ký tình nguyện.</p>
-      <nav class="location-nav" aria-label="Chọn bản đồ theo địa điểm">
+      <nav aria-label="Menu chính" class="desktop-nav">
         <ul>
-          <li><a href="#ben-bach-dang">Sông Sài Gòn – Bến Bạch Đằng</a></li>
-          <li><a href="#cau-kieu">Kênh Nhiêu Lộc – Cầu Kiệu</a></li>
-          <li><a href="#bai-bien-30-4">Cần Giờ – Bãi biển 30/4</a></li>
+          <li><a href="index.html" class="nav-link">Trang chủ</a></li>
+          <li><a href="about.html" class="nav-link">Về chúng tôi</a></li>
+          <li><a href="detail.html" class="nav-link">Chiến dịch</a></li>
+          <li><a href="achievements.html" class="nav-link">Thành tựu</a></li>
+          <li><a href="contact.html" class="nav-link" aria-current="page">Đăng ký &amp; Liên hệ</a></li>
         </ul>
       </nav>
-      <details class="plastic-guide">
-        <summary>Mỗi điểm nhận những loại nhựa nào?</summary>
+
+      <div class="header-actions">
+        <a href="#dang-ky" class="btn-primary hide-xs">Đăng ký ngay</a>
+        <button id="menu-toggle" type="button" class="menu-toggle" aria-label="Mở menu" aria-expanded="false" aria-controls="mobile-menu">
+          <svg data-icon-open viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
+          <svg data-icon-close viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.75" hidden aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" hidden class="mobile-menu">
+      <nav aria-label="Điều hướng di động" class="container-x mobile-nav-inner">
         <ul>
-          <li>Cả ba điểm đều nhận chai nước PET đã rửa sạch.</li>
-          <li>Mang nắp chai đã tách riêng đến <a href="#ben-bach-dang">Bến Bạch Đằng</a>.</li>
-          <li>Mang chai nhựa HDPE đã rửa sạch đến <a href="#cau-kieu">cầu Kiệu</a>.</li>
-          <li>Mang hộp thực phẩm bằng nhựa PP đã làm sạch đến <a href="#bai-bien-30-4">bãi biển 30/4</a>.</li>
+          <li><a href="index.html" class="mobile-link">Trang chủ</a></li>
+          <li><a href="about.html" class="mobile-link">Về chúng tôi</a></li>
+          <li><a href="detail.html" class="mobile-link">Chiến dịch</a></li>
+          <li><a href="achievements.html" class="mobile-link">Thành tựu</a></li>
+          <li><a href="contact.html" class="mobile-link" aria-current="page">Đăng ký &amp; Liên hệ</a></li>
         </ul>
-      </details>
+        <a href="#dang-ky" class="btn-primary w-full mt-6">Đăng ký tham gia</a>
+      </nav>
+    </div>
+  </header>
 
-      <article class="location" id="ben-bach-dang" aria-labelledby="ten-ben-bach-dang">
-        <h3 id="ten-ben-bach-dang">Công viên Bến Bạch Đằng · 10/01/2027</h3>
-        <p><a href="detail.html#song-sai-gon">Hồi sinh dòng sông</a>, Sông Sài Gòn</p>
-        <p><strong>Tình nguyện viên</strong>: Tập trung lúc 07:00 tại cột cờ Thủ Ngữ, đường Tôn Đức Thắng.</p>
-        <p><strong>Giờ nhận nhựa</strong>: 07:00–09:00 tại khu vực tập trung.</p>
-        <p><strong>Loại nhựa</strong>: Chai nước PET đã rửa sạch và nắp chai đã tháo rời.</p>
-        <iframe
-          title="Bản đồ khu vực Công viên Bến Bạch Đằng, TP.HCM"
-          src="https://www.google.com/maps?q=C%E1%BB%99t+c%E1%BB%9D+Th%E1%BB%A7+Ng%E1%BB%AF%2C+B%E1%BA%BFn+B%E1%BA%A1ch+%C4%90%E1%BA%B1ng%2C+Th%C3%A0nh+ph%E1%BB%91+H%E1%BB%93+Ch%C3%AD+Minh&amp;hl=vi&amp;z=16&amp;output=embed"
-          width="300" height="260" loading="lazy"
-          referrerpolicy="no-referrer" allowfullscreen>
-        </iframe>
-        <p>
-          <a href="https://www.google.com/maps/search/?api=1&amp;query=C%E1%BB%99t+c%E1%BB%9D+Th%E1%BB%A7+Ng%E1%BB%AF%2C+B%E1%BA%BFn+B%E1%BA%A1ch+%C4%90%E1%BA%B1ng%2C+Th%C3%A0nh+ph%E1%BB%91+H%E1%BB%93+Ch%C3%AD+Minh"
-             target="_blank" rel="noopener noreferrer">Mở Công viên Bến Bạch Đằng trên Google Maps</a>
-        </p>
-      </article>
+  <main id="main" class="registration">
+    <!-- 1. PAGE HERO CĂN GIỮA -->
+    <section class="page-hero">
+      <div class="container-x page-hero-inner reveal">
+        <p class="eyebrow">Đăng ký &amp; Liên hệ · TP. Hồ Chí Minh</p>
+        <h1 id="tieu-de-lien-he" class="page-hero-title">Chung tay <em class="text-accent">cùng Xanh.</em></h1>
+        <p class="page-hero-desc">Chọn một buổi thu gom phù hợp với lịch của bạn. Bạn có thể tham gia một mình hoặc rủ thêm bạn bè, người thân cùng góp sức làm sạch kênh rạch và bờ biển.</p>
+        <div class="hero-btns justify-center">
+          <a href="#dang-ky" class="btn-primary">Điền phiếu đăng ký</a>
+          <a href="#ban-do" class="btn-outline">Xem điểm nhận nhựa</a>
+        </div>
+      </div>
+    </section>
 
-      <article class="location" id="cau-kieu" aria-labelledby="ten-cau-kieu">
-        <h3 id="ten-cau-kieu">Cầu Kiệu · 17/01/2027</h3>
-        <p><a href="detail.html#kenh-nhieu-loc">Vì một dòng kênh xanh</a>, Kênh Nhiêu Lộc – Thị Nghè</p>
-        <p><strong>Tình nguyện viên</strong>: Tập trung lúc 07:00 trên lối đi bộ dưới chân cầu Kiệu, phía đường Hoàng Sa.</p>
-        <p><strong>Giờ nhận nhựa</strong>: 07:00–09:30 tại khu vực tập trung.</p>
-        <p><strong>Loại nhựa</strong>: Chai nước PET và chai nhựa HDPE đã rửa sạch.</p>
-        <iframe
-          title="Bản đồ khu vực Cầu Kiệu, TP.HCM"
-          src="https://www.google.com/maps?q=C%E1%BA%A7u+Ki%E1%BB%87u%2C+Th%C3%A0nh+ph%E1%BB%91+H%E1%BB%93+Ch%C3%AD+Minh&amp;hl=vi&amp;z=16&amp;output=embed"
-          width="300" height="260" loading="lazy"
-          referrerpolicy="no-referrer" allowfullscreen>
-        </iframe>
-        <p>
-          <a href="https://www.google.com/maps/search/?api=1&amp;query=C%E1%BA%A7u+Ki%E1%BB%87u%2C+Th%C3%A0nh+ph%E1%BB%91+H%E1%BB%93+Ch%C3%AD+Minh"
-             target="_blank" rel="noopener noreferrer">Mở Cầu Kiệu trên Google Maps</a>
-        </p>
-      </article>
+    <!-- 2. KHỐI LIÊN HỆ & BIỂU MẪU ĐĂNG KÝ 2 CỘT -->
+    <section class="section-space pt-0" aria-label="Thông tin liên hệ và biểu mẫu đăng ký">
+      <div class="container-x contact-split">
+        <!-- Cột trái: Thẻ thông tin liên hệ -->
+        <aside class="contact-card reveal">
+          <div>
+            <p class="eyebrow-light">Kết nối trực tiếp</p>
+            <h2 class="contact-card-title">Liên hệ với Xanh</h2>
+            <p class="contact-card-desc">Nếu bạn muốn đăng ký theo nhóm đông người, đề xuất điểm thu gom mới hoặc cần hỗ trợ trước buổi ra quân, hãy nhắn cho nhóm qua các kênh bên dưới.</p>
 
-      <article class="location" id="bai-bien-30-4" aria-labelledby="ten-bai-bien-30-4">
-        <h3 id="ten-bai-bien-30-4">Bãi biển 30/4 · 24/01/2027</h3>
-        <p><a href="detail.html#bien-can-gio">Trả xanh cho biển</a>, Biển Cần Giờ</p>
-        <p><strong>Tình nguyện viên</strong>: Tập trung lúc 06:30 tại lối xuống bãi biển 30/4, phía đường Thạnh Thới.</p>
-        <p><strong>Giờ nhận nhựa</strong>: 06:30–09:30 tại khu vực tập trung.</p>
-        <p><strong>Loại nhựa</strong>: Chai nước PET và hộp thực phẩm bằng nhựa PP đã làm sạch.</p>
-        <iframe
-          title="Bản đồ khu vực Bãi biển 30/4, TP.HCM"
-          src="https://www.google.com/maps?q=B%C3%A3i+bi%E1%BB%83n+30+th%C3%A1ng+4%2C+C%E1%BA%A7n+Gi%E1%BB%9D%2C+Th%C3%A0nh+ph%E1%BB%91+H%E1%BB%93+Ch%C3%AD+Minh&amp;hl=vi&amp;z=16&amp;output=embed"
-          width="300" height="260" loading="lazy"
-          referrerpolicy="no-referrer" allowfullscreen>
-        </iframe>
-        <p>
-          <a href="https://www.google.com/maps/search/?api=1&amp;query=B%C3%A3i+bi%E1%BB%83n+30+th%C3%A1ng+4%2C+C%E1%BA%A7n+Gi%E1%BB%9D%2C+Th%C3%A0nh+ph%E1%BB%91+H%E1%BB%93+Ch%C3%AD+Minh"
-             target="_blank" rel="noopener noreferrer">Mở Bãi biển 30/4 trên Google Maps</a>
-        </p>
-      </article>
-      <a href="#dang-ky">Quay lại biểu mẫu đăng ký</a>
+            <a href="detail.html" class="btn-outline-light mt-6">Xem lịch và yêu cầu độ tuổi &rarr;</a>
+          </div>
+
+          <address class="contact-methods">
+            <div class="contact-method-item">
+              <span class="contact-label">Hotline hỗ trợ</span>
+              <a href="tel:0346563" class="contact-value">034 6563</a>
+            </div>
+            <div class="contact-method-item">
+              <span class="contact-label">Email dự án</span>
+              <a href="mailto:xanh@social.com" class="contact-value">xanh@social.com</a>
+            </div>
+            <div class="contact-method-item">
+              <span class="contact-label">Khu vực hoạt động</span>
+              <span class="contact-value-text">Sông Sài Gòn · Kênh Nhiêu Lộc · Cần Giờ</span>
+            </div>
+          </address>
+        </aside>
+
+        <!-- Cột phải: Biểu mẫu đăng ký -->
+        <section class="registration-panel reveal" id="dang-ky" aria-labelledby="tieu-de-dang-ky">
+          <div class="form-header">
+            <p class="eyebrow">Phiếu tình nguyện viên</p>
+            <h2 id="tieu-de-dang-ky" class="form-title">Đăng ký tham gia</h2>
+            <p id="huong-dan" class="form-subtitle">Vui lòng điền đầy đủ các mục có dấu *.</p>
+          </div>
+
+          <form class="registration-form" action="contact.html#ban-do" method="get" aria-describedby="huong-dan">
+            <div class="form-row-2">
+              <div class="form-field">
+                <label for="ho-ten">Họ và tên *</label>
+                <input type="text" id="ho-ten" name="ho-ten" autocomplete="name" required
+                       maxlength="80" pattern=".*\S.*" placeholder="Nguyễn Văn A"
+                       title="Vui lòng nhập họ và tên." />
+              </div>
+
+              <div class="form-field">
+                <label for="dien-thoai">Số điện thoại *</label>
+                <input type="tel" id="dien-thoai" name="dien-thoai" autocomplete="tel" inputmode="tel" required
+                       pattern="0[0-9]{9}" placeholder="0901234567"
+                       title="Nhập 10 chữ số liền nhau, bắt đầu bằng số 0."
+                       aria-describedby="goi-y-dien-thoai" />
+                <small id="goi-y-dien-thoai" class="field-hint">10 chữ số liền nhau, bắt đầu bằng số 0.</small>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="email">Email (không bắt buộc)</label>
+              <input type="email" id="email" name="email" autocomplete="email" maxlength="100"
+                     placeholder="ban@example.com" />
+            </div>
+
+            <div class="form-row-2">
+              <div class="form-field">
+                <label for="chien-dich">Chiến dịch *</label>
+                <select id="chien-dich" name="chien-dich" required>
+                  <option value="">Chọn một buổi thu gom</option>
+                  <option value="song-sai-gon">10/01/2027 – Hồi sinh dòng sông</option>
+                  <option value="kenh-nhieu-loc">17/01/2027 – Vì một dòng kênh xanh</option>
+                  <option value="bien-can-gio">24/01/2027 – Trả xanh cho biển</option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label for="di-cung">Số người đi cùng</label>
+                <input type="number" id="di-cung" name="di-cung" value="0"
+                       min="0" max="5" step="1" aria-describedby="goi-y-di-cung" />
+                <small id="goi-y-di-cung" class="field-hint">Tối đa 5 người (để 0 nếu đi một mình).</small>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="ghi-chu">Ghi chú (không bắt buộc)</label>
+              <textarea id="ghi-chu" name="ghi-chu" rows="3" maxlength="300"
+                        placeholder="Bạn cần hỗ trợ gì khi tham gia?"></textarea>
+            </div>
+
+            <div class="form-consent">
+              <input type="checkbox" id="dong-y" name="dong-y" required />
+              <label for="dong-y">Tôi đã đọc yêu cầu về độ tuổi và đồng ý làm theo hướng dẫn của ban tổ chức. *</label>
+            </div>
+
+            <button type="submit" class="btn-primary w-full">Đăng ký ngay &rarr;</button>
+          </form>
+        </section>
+      </div>
+    </section>
+
+    <!-- 3. ĐIỂM HẸN VÀ GIỜ NHẬN NHỰA -->
+    <section class="section-cream meeting-points" id="ban-do" tabindex="-1" aria-labelledby="tieu-de-ban-do">
+      <div class="container-x">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">Bản đồ &amp; Phân loại</p>
+            <h2 id="tieu-de-ban-do" class="section-title">Điểm hẹn và giờ nhận nhựa</h2>
+            <p class="meeting-lead">Bạn có thể mang nhựa đã làm sạch đến điểm thu gom mà không cần đăng ký tình nguyện.</p>
+          </div>
+
+          <nav class="location-nav" aria-label="Chọn bản đồ theo địa điểm">
+            <ul>
+              <li><a href="#ben-bach-dang">Sông Sài Gòn – Bến Bạch Đằng</a></li>
+              <li><a href="#cau-kieu">Kênh Nhiêu Lộc – Cầu Kiệu</a></li>
+              <li><a href="#bai-bien-30-4">Cần Giờ – Bãi biển 30/4</a></li>
+            </ul>
+          </nav>
+        </div>
+
+        <details class="plastic-guide reveal">
+          <summary>Mỗi điểm nhận những loại nhựa nào?</summary>
+          <ul class="plastic-list">
+            <li>Cả ba điểm đều nhận <strong>chai nước PET</strong> đã rửa sạch.</li>
+            <li>Mang <strong>nắp chai</strong> đã tách riêng đến <a href="#ben-bach-dang" class="inline-link">Bến Bạch Đằng</a>.</li>
+            <li>Mang <strong>chai nhựa HDPE</strong> đã rửa sạch đến <a href="#cau-kieu" class="inline-link">cầu Kiệu</a>.</li>
+            <li>Mang <strong>hộp thực phẩm bằng nhựa PP</strong> đã làm sạch đến <a href="#bai-bien-30-4" class="inline-link">bãi biển 30/4</a>.</li>
+          </ul>
+        </details>
+
+        <!-- Lưới 3 địa điểm kèm bản đồ -->
+        <div class="location-grid">
+          <!-- Địa điểm 1 -->
+          <article class="location-card reveal" id="ben-bach-dang" aria-labelledby="ten-ben-bach-dang">
+            <div class="location-card-head">
+              <span class="level-badge">10/01/2027</span>
+              <a href="detail.html#song-sai-gon" class="location-campaign-link">Hồi sinh dòng sông &rarr;</a>
+            </div>
+            <h3 id="ten-ben-bach-dang" class="location-title">Công viên Bến Bạch Đằng</h3>
+            <p class="location-area">Khu vực Sông Sài Gòn</p>
+
+            <ul class="location-specs">
+              <li><strong>Tình nguyện viên:</strong> Tập trung lúc 07:00 tại cột cờ Thủ Ngữ, đường Tôn Đức Thắng.</li>
+              <li><strong>Giờ nhận nhựa:</strong> 07:00–09:00 tại khu vực tập trung.</li>
+              <li><strong>Loại nhựa:</strong> Chai nước PET đã rửa sạch và nắp chai đã tháo rời.</li>
+            </ul>
+
+            <iframe
+              title="Bản đồ khu vực Công viên Bến Bạch Đằng, TP.HCM"
+              src="https://www.google.com/maps?q=C%E1%BB%99t+c%E1%BB%9D+Th%E1%BB%A7+Ng%E1%BB%AF%2C+B%E1%BA%BFn+B%E1%BA%A1ch+%C4%90%E1%BA%B1ng%2C+Th%C3%A0nh+ph%E1%BB%91+H%E1%BB%93+Ch%C3%AD+Minh&amp;hl=vi&amp;z=16&amp;output=embed"
+              width="300" height="240" loading="lazy"
+              referrerpolicy="no-referrer" allowfullscreen>
+            </iframe>
+
+            <a class="link-arrow"
+               href="https://www.google.com/maps/search/?api=1&amp;query=C%E1%BB%99t+c%E1%BB%9D+Th%E1%BB%A7+Ng%E1%BB%AF%2C+B%E1%BA%BFn+B%E1%BA%A1ch+%C4%90%E1%BA%B1ng%2C+Th%C3%A0nh+ph%E1%BB%91+H%E1%BB%93+Ch%C3%AD+Minh"
+               target="_blank" rel="noopener noreferrer">Mở Công viên Bến Bạch Đằng trên Google Maps</a>
+          </article>
+
+          <!-- Địa điểm 2 -->
+          <article class="location-card reveal" id="cau-kieu" aria-labelledby="ten-cau-kieu">
+            <div class="location-card-head">
+              <span class="level-badge">17/01/2027</span>
+              <a href="detail.html#kenh-nhieu-loc" class="location-campaign-link">Vì một dòng kênh xanh &rarr;</a>
+            </div>
+            <h3 id="ten-cau-kieu" class="location-title">Cầu Kiệu</h3>
+            <p class="location-area">Khu vực Kênh Nhiêu Lộc – Thị Nghè</p>
+
+            <ul class="location-specs">
+              <li><strong>Tình nguyện viên:</strong> Tập trung lúc 07:00 trên lối đi bộ dưới chân cầu Kiệu, phía đường Hoàng Sa.</li>
+              <li><strong>Giờ nhận nhựa:</strong> 07:00–09:30 tại khu vực tập trung.</li>
+              <li><strong>Loại nhựa:</strong> Chai nước PET và chai nhựa HDPE đã rửa sạch.</li>
+            </ul>
+
+            <iframe
+              title="Bản đồ khu vực Cầu Kiệu, TP.HCM"
+              src="https://www.google.com/maps?q=C%E1%BA%A7u+Ki%E1%BB%87u%2C+Th%C3%A0nh+ph%E1%BB%91+H%E1%BB%93+Ch%C3%AD+Minh&amp;hl=vi&amp;z=16&amp;output=embed"
+              width="300" height="240" loading="lazy"
+              referrerpolicy="no-referrer" allowfullscreen>
+            </iframe>
+
+            <a class="link-arrow"
+               href="https://www.google.com/maps/search/?api=1&amp;query=C%E1%BA%A7u+Ki%E1%BB%87u%2C+Th%C3%A0nh+ph%E1%BB%91+H%E1%BB%93+Ch%C3%AD+Minh"
+               target="_blank" rel="noopener noreferrer">Mở Cầu Kiệu trên Google Maps</a>
+          </article>
+
+          <!-- Địa điểm 3 -->
+          <article class="location-card reveal" id="bai-bien-30-4" aria-labelledby="ten-bai-bien-30-4">
+            <div class="location-card-head">
+              <span class="level-badge">24/01/2027</span>
+              <a href="detail.html#bien-can-gio" class="location-campaign-link">Trả xanh cho biển &rarr;</a>
+            </div>
+            <h3 id="ten-bai-bien-30-4" class="location-title">Bãi biển 30/4</h3>
+            <p class="location-area">Khu vực Biển Cần Giờ</p>
+
+            <ul class="location-specs">
+              <li><strong>Tình nguyện viên:</strong> Tập trung lúc 06:30 tại lối xuống bãi biển 30/4, phía đường Thạnh Thới.</li>
+              <li><strong>Giờ nhận nhựa:</strong> 06:30–09:30 tại khu vực tập trung.</li>
+              <li><strong>Loại nhựa:</strong> Chai nước PET và hộp thực phẩm bằng nhựa PP đã làm sạch.</li>
+            </ul>
+
+            <iframe
+              title="Bản đồ khu vực Bãi biển 30/4, TP.HCM"
+              src="https://www.google.com/maps?q=B%C3%A3i+bi%E1%BB%83n+30+th%C3%A1ng+4%2C+C%E1%BA%A7n+Gi%E1%BB%9D%2C+Th%C3%A0nh+ph%E1%BB%91+H%E1%BB%93+Ch%C3%AD+Minh&amp;hl=vi&amp;z=16&amp;output=embed"
+              width="300" height="240" loading="lazy"
+              referrerpolicy="no-referrer" allowfullscreen>
+            </iframe>
+
+            <a class="link-arrow"
+               href="https://www.google.com/maps/search/?api=1&amp;query=B%C3%A3i+bi%E1%BB%83n+30+th%C3%A1ng+4%2C+C%E1%BA%A7n+Gi%E1%BB%9D%2C+Th%C3%A0nh+ph%E1%BB%91+H%E1%BB%93+Ch%C3%AD+Minh"
+               target="_blank" rel="noopener noreferrer">Mở Bãi biển 30/4 trên Google Maps</a>
+          </article>
+        </div>
+
+        <div class="back-form-bar reveal">
+          <a href="#dang-ky" class="btn-outline">&uarr; Quay lại biểu mẫu đăng ký</a>
+        </div>
+      </div>
     </section>
   </main>
 
-  <footer>
-    <div>
-      <a href="index.html">Xanh</a>
+  <footer class="site-footer">
+    <div class="container-x footer-grid">
+      <div>
+        <a href="index.html" class="footer-brand" aria-label="Trang chủ Xanh.">Xanh.</a>
+        <p class="footer-about">Dự án cộng đồng thu gom rác thải nhựa, làm sạch kênh rạch và lan tỏa thói quen sống xanh tại TP. Hồ Chí Minh.</p>
+        <p class="mt-4"><span class="open-badge"><span class="open-dot" aria-hidden="true"></span><span>Ra quân định kỳ cuối tuần</span></span></p>
+      </div>
+
+      <nav aria-label="Điều hướng chân trang">
+        <h2 class="footer-heading">Khám phá</h2>
+        <ul class="footer-list">
+          <li><a href="about.html" class="footer-link">Giới Thiệu</a></li>
+          <li><a href="detail.html" class="footer-link">Chiến Dịch</a></li>
+          <li><a href="achievements.html" class="footer-link">Thành Tựu</a></li>
+          <li><a href="contact.html" class="footer-link">Đăng ký &amp; Liên hệ</a></li>
+        </ul>
+      </nav>
+
+      <div>
+        <h2 class="footer-heading">Liên hệ Xanh qua</h2>
+        <address class="footer-address">
+          <p>TP. Hồ Chí Minh, Việt Nam</p>
+          <p>Hotline: <a href="tel:0346563" class="footer-link">034 6563</a></p>
+          <p>Email: <a href="mailto:xanh@social.com" class="footer-link">xanh@social.com</a></p>
+        </address>
+      </div>
+
+      <div>
+        <h2 class="footer-heading">Tham gia nhanh</h2>
+        <p class="footer-about">Đăng ký nhận thông tin đợt ra quân tiếp theo hoặc tìm điểm thu gom rác nhựa gần khu vực bạn sống.</p>
+        <a href="#dang-ky" class="btn-light mt-4">Đăng ký ngay &rarr;</a>
+      </div>
     </div>
 
-    <div>
-      <p><strong>XANH</strong></p>
-      <ul>
-        <li><a href="about.html">Giới Thiệu</a></li>
-        <li><a href="detail.html">Chiến Dịch</a></li>
-        <li><a href="achievements.html">Thành Tựu</a></li>
-      </ul>
-    </div>
-
-    <div>
-      <p><strong>LIÊN HỆ XANH QUA</strong></p>
-      <p>Hotline: <a href="tel:0346563">034 6563</a></p>
-      <p>Email: <a href="mailto:xanh@social.com">xanh@social.com</a></p>
+    <div class="footer-bottom">
+      <div class="container-x footer-bottom-inner">
+        <p>&copy; 2026 Xanh. All Rights Reserved.</p>
+        <ul class="footer-socials">
+          <li><a href="detail.html" class="footer-link">Chiến dịch</a></li>
+          <li><a href="achievements.html" class="footer-link">Thành tựu</a></li>
+          <li><a href="contact.html" class="footer-link">Liên hệ</a></li>
+        </ul>
+      </div>
     </div>
   </footer>
-    <script src="js/main.js"></script>
 
+  <script src="js/main.js?v=12"></script>
 </body>
 </html>

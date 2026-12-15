@@ -3,83 +3,185 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Xanh. - Thành tựu</title>
+  <title>Xanh. — Thành tựu</title>
+  <meta name="description" content="Hơn 10 tấn rác thải kênh rạch tại TP.HCM đã được lọc thải qua các buổi thu gom cuối tuần của cộng đồng Xanh." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/style.css?v=4" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,500..600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" />
+  <link rel="stylesheet" href="css/style.css?v=11" />
+  <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
 
-  <header>
-    <a href="index.html">X</a>
+  <header id="site-header" class="site-header">
+    <div class="container-x header-inner">
+      <a href="index.html" class="brand" aria-label="Trang chủ Xanh.">X</a>
 
-    <nav aria-label="Menu chính">
-      <ul>
-        <li><a href="index.html">Trang chủ</a></li>
-        <li><a href="about.html">Về chúng tôi</a></li>
-        <li><a href="detail.html">Chiến dịch</a></li>
-        <li><a href="achievements.html">Thành tựu</a></li>
-        <li><a href="contact.html">Đăng ký &amp; Liên hệ</a></li>
-      </ul>
-    </nav>
+      <nav aria-label="Menu chính" class="desktop-nav">
+        <ul>
+          <li><a href="index.html" class="nav-link">Trang chủ</a></li>
+          <li><a href="about.html" class="nav-link">Về chúng tôi</a></li>
+          <li><a href="detail.html" class="nav-link">Chiến dịch</a></li>
+          <li><a href="achievements.html" class="nav-link" aria-current="page">Thành tựu</a></li>
+          <li><a href="contact.html" class="nav-link">Đăng ký &amp; Liên hệ</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="contact.html" class="btn-primary hide-xs">Đăng ký ngay</a>
+        <button id="menu-toggle" type="button" class="menu-toggle" aria-label="Mở menu" aria-expanded="false" aria-controls="mobile-menu">
+          <svg data-icon-open viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
+          <svg data-icon-close viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.75" hidden aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" hidden class="mobile-menu">
+      <nav aria-label="Điều hướng di động" class="container-x mobile-nav-inner">
+        <ul>
+          <li><a href="index.html" class="mobile-link">Trang chủ</a></li>
+          <li><a href="about.html" class="mobile-link">Về chúng tôi</a></li>
+          <li><a href="detail.html" class="mobile-link">Chiến dịch</a></li>
+          <li><a href="achievements.html" class="mobile-link" aria-current="page">Thành tựu</a></li>
+          <li><a href="contact.html" class="mobile-link">Đăng ký &amp; Liên hệ</a></li>
+        </ul>
+        <a href="contact.html" class="btn-primary w-full mt-6">Đăng ký tham gia</a>
+      </nav>
+    </div>
   </header>
 
-  <main>
-    <section class="ach">
-      <div class="wrap">
-        <h1>Hơn 10 tấn rác thải kênh rạch tại TP.HCM đã được lọc thải</h1>
-        
-        <div class="two">
-          <img class="photo" src="images/don-rac-1.jpg" alt="Tình nguyện viên dọn rác">
-          <img class="photo" src="images/don-rac-2.jpg" alt="Tình nguyện viên dọn rác">
+  <main id="main">
+    <!-- 1. PAGE HERO CĂN GIỮA GIỐNG REF -->
+    <section class="page-hero">
+      <div class="container-x page-hero-inner reveal">
+        <p class="eyebrow">Thành tựu thực tế · TP. Hồ Chí Minh</p>
+        <h1 class="page-hero-title">Hơn 10 tấn rác thải kênh rạch tại TP.HCM <em class="text-accent">đã được lọc thải</em></h1>
+        <p class="page-hero-desc">Sau nhiều buổi thu gom cuối tuần, các tình nguyện viên đã đưa hàng nghìn túi rác ra khỏi bờ kênh. Mỗi điểm rác được dọn sạch, đánh dấu và kiểm tra lại sau hai tuần để chắc chắn rác không bị đổ trở lại.</p>
+      </div>
+    </section>
+
+    <!-- 2. BỐ CỤC 2 CỘT GIỐNG REF (HÌNH ẢNH BÊN TRÁI + CÂU CHUYỆN BÊN PHẢI) -->
+    <section class="section-space pt-0" aria-labelledby="story-title">
+      <div class="container-x ach-split">
+        <div class="ach-photos-frame reveal">
+          <img class="ach-photo" src="images/don-rac-1.jpg" alt="Tình nguyện viên dọn rác" width="480" height="560" />
+          <img class="ach-photo" src="images/don-rac-2.jpg" alt="Tình nguyện viên dọn rác" width="480" height="560" />
         </div>
-        
-        <p>Sau nhiều buổi thu gom cuối tuần, các tình nguyện viên đã đưa hàng nghìn túi rác ra khỏi bờ kênh. Mỗi điểm rác được dọn sạch, đánh dấu và kiểm tra lại sau hai tuần để chắc chắn rác không bị đổ trở lại.</p>
-        <blockquote>Dọn xong mới thấy bờ kênh rộng hơn mình tưởng.</blockquote>
-        <p>Suốt nhiều năm, con kênh nhỏ này luôn chìm trong mùi hôi nồng nặc cùng lớp rác thải nhựa, túi nilông và lục bình dày đặc đến mức gần như che khuất cả mặt nước. Thế nhưng, chỉ sau một buổi sáng cuối tuần các bạn tình nguyện viên cũng như một số người dân gần đó đã xuống lòng kênh vớt rác, khơi thông dòng chảy. Kết quả này đến từ sự tâm huyết vì một nơi không còn bị ô nhiễm ở rác thải từ các bạn sinh viên, người đi làm...đã đồng lòng tham gia chiến dịch của chúng mình.</p>
-        
-        <figure class="media">
-          <video controls preload="metadata" poster="images/bia-video.jpg" aria-label="Video buổi thu gom">
-            <source src="media/hoat-dong(1).mp4" type="video/mp4">
-            Trình duyệt không hỗ trợ video.
-          </video>
-          <figcaption>Một buổi thu gom rác.</figcaption>
-        </figure>
-        
-        <figure class="media">
+
+        <div class="ach-story reveal">
+          <p class="eyebrow">Hành trình khơi thông dòng chảy</p>
+          <h2 id="story-title" class="section-title">Trả lại mặt nước thông thoáng cho những tuyến kênh nhỏ</h2>
+          <p class="ach-lead">Suốt nhiều năm, con kênh nhỏ này luôn chìm trong mùi hôi nồng nặc cùng lớp rác thải nhựa, túi nilông và lục bình dày đặc đến mức gần như che khuất cả mặt nước.</p>
+          <p class="ach-text">Thế nhưng, chỉ sau một buổi sáng cuối tuần các bạn tình nguyện viên cũng như một số người dân gần đó đã xuống lòng kênh vớt rác, khơi thông dòng chảy. Kết quả này đến từ sự tâm huyết vì một nơi không còn bị ô nhiễm ở rác thải từ các bạn sinh viên, người đi làm... đã đồng lòng tham gia chiến dịch của chúng mình.</p>
+
+          <dl class="ach-metrics">
+            <div>
+              <dt>Khối lượng rác</dt>
+              <dd>10+ tấn</dd>
+            </div>
+            <div>
+              <dt>Chu kỳ kiểm tra</dt>
+              <dd>Sau 2 tuần</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. KHU VỰC TƯ LIỆU & HÌNH ẢNH TỔNG KẾT TRÊN NỀN CREAM GIỐNG REF -->
+    <section class="section-cream" aria-labelledby="records-title">
+      <div class="container-x">
+        <div class="reveal text-center ach-records-head">
+          <p class="eyebrow">Tư liệu thực tế</p>
+          <h2 id="records-title" class="section-title">Khoảnh khắc từ những buổi ra quân</h2>
+        </div>
+
+        <div class="ach-media-grid">
+          <figure class="media-card reveal">
+            <video controls preload="metadata" poster="images/bia-video.jpg" aria-label="Video buổi thu gom">
+              <source src="media/hoat-dong(1).mp4" type="video/mp4" />
+              Trình duyệt không hỗ trợ video.
+            </video>
+            <figcaption class="media-caption">Một buổi thu gom rác.</figcaption>
+          </figure>
+
+          <figure class="media-card reveal">
+            <img src="images/tong-ket.jpg" alt="Tình nguyện viên chụp ảnh chung" width="640" height="420" loading="lazy" />
+            <figcaption class="media-caption">Tình nguyện viên chụp ảnh chung sau khi hoàn thành thu gom.</figcaption>
+          </figure>
+        </div>
+
+        <figure class="audio-card reveal">
+          <div class="audio-meta">
+            <p class="eyebrow">Ghi âm hiện trường</p>
+            <figcaption class="audio-title">Tình nguyện viên chia sẻ về việc dọn rác.</figcaption>
+          </div>
           <audio controls preload="none">
-            <source src="media/chia-se.mp3" type="audio/mpeg">
+            <source src="media/chia-se.mp3" type="audio/mpeg" />
             Trình duyệt không hỗ trợ audio.
           </audio>
-          <figcaption>Tình nguyện viên chia sẻ về việc dọn rác.</figcaption>
         </figure>
+      </div>
+    </section>
 
-        <img class="photo" src="images/tong-ket.jpg" alt="Tình nguyện viên chụp ảnh chung">
+    <!-- 4. KHỐI TRÍCH DẪN NỔI BẬT CUỐI TRANG GIỐNG REF -->
+    <section class="section-space" aria-label="Cảm nhận tình nguyện viên">
+      <div class="container-x">
+        <div class="quote-banner reveal">
+          <blockquote class="quote-banner-text">“Dọn xong mới thấy bờ kênh rộng hơn mình tưởng.”</blockquote>
+          <p class="quote-banner-source">Chia sẻ từ tình nguyện viên · Chiến dịch làm sạch kênh rạch Xanh.</p>
+          <a href="contact.html" class="btn-primary mt-6">Tham gia đợt ra quân tiếp theo &rarr;</a>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer>
-    <div>
-      <a href="index.html">Xanh</a>
+  <footer class="site-footer">
+    <div class="container-x footer-grid">
+      <div>
+        <a href="index.html" class="footer-brand" aria-label="Trang chủ Xanh.">Xanh.</a>
+        <p class="footer-about">Dự án cộng đồng thu gom rác thải nhựa, làm sạch kênh rạch và lan tỏa thói quen sống xanh tại TP. Hồ Chí Minh.</p>
+        <p class="mt-4"><span class="open-badge"><span class="open-dot" aria-hidden="true"></span><span>Ra quân định kỳ cuối tuần</span></span></p>
+      </div>
+
+      <nav aria-label="Điều hướng chân trang">
+        <h2 class="footer-heading">Khám phá</h2>
+        <ul class="footer-list">
+          <li><a href="about.html" class="footer-link">Giới Thiệu</a></li>
+          <li><a href="detail.html" class="footer-link">Chiến Dịch</a></li>
+          <li><a href="achievements.html" class="footer-link">Thành Tựu</a></li>
+          <li><a href="contact.html" class="footer-link">Đăng ký &amp; Liên hệ</a></li>
+        </ul>
+      </nav>
+
+      <div>
+        <h2 class="footer-heading">Liên hệ Xanh qua</h2>
+        <address class="footer-address">
+          <p>TP. Hồ Chí Minh, Việt Nam</p>
+          <p>Hotline: <a href="tel:0346563" class="footer-link">034 6563</a></p>
+          <p>Email: <a href="mailto:xanh@social.com" class="footer-link">xanh@social.com</a></p>
+        </address>
+      </div>
+
+      <div>
+        <h2 class="footer-heading">Tham gia nhanh</h2>
+        <p class="footer-about">Đăng ký nhận thông tin đợt ra quân tiếp theo hoặc tìm điểm thu gom rác nhựa gần khu vực bạn sống.</p>
+        <a href="contact.html" class="btn-light mt-4">Đăng ký ngay &rarr;</a>
+      </div>
     </div>
 
-    <div>
-      <p><strong>XANH</strong></p>
-      <ul>
-        <li><a href="about.html">Giới Thiệu</a></li>
-        <li><a href="detail.html">Chiến Dịch</a></li>
-        <li><a href="achievements.html">Thành Tựu</a></li>
-      </ul>
-    </div>
-
-    <div>
-      <p><strong>LIÊN HỆ XANH QUA</strong></p>
-      <p>Hotline: <a href="tel:0346563">034 6563</a></p>
-      <p>Email: <a href="mailto:xanh@social.com">xanh@social.com</a></p>
+    <div class="footer-bottom">
+      <div class="container-x footer-bottom-inner">
+        <p>&copy; 2026 Xanh. All Rights Reserved.</p>
+        <ul class="footer-socials">
+          <li><a href="detail.html" class="footer-link">Chiến dịch</a></li>
+          <li><a href="achievements.html" class="footer-link">Thành tựu</a></li>
+          <li><a href="contact.html" class="footer-link">Liên hệ</a></li>
+        </ul>
+      </div>
     </div>
   </footer>
 
-  <script src="js/main.js?v=4"></script>
+  <script src="js/main.js?v=11"></script>
 </body>
 </html>
