@@ -1,23 +1,24 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="vi">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Xanh. — Chiến dịch thu gom rác nhựa</title>
-  <meta name="description" content="Lịch thu gom rác thải nhựa sắp tới của Xanh tại TP.HCM: Sông Sài Gòn, Kênh Nhiêu Lộc – Thị Nghè và Biển Cần Giờ." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,500..600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" />
-  <link rel="stylesheet" href="css/style.css?v=12" />
-  <script>document.documentElement.classList.add('js');</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chiến dịch thu gom rác nhựa — Xanh.</title>
+  <meta name="description" content="Lịch thu gom rác thải nhựa sắp tới của Xanh tại TP. Hồ Chí Minh kèm hình ảnh hiện trạng và điểm tập kết.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=12">
+  <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
 
-  <header id="site-header" class="site-header">
+  <!-- HEADER -->
+  <header class="site-header">
     <div class="container-x header-inner">
-      <a href="index.html" class="brand" aria-label="Trang chủ Xanh.">X</a>
+      <a href="index.html" class="brand" aria-label="Trang chủ Xanh">X</a>
 
-      <nav aria-label="Menu chính" class="desktop-nav">
+      <nav class="desktop-nav" aria-label="Điều hướng chính">
         <ul>
           <li><a href="index.html" class="nav-link">Trang chủ</a></li>
           <li><a href="about.html" class="nav-link">Về chúng tôi</a></li>
@@ -29,15 +30,12 @@
 
       <div class="header-actions">
         <a href="contact.html" class="btn-primary hide-xs">Đăng ký ngay</a>
-        <button id="menu-toggle" type="button" class="menu-toggle" aria-label="Mở menu" aria-expanded="false" aria-controls="mobile-menu">
-          <svg data-icon-open viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
-          <svg data-icon-close viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.75" hidden aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
-        </button>
+        <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Mở menu">☰</button>
       </div>
     </div>
 
-    <div id="mobile-menu" hidden class="mobile-menu">
-      <nav aria-label="Điều hướng di động" class="container-x mobile-nav-inner">
+    <div id="mobile-menu" class="mobile-menu" hidden>
+      <div class="container-x mobile-nav-inner">
         <ul>
           <li><a href="index.html" class="mobile-link">Trang chủ</a></li>
           <li><a href="about.html" class="mobile-link">Về chúng tôi</a></li>
@@ -45,363 +43,295 @@
           <li><a href="achievements.html" class="mobile-link">Thành tựu</a></li>
           <li><a href="contact.html" class="mobile-link">Đăng ký &amp; Liên hệ</a></li>
         </ul>
-        <a href="contact.html" class="btn-primary w-full mt-6">Đăng ký tham gia</a>
-      </nav>
+        <a href="contact.html" class="btn-primary w-full mt-6">Đăng ký ngay</a>
+      </div>
     </div>
   </header>
 
-  <main id="main">
+  <main>
     <!-- 1. PAGE HERO CĂN GIỮA -->
     <section class="page-hero">
       <div class="container-x page-hero-inner reveal">
         <p class="eyebrow">Lịch thu gom · TP. Hồ Chí Minh</p>
-        <h1 class="page-hero-title">Chiến dịch <em class="text-accent">thu gom rác nhựa</em></h1>
+        <h1 class="page-hero-title">
+          Chiến dịch<br>
+          <span class="text-accent">thu gom rác nhựa</span>
+        </h1>
         <p class="page-hero-desc">Lịch thu gom sắp tới của Xanh tại TP.HCM. Nhấn vào từng hình ảnh để xem rõ hiện trạng khu vực, hoặc mở mục chi tiết để xem lịch trình và điểm hẹn.</p>
         <p class="demo-note"><small>Lịch, địa điểm tập trung và hình ảnh chỉ dùng để minh họa cho đồ án.</small></p>
       </div>
     </section>
 
     <!-- 2. DANH SÁCH CHIẾN DỊCH -->
-    <section class="section-space pt-0" aria-label="Danh sách chiến dịch thu gom">
-      <div class="container-x" data-campaigns-view>
-        <div class="campaign-list" style="margin-top: 0;">
-          <!-- CHIẾN DỊCH 1: SÔNG SÀI GÒN -->
-          <article class="campaign-card reveal" id="song-sai-gon" aria-labelledby="ten-song-sai-gon">
-            <div class="campaign-top">
-              <div>
-                <p class="eyebrow">Sông Sài Gòn · Công viên Bến Bạch Đằng</p>
-                <h2 id="ten-song-sai-gon" class="campaign-heading">Hồi sinh dòng sông</h2>
-                <p class="campaign-time">
-                  <time datetime="2027-01-10">Chủ nhật, 10/01/2027</time> từ
-                  <time datetime="2027-01-10T07:00:00+07:00">07:00</time> đến
-                  <time datetime="2027-01-10T09:00:00+07:00">09:00</time>
-                </p>
-              </div>
+    <section class="section-space pt-0">
+      <div class="container-x campaign-list">
 
-              <div class="campaign-controls">
-                <a class="btn-primary" href="contact.html#dang-ky">Tham gia ngay &rarr;</a>
-              </div>
+        <!-- CHIẾN DỊCH 01 -->
+        <article id="nhieu-loc" class="campaign-card reveal">
+          <div class="campaign-top">
+            <div>
+              <p class="eyebrow">Đợt 01 · Quận Bình Thạnh</p>
+              <h2 class="campaign-heading">Làm sạch bờ kè Kênh Nhiêu Lộc – Thị Nghè</h2>
+              <p class="campaign-time">Chủ nhật · 07:00 – 10:30 · Tập trung tại Cầu Bông, đường Trường Sa</p>
             </div>
-
-            <details class="campaign-details">
-              <summary>Xem chi tiết lịch trình &amp; chuẩn bị</summary>
-              <div class="campaign-content">
-                <p>Cùng nhặt chai và túi nhựa trên lối đi ven sông trước khi chúng trôi xuống nước.</p>
-                <p><strong>Điểm hẹn:</strong> Gặp nhóm ở phía cột cờ Thủ Ngữ, dọc đường Tôn Đức Thắng. <a href="contact.html#ben-bach-dang" class="inline-link">Xem bản đồ Công viên Bến Bạch Đằng &rarr;</a></p>
-
-                <table class="campaign-schedule">
-                  <caption>Lịch trình ngày 10/01/2027</caption>
-                  <thead>
-                    <tr>
-                      <th scope="col">Thời gian</th>
-                      <th scope="col">Hoạt động</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    <tr>
-                      <th scope="row">07:00–07:15</th>
-                      <td>Điểm danh ở bàn Xanh, nhận găng tay và kẹp gắp.</td>
-                    </tr>
-                    <tr>
-                      <th scope="row">07:15–08:30</th>
-                      <td>Chia nhóm nhặt chai, nắp và túi nhựa trên lối đi ven sông.</td>
-                    </tr>
-                    <tr>
-                      <th scope="row">08:30–09:00</th>
-                      <td>Tách chai nhựa khỏi rác lẫn tạp chất, cân từng nhóm và ghi kết quả.</td>
-                    </tr>
-                  </tbody>
-                </table>
-
-                <h3>Chuẩn bị tham gia</h3>
-                <ul>
-                  <li><strong>Quy mô dự kiến:</strong> 40 người.</li>
-                  <li><strong>Độ tuổi:</strong> Từ 12 tuổi. Bạn dưới 18 tuổi đi cùng người lớn và hỗ trợ phân loại tại bàn.</li>
-                  <li>Mang bình nước cá nhân và đội mũ. Chỉ thu gom trên lối đi, không trèo qua lan can.</li>
-                </ul>
-              </div>
-            </details>
-
-            <!-- Lưới ảnh 3 cột mở Lightbox -->
-            <ul class="look-grid" role="list" aria-label="Ảnh minh họa khu vực Sông Sài Gòn">
-              <li class="look-item" data-look-item data-zone-label="Sông Sài Gòn · Công viên Bến Bạch Đằng" data-campaign-title="Hồi sinh dòng sông">
-                <button type="button" class="look-open" data-look-open aria-label="Phóng to ảnh: Toàn cảnh sông Sài Gòn và hai bờ thành phố nhìn từ trên cao">
-                  <img src="images/song-sai-gon-toan-canh.jpg" alt="Toàn cảnh sông Sài Gòn và hai bờ thành phố nhìn từ trên cao" width="480" height="360" />
-                </button>
-                <p class="look-caption">Toàn cảnh sông Sài Gòn và hai bờ thành phố nhìn từ trên cao</p>
-              </li>
-
-              <li class="look-item" data-look-item data-zone-label="Sông Sài Gòn · Công viên Bến Bạch Đằng" data-campaign-title="Hồi sinh dòng sông">
-                <button type="button" class="look-open" data-look-open aria-label="Phóng to ảnh: Túi nhựa và hộp xốp mắc trong đám lục bình sát bờ sông">
-                  <img src="images/song-sai-gon-ven-bo.jpeg" alt="Túi nhựa và hộp xốp mắc trong đám lục bình sát bờ sông" width="480" height="360" loading="lazy" />
-                </button>
-                <p class="look-caption">Túi nhựa và hộp xốp mắc trong đám lục bình sát bờ sông</p>
-              </li>
-
-              <li class="look-item" data-look-item data-zone-label="Sông Sài Gòn · Công viên Bến Bạch Đằng" data-campaign-title="Hồi sinh dòng sông">
-                <button type="button" class="look-open" data-look-open aria-label="Phóng to ảnh: Rác nhựa dọc bờ sông nhìn về phía tòa nhà Landmark 81">
-                  <img src="images/song-sai-gon-landmark.jpg" alt="Rác nhựa dọc bờ sông nhìn về phía tòa nhà Landmark 81" width="480" height="360" loading="lazy" />
-                </button>
-                <p class="look-caption">Rác nhựa dọc bờ sông nhìn về phía tòa nhà Landmark 81</p>
-              </li>
-            </ul>
-          </article>
-
-          <!-- CHIẾN DỊCH 2: KÊNH NHIÊU LỘC – THỊ NGHÈ -->
-          <article class="campaign-card reveal" id="kenh-nhieu-loc" aria-labelledby="ten-kenh-nhieu-loc">
-            <div class="campaign-top">
-              <div>
-                <p class="eyebrow">Kênh Nhiêu Lộc – Thị Nghè · Cầu Kiệu</p>
-                <h2 id="ten-kenh-nhieu-loc" class="campaign-heading">Vì một dòng kênh xanh</h2>
-                <p class="campaign-time">
-                  <time datetime="2027-01-17">Chủ nhật, 17/01/2027</time> từ
-                  <time datetime="2027-01-17T07:00:00+07:00">07:00</time> đến
-                  <time datetime="2027-01-17T09:30:00+07:00">09:30</time>
-                </p>
-              </div>
-
-              <div class="campaign-controls">
-                <a class="btn-primary" href="contact.html#dang-ky">Tham gia ngay &rarr;</a>
-              </div>
-            </div>
-
-            <details class="campaign-details">
-              <summary>Xem chi tiết lịch trình &amp; chuẩn bị</summary>
-              <div class="campaign-content">
-                <p>Tìm những đoạn rác thường dồn lại dọc bờ kênh để nhóm lên lịch thu gom lần sau.</p>
-                <p><strong>Điểm hẹn:</strong> Gặp nhóm trên lối đi bộ dọc đường Hoàng Sa, cạnh chân cầu Kiệu. <a href="contact.html#cau-kieu" class="inline-link">Xem bản đồ Cầu Kiệu &rarr;</a></p>
-
-                <table class="campaign-schedule">
-                  <caption>Lịch trình ngày 17/01/2027</caption>
-                  <thead>
-                    <tr>
-                      <th scope="col">Thời gian</th>
-                      <th scope="col">Hoạt động</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    <tr>
-                      <th scope="row">07:00–07:20</th>
-                      <td>Gặp điều phối viên, nhận dụng cụ và chọn đoạn đường phụ trách.</td>
-                    </tr>
-                    <tr>
-                      <th scope="row">07:20–08:45</th>
-                      <td>Nhặt bao bì và chai nhựa dọc đường Hoàng Sa, đánh dấu nơi có nhiều rác.</td>
-                    </tr>
-                    <tr>
-                      <th scope="row">08:45–09:30</th>
-                      <td>Phân loại tại bàn, cân rác và bàn giao túi đã buộc kín.</td>
-                    </tr>
-                  </tbody>
-                </table>
-
-                <h3>Chuẩn bị tham gia</h3>
-                <ul>
-                  <li><strong>Quy mô dự kiến:</strong> 30 người.</li>
-                  <li><strong>Độ tuổi:</strong> Từ 16 tuổi. Bạn dưới 18 tuổi cần có người lớn đi cùng.</li>
-                  <li>Đi giày kín mũi và mang bình nước. Làm việc ở phía trong lan can, không xuống kênh.</li>
-                </ul>
-              </div>
-            </details>
-
-            <!-- Lưới ảnh mở Lightbox -->
-            <ul class="look-grid" role="list" aria-label="Ảnh minh họa khu vực Kênh Nhiêu Lộc – Thị Nghè">
-              <li class="look-item" data-look-item data-zone-label="Kênh Nhiêu Lộc – Thị Nghè · Cầu Kiệu" data-campaign-title="Vì một dòng kênh xanh">
-                <button type="button" class="look-open" data-look-open aria-label="Phóng to ảnh: Rác nổi dọc bờ kênh Nhiêu Lộc – Thị Nghè bên hàng cây">
-                  <img src="images/nhieu-loc-mat-kenh.jpg" alt="Rác nổi dọc bờ kênh Nhiêu Lộc – Thị Nghè bên hàng cây" width="480" height="360" loading="lazy" />
-                </button>
-                <p class="look-caption">Rác nổi dọc bờ kênh Nhiêu Lộc – Thị Nghè bên hàng cây</p>
-              </li>
-
-              <li class="look-item" data-look-item data-zone-label="Kênh Nhiêu Lộc – Thị Nghè · Cầu Kiệu" data-campaign-title="Vì một dòng kênh xanh">
-                <button type="button" class="look-open" data-look-open aria-label="Phóng to ảnh: Nhóm mặc áo phao dùng vợt gom rác trên kênh">
-                  <img src="images/nhieu-loc-vot-rac.jpg" alt="Nhóm mặc áo phao dùng vợt gom rác trên kênh" width="480" height="360" loading="lazy" />
-                </button>
-                <p class="look-caption">Nhóm mặc áo phao dùng vợt gom rác trên kênh</p>
-              </li>
-
-              <li class="look-item" data-look-item data-zone-label="Kênh Nhiêu Lộc – Thị Nghè · Cầu Kiệu" data-campaign-title="Vì một dòng kênh xanh">
-                <button type="button" class="look-open" data-look-open aria-label="Phóng to ảnh: Nhân viên môi trường thu gom chai nhựa mắc trong lục bình">
-                  <img src="images/nhieu-loc-luc-binh.jpg" alt="Nhân viên môi trường thu gom chai nhựa mắc trong lục bình" width="480" height="360" loading="lazy" />
-                </button>
-                <p class="look-caption">Nhân viên môi trường thu gom chai nhựa mắc trong lục bình</p>
-              </li>
-
-              <li class="look-item" data-look-item data-zone-label="Kênh Nhiêu Lộc – Thị Nghè · Cầu Kiệu" data-campaign-title="Vì một dòng kênh xanh">
-                <button type="button" class="look-open" data-look-open aria-label="Phóng to ảnh: Công nhân chuyển rác từ mặt kênh lên thuyền chuyên dụng">
-                  <img src="images/nhieu-loc-thu-gom.jpg" alt="Công nhân chuyển rác từ mặt kênh lên thuyền chuyên dụng" width="480" height="360" loading="lazy" />
-                </button>
-                <p class="look-caption">Công nhân chuyển rác từ mặt kênh lên thuyền chuyên dụng</p>
-              </li>
-            </ul>
-          </article>
-
-          <!-- CHIẾN DỊCH 3: BIỂN CẦN GIỜ -->
-          <article class="campaign-card reveal" id="bien-can-gio" aria-labelledby="ten-bien-can-gio">
-            <div class="campaign-top">
-              <div>
-                <p class="eyebrow">Biển Cần Giờ · Bãi biển 30/4</p>
-                <h2 id="ten-bien-can-gio" class="campaign-heading">Trả xanh cho biển</h2>
-                <p class="campaign-time">
-                  <time datetime="2027-01-24">Chủ nhật, 24/01/2027</time> từ
-                  <time datetime="2027-01-24T06:30:00+07:00">06:30</time> đến
-                  <time datetime="2027-01-24T09:30:00+07:00">09:30</time>
-                </p>
-              </div>
-
-              <div class="campaign-controls">
-                <a class="btn-primary" href="contact.html#dang-ky">Tham gia ngay &rarr;</a>
-              </div>
-            </div>
-
-            <details class="campaign-details">
-              <summary>Xem chi tiết lịch trình &amp; chuẩn bị</summary>
-              <div class="campaign-content">
-                <p>Thu gom bao bì nhựa trên bãi cát và ghi lại những loại rác xuất hiện nhiều nhất.</p>
-                <p><strong>Điểm hẹn:</strong> Gặp nhóm tại bàn Xanh ở lối xuống bãi biển 30/4, phía đường Thạnh Thới. <a href="contact.html#bai-bien-30-4" class="inline-link">Xem bản đồ Bãi biển 30/4 &rarr;</a></p>
-
-                <table class="campaign-schedule">
-                  <caption>Lịch trình ngày 24/01/2027</caption>
-                  <thead>
-                    <tr>
-                      <th scope="col">Thời gian</th>
-                      <th scope="col">Hoạt động</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    <tr>
-                      <th scope="row">06:30–06:50</th>
-                      <td>Điểm danh, nhận bao đựng rác và nghe hướng dẫn chia khu vực.</td>
-                    </tr>
-                    <tr>
-                      <th scope="row">06:50–08:30</th>
-                      <td>Thu gom chai nhựa, túi và mảnh xốp trên dải cát khô theo từng nhóm.</td>
-                    </tr>
-                    <tr>
-                      <th scope="row">08:30–09:30</th>
-                      <td>Tách rác có thể tái chế, cân từng loại và chuyển về điểm tập kết.</td>
-                    </tr>
-                  </tbody>
-                </table>
-
-                <h3>Chuẩn bị tham gia</h3>
-                <ul>
-                  <li><strong>Quy mô dự kiến:</strong> 50 người.</li>
-                  <li><strong>Độ tuổi:</strong> Từ 18 tuổi.</li>
-                  <li>Mang mũ, nước uống và giày kín mũi. Đi cùng nhóm trên cát khô, tránh các bãi đá trơn.</li>
-                </ul>
-              </div>
-            </details>
-
-            <!-- Lưới ảnh mở Lightbox -->
-            <ul class="look-grid" role="list" aria-label="Ảnh minh họa khu vực Biển Cần Giờ">
-              <li class="look-item" data-look-item data-zone-label="Biển Cần Giờ · Bãi biển 30/4" data-campaign-title="Trả xanh cho biển">
-                <button type="button" class="look-open" data-look-open aria-label="Phóng to ảnh: Tình nguyện viên áo vàng nhặt rác dọc bờ biển">
-                  <img src="images/can-gio-tinh-nguyen.jpg" alt="Tình nguyện viên áo vàng nhặt rác dọc bờ biển" width="480" height="360" loading="lazy" />
-                </button>
-                <p class="look-caption">Tình nguyện viên áo vàng nhặt rác dọc bờ biển</p>
-              </li>
-
-              <li class="look-item" data-look-item data-zone-label="Biển Cần Giờ · Bãi biển 30/4" data-campaign-title="Trả xanh cho biển">
-                <button type="button" class="look-open" data-look-open aria-label="Phóng to ảnh: Túi nhựa và bao bì dạt vào mép nước">
-                  <img src="images/can-gio-bao-bi.webp" alt="Túi nhựa và bao bì dạt vào mép nước" width="480" height="360" loading="lazy" />
-                </button>
-                <p class="look-caption">Túi nhựa và bao bì dạt vào mép nước</p>
-              </li>
-
-              <li class="look-item" data-look-item data-zone-label="Biển Cần Giờ · Bãi biển 30/4" data-campaign-title="Trả xanh cho biển">
-                <button type="button" class="look-open" data-look-open aria-label="Phóng to ảnh: Nhóm thu gom kéo rác mắc trong cành cây ven bờ">
-                  <img src="images/can-gio-don-rac.jpg" alt="Nhóm thu gom kéo rác mắc trong cành cây ven bờ" width="480" height="360" loading="lazy" />
-                </button>
-                <p class="look-caption">Nhóm thu gom kéo rác mắc trong cành cây ven bờ</p>
-              </li>
-
-              <li class="look-item" data-look-item data-zone-label="Biển Cần Giờ · Bãi biển 30/4" data-campaign-title="Trả xanh cho biển">
-                <button type="button" class="look-open" data-look-open aria-label="Phóng to ảnh: Rác nhựa trên bãi biển phía trước bờ kè">
-                  <img src="images/can-gio-bo-bien.webp" alt="Rác nhựa trên bãi biển phía trước bờ kè" width="480" height="360" loading="lazy" />
-                </button>
-                <p class="look-caption">Rác nhựa trên bãi biển phía trước bờ kè</p>
-              </li>
-            </ul>
-          </article>
-        </div>
-
-        <!-- HỘP THOẠI XEM ẢNH LIGHTBOX -->
-        <dialog class="lightbox" data-lightbox aria-labelledby="lightbox-title">
-          <div class="lightbox-inner">
-            <img src="images/song-sai-gon-toan-canh.jpg" alt="" width="640" height="480" class="lightbox-img" data-lightbox-img />
-            <div class="lightbox-side">
-              <div class="lightbox-head">
-                <div>
-                  <p class="eyebrow" data-lightbox-cat>Sông Sài Gòn</p>
-                  <h2 id="lightbox-title" class="lightbox-title" data-lightbox-title>Hồi sinh dòng sông</h2>
-                  <p class="lightbox-desc" data-lightbox-by>Toàn cảnh sông Sài Gòn và hai bờ thành phố nhìn từ trên cao</p>
-                </div>
-                <button type="button" class="icon-btn" data-lightbox-close aria-label="Đóng">
-                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
-                </button>
-              </div>
-
-              <p class="lightbox-counter"><span data-lightbox-index>1</span> / <span data-lightbox-total>11</span> · Dùng phím mũi tên trái/phải để xem tiếp.</p>
-
-              <div class="lightbox-footer">
-                <a href="contact.html#dang-ky" class="btn-primary">Đăng ký tham gia &rarr;</a>
-                <div class="lightbox-nav">
-                  <button type="button" class="icon-btn" data-lightbox-prev aria-label="Ảnh trước">
-                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg>
-                  </button>
-                  <button type="button" class="icon-btn" data-lightbox-next aria-label="Ảnh tiếp theo">
-                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
-                  </button>
-                </div>
-              </div>
+            <div class="campaign-controls">
+              <a href="contact.html" class="campaign-register">Đăng ký đợt này</a>
             </div>
           </div>
-        </dialog>
 
-        <!-- KHUNG KẾT QUẢ CUỐI TRANG -->
-        <div class="join-box reveal mt-12">
-          <div>
-            <h2 class="join-title">Tổng kết sau mỗi đợt ra quân</h2>
-            <p class="join-desc">Sau mỗi buổi, nhóm tổng hợp khối lượng nhựa thu được và số người tham gia để theo dõi hiệu quả làm sạch thực tế.</p>
+          <details class="campaign-details">
+            <summary>Xem lịch trình &amp; điểm hẹn</summary>
+            <div class="campaign-content">
+              <table class="campaign-schedule">
+                <caption>Khung giờ hoạt động dự kiến</caption>
+                <thead>
+                  <tr>
+                    <th>Thời gian</th>
+                    <th>Nội dung</th>
+                    <th>Phụ trách</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>07:00 – 07:20</td>
+                    <td>Điểm danh, nhận găng tay bảo hộ, kẹp gắp rác và chia nhóm theo tuyến</td>
+                    <td>Ban điều phối</td>
+                  </tr>
+                  <tr>
+                    <td>07:20 – 09:30</td>
+                    <td>Thu gom chai nhựa, túi nilon dọc bờ kè và các bồn cây ven đường</td>
+                    <td>Tất cả nhóm</td>
+                  </tr>
+                  <tr>
+                    <td>09:30 – 10:30</td>
+                    <td>Phân loại rác tái chế, cân tổng khối lượng và bàn giao đơn vị thu mua</td>
+                    <td>Nhóm hậu cần</td>
+                  </tr>
+                </tbody>
+              </table>
+              <h3>Lưu ý chuẩn bị</h3>
+              <ul>
+                <li>Mặc trang phục gọn gàng, đi giày kín mũi và mang theo bình nước cá nhân.</li>
+                <li>Xem bản đồ vị trí tập trung chi tiết tại <a href="contact.html#meeting-points" class="inline-link">Danh sách điểm hẹn</a>.</li>
+              </ul>
+            </div>
+          </details>
+
+          <ul class="look-grid">
+            <li class="look-item">
+              <button type="button" class="look-open" data-src="images/don-rac-1.jpg" data-title="Bờ kè Kênh Nhiêu Lộc" data-desc="Khu vực rác thải nhựa tích tụ dọc mép kè và gốc cây ven đường Trường Sa.">
+                <img src="images/don-rac-1.jpg" alt="Hiện trạng rác nhựa dọc bờ kè Kênh Nhiêu Lộc">
+              </button>
+              <p class="look-caption">Hiện trạng rác thải nhựa dọc tuyến bờ kè trước giờ ra quân.</p>
+            </li>
+            <li class="look-item">
+              <button type="button" class="look-open" data-src="images/don-rac-2.jpg" data-title="Phân loại rác tại điểm tập kết" data-desc="Tách riêng chai nhựa PET và túi nilon sạch ngay sau khi thu gom.">
+                <img src="images/don-rac-2.jpg" alt="Tình nguyện viên phân loại rác nhựa tại điểm tập kết">
+              </button>
+              <p class="look-caption">Phân loại rác nhựa theo từng nhóm vật liệu ngay tại điểm tập kết.</p>
+            </li>
+            <li class="look-item">
+              <button type="button" class="look-open" data-src="images/evimage.jpg" data-title="Tập kết bao tải tái chế" data-desc="Kiểm đếm và chuyển giao toàn bộ rác nhựa tái chế cho đơn vị xử lý.">
+                <img src="images/evimage.jpg" alt="Tập kết rác nhựa sau buổi thu gom">
+              </button>
+              <p class="look-caption">Tổng kết khối lượng rác nhựa tái chế sau buổi sáng làm việc.</p>
+            </li>
+          </ul>
+        </article>
+
+        <!-- CHIẾN DỊCH 02 -->
+        <article id="gia-dinh" class="campaign-card reveal">
+          <div class="campaign-top">
+            <div>
+              <p class="eyebrow">Đợt 02 · Quận Phú Nhuận</p>
+              <h2 class="campaign-heading">Thu gom rác nhựa tại Công viên Gia Định</h2>
+              <p class="campaign-time">Thứ bảy · 07:30 – 10:30 · Tập trung tại Cổng chính đường Hoàng Minh Giám</p>
+            </div>
+            <div class="campaign-controls">
+              <a href="contact.html" class="campaign-register">Đăng ký đợt này</a>
+            </div>
           </div>
-          <a href="achievements.html" class="btn-outline join-btn">Xem thành tựu của Xanh &rarr;</a>
-        </div>
+
+          <details class="campaign-details">
+            <summary>Xem lịch trình &amp; điểm hẹn</summary>
+            <div class="campaign-content">
+              <table class="campaign-schedule">
+                <caption>Khung giờ hoạt động dự kiến</caption>
+                <thead>
+                  <tr>
+                    <th>Thời gian</th>
+                    <th>Nội dung</th>
+                    <th>Phụ trách</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>07:30 – 07:45</td>
+                    <td>Tập trung tại cổng Hoàng Minh Giám, phổ biến nguyên tắc an toàn</td>
+                    <td>Ban điều phối</td>
+                  </tr>
+                  <tr>
+                    <td>07:45 – 09:45</td>
+                    <td>Rà soát thu gom ly nhựa, ống hút, bao bì tại các khu vực thảm cỏ</td>
+                    <td>Tất cả nhóm</td>
+                  </tr>
+                  <tr>
+                    <td>09:45 – 10:30</td>
+                    <td>Phân loại sạch rác tái chế và tổng kết số liệu cuối buổi</td>
+                    <td>Nhóm hậu cần</td>
+                  </tr>
+                </tbody>
+              </table>
+              <h3>Lưu ý chuẩn bị</h3>
+              <ul>
+                <li>Gửi xe tại bãi giữ xe cổng Hoàng Minh Giám trước 07:25.</li>
+                <li>Xem bản đồ chỉ đường tại <a href="contact.html#meeting-points" class="inline-link">Danh sách điểm hẹn</a>.</li>
+              </ul>
+            </div>
+          </details>
+
+          <ul class="look-grid">
+            <li class="look-item">
+              <button type="button" class="look-open" data-src="images/don-rac-2.jpg" data-title="Mảng xanh Công viên Gia Định" data-desc="Thu gom ly nhựa và bao bì thực phẩm còn sót lại quanh khu vực ghế đá.">
+                <img src="images/don-rac-2.jpg" alt="Thu gom rác nhựa tại Công viên Gia Định">
+              </button>
+              <p class="look-caption">Làm sạch khu vực thảm cỏ và lối đi bộ trong công viên.</p>
+            </li>
+            <li class="look-item">
+              <button type="button" class="look-open" data-src="images/evimage.jpg" data-title="Chung tay phân loại nhựa" data-desc="Các tình nguyện viên phối hợp tách nắp chai và nhãn nhựa trước khi đóng bao.">
+                <img src="images/evimage.jpg" alt="Phân loại chai nhựa tại Công viên Gia Định">
+              </button>
+              <p class="look-caption">Tách riêng chai nhựa PET để đảm bảo tiêu chuẩn tái chế.</p>
+            </li>
+          </ul>
+        </article>
+
+        <!-- CHIẾN DỊCH 03 -->
+        <article id="thanh-da" class="campaign-card reveal">
+          <div class="campaign-top">
+            <div>
+              <p class="eyebrow">Đợt 03 · Bán đảo Thanh Đa</p>
+              <h2 class="campaign-heading">Dọn rác ven sông Bờ kè Thanh Đa</h2>
+              <p class="campaign-time">Chủ nhật · 06:45 – 10:15 · Tập trung tại Công viên Thanh Đa, đường Bình Quới</p>
+            </div>
+            <div class="campaign-controls">
+              <a href="contact.html" class="campaign-register">Đăng ký đợt này</a>
+            </div>
+          </div>
+
+          <details class="campaign-details">
+            <summary>Xem lịch trình &amp; điểm hẹn</summary>
+            <div class="campaign-content">
+              <table class="campaign-schedule">
+                <caption>Khung giờ hoạt động dự kiến</caption>
+                <thead>
+                  <tr>
+                    <th>Thời gian</th>
+                    <th>Nội dung</th>
+                    <th>Phụ trách</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>06:45 – 07:05</td>
+                    <td>Nhận dụng cụ bảo hộ, kẹp gắp dài và phân chia khu vực ven bờ</td>
+                    <td>Ban điều phối</td>
+                  </tr>
+                  <tr>
+                    <td>07:05 – 09:30</td>
+                    <td>Thu gom rác nhựa dạt vào kè đá dọc tuyến bờ sông Thanh Đa</td>
+                    <td>Tất cả nhóm</td>
+                  </tr>
+                  <tr>
+                    <td>09:30 – 10:15</td>
+                    <td>Rửa sơ chai nhựa, đóng bao và bàn giao xe thu gom tái chế</td>
+                    <td>Nhóm hậu cần</td>
+                  </tr>
+                </tbody>
+              </table>
+              <h3>Lưu ý chuẩn bị</h3>
+              <ul>
+                <li>Nên đội mũ rộng vành và mang giày có độ bám tốt khi di chuyển gần bờ kè.</li>
+                <li>Xem tọa độ tập trung tại <a href="contact.html#meeting-points" class="inline-link">Danh sách điểm hẹn</a>.</li>
+              </ul>
+            </div>
+          </details>
+
+          <ul class="look-grid">
+            <li class="look-item">
+              <button type="button" class="look-open" data-src="images/don-rac-1.jpg" data-title="Tuyến bờ kè Thanh Đa" data-desc="Thu gom rác nhựa trôi nổi tấp vào chân kè ven sông Sài Gòn.">
+                <img src="images/don-rac-1.jpg" alt="Thu gom rác nhựa ven bờ kè Thanh Đa">
+              </button>
+              <p class="look-caption">Làm sạch tuyến kè đá ven sông Sài Gòn vào buổi sáng sớm.</p>
+            </li>
+            <li class="look-item">
+              <button type="button" class="look-open" data-src="images/don-rac-2.jpg" data-title="Đóng bao rác tái chế" data-desc="Phân loại và cân đo khối lượng rác nhựa sau khi hoàn tất tuyến thu gom.">
+                <img src="images/don-rac-2.jpg" alt="Đóng bao rác nhựa tại Thanh Đa">
+              </button>
+              <p class="look-caption">Phân loại rác nhựa cứng và bao bì nilon tại điểm tập kết.</p>
+            </li>
+          </ul>
+        </article>
+
       </div>
     </section>
   </main>
 
+  <!-- LIGHTBOX XEM ẢNH PHÓNG TO -->
+  <dialog class="lightbox" aria-label="Xem chi tiết hình ảnh chiến dịch">
+    <div class="lightbox-inner">
+      <img class="lightbox-img" src="images/don-rac-1.jpg" alt="">
+      <div class="lightbox-side">
+        <div class="lightbox-head">
+          <div>
+            <p class="eyebrow">Hình ảnh thực tế</p>
+            <h3 class="lightbox-title">Chi tiết khu vực</h3>
+          </div>
+          <button type="button" class="icon-btn lightbox-close" aria-label="Đóng">✕</button>
+        </div>
+        <p class="lightbox-desc"></p>
+        <div class="lightbox-footer">
+          <span class="lightbox-counter">1 / 1</span>
+          <div class="lightbox-nav">
+            <button type="button" class="icon-btn lightbox-prev" aria-label="Ảnh trước">←</button>
+            <button type="button" class="icon-btn lightbox-next" aria-label="Ảnh tiếp theo">→</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- FOOTER -->
   <footer class="site-footer">
     <div class="container-x footer-grid">
       <div>
-        <a href="index.html" class="footer-brand" aria-label="Trang chủ Xanh.">Xanh.</a>
+        <a href="index.html" class="footer-brand">Xanh.</a>
         <p class="footer-about">Dự án cộng đồng thu gom rác thải nhựa, làm sạch kênh rạch và lan tỏa thói quen sống xanh tại TP. Hồ Chí Minh.</p>
-        <p class="mt-4"><span class="open-badge"><span class="open-dot" aria-hidden="true"></span><span>Ra quân định kỳ cuối tuần</span></span></p>
       </div>
 
-      <nav aria-label="Điều hướng chân trang">
-        <h2 class="footer-heading">Khám phá</h2>
+      <div>
+        <h3 class="footer-heading">Khám phá</h3>
         <ul class="footer-list">
           <li><a href="about.html" class="footer-link">Giới Thiệu</a></li>
           <li><a href="detail.html" class="footer-link">Chiến Dịch</a></li>
           <li><a href="achievements.html" class="footer-link">Thành Tựu</a></li>
           <li><a href="contact.html" class="footer-link">Đăng ký &amp; Liên hệ</a></li>
         </ul>
-      </nav>
+      </div>
 
       <div>
-        <h2 class="footer-heading">Liên hệ Xanh qua</h2>
+        <h3 class="footer-heading">Liên hệ Xanh qua</h3>
         <address class="footer-address">
-          <p>TP. Hồ Chí Minh, Việt Nam</p>
-          <p>Hotline: <a href="tel:0346563" class="footer-link">034 6563</a></p>
-          <p>Email: <a href="mailto:xanh@social.com" class="footer-link">xanh@social.com</a></p>
+          <span>TP. Hồ Chí Minh, Việt Nam</span>
+          <a href="tel:0346563" class="footer-link">Hotline: 034 6563</a>
+          <a href="mailto:xanh@social.com" class="footer-link">Email: xanh@social.com</a>
         </address>
       </div>
 
       <div>
-        <h2 class="footer-heading">Tham gia nhanh</h2>
+        <h3 class="footer-heading">Tham gia nhanh</h3>
         <p class="footer-about">Đăng ký nhận thông tin đợt ra quân tiếp theo hoặc tìm điểm thu gom rác nhựa gần khu vực bạn sống.</p>
-        <a href="contact.html" class="btn-light mt-4">Đăng ký ngay &rarr;</a>
+        <a href="contact.html" class="btn-light mt-4">Đăng ký ngay →</a>
       </div>
     </div>
 
@@ -417,81 +347,6 @@
     </div>
   </footer>
 
-  <script src="js/main.js?v=10"></script>
-  <script>
-    (function () {
-      var root = document.querySelector('[data-campaigns-view]');
-      if (!root) return;
-
-      var dialog = root.querySelector('[data-lightbox]');
-      if (!dialog) return;
-
-      var lbImg = dialog.querySelector('[data-lightbox-img]');
-      var lbCat = dialog.querySelector('[data-lightbox-cat]');
-      var lbTitle = dialog.querySelector('[data-lightbox-title]');
-      var lbBy = dialog.querySelector('[data-lightbox-by]');
-      var lbIdx = dialog.querySelector('[data-lightbox-index]');
-      var lbTotal = dialog.querySelector('[data-lightbox-total]');
-      var allItems = Array.prototype.slice.call(root.querySelectorAll('[data-look-item]'));
-      var activeIndex = 0;
-
-      function renderLightbox(index) {
-        if (!allItems.length) return;
-        activeIndex = (index + allItems.length) % allItems.length;
-        var item = allItems[activeIndex];
-        var img = item.querySelector('img');
-        if (lbImg && img) {
-          lbImg.src = img.getAttribute('src') || '';
-          lbImg.alt = img.getAttribute('alt') || '';
-        }
-        if (lbCat) lbCat.textContent = item.getAttribute('data-zone-label') || '';
-        if (lbTitle) lbTitle.textContent = item.getAttribute('data-campaign-title') || '';
-        if (lbBy && img) lbBy.textContent = img.getAttribute('alt') || '';
-        if (lbIdx) lbIdx.textContent = String(activeIndex + 1);
-        if (lbTotal) lbTotal.textContent = String(allItems.length);
-      }
-
-      root.addEventListener('click', function (e) {
-        var openBtn = e.target.closest('[data-look-open]');
-        if (openBtn) {
-          var li = openBtn.closest('[data-look-item]');
-          var idx = allItems.indexOf(li);
-          renderLightbox(idx >= 0 ? idx : 0);
-          if (typeof dialog.showModal === 'function') {
-            dialog.showModal();
-          } else {
-            dialog.setAttribute('open', '');
-          }
-          return;
-        }
-        if (e.target.closest('[data-lightbox-close]')) {
-          dialog.close();
-          return;
-        }
-        if (e.target.closest('[data-lightbox-prev]')) {
-          renderLightbox(activeIndex - 1);
-          return;
-        }
-        if (e.target.closest('[data-lightbox-next]')) {
-          renderLightbox(activeIndex + 1);
-        }
-      });
-
-      dialog.addEventListener('click', function (e) {
-        if (e.target === dialog) dialog.close();
-      });
-
-      document.addEventListener('keydown', function (e) {
-        if (!dialog.open) return;
-        if (e.key === 'ArrowLeft') {
-          e.preventDefault();
-          renderLightbox(activeIndex - 1);
-        } else if (e.key === 'ArrowRight') {
-          e.preventDefault();
-          renderLightbox(activeIndex + 1);
-        }
-      });
-    })();
-  </script>
+  <script src="js/main.js?v=12"></script>
 </body>
 </html>

@@ -317,7 +317,7 @@ header:not(:has(.header-inner)) nav a[aria-current="page"]::after {
 .link-arrow:hover { gap: 0.75rem; color: var(--celadon-text); }
 
 /* ==========================================================================
-   5. HERO & SECTIONS (TRANG CHỦ)
+   5. HERO BANNER & SECTIONS (TRANG CHỦ)
    ========================================================================== */
 .eyebrow {
   font-size: 0.75rem;
@@ -351,89 +351,85 @@ header:not(:has(.header-inner)) nav a[aria-current="page"]::after {
 }
 
 .hero-section {
-  padding: 2.75rem 0 4.5rem;
+  padding: 2rem 0 4.5rem;
   background:
     radial-gradient(65% 60% at 22% 0%, rgba(182, 210, 152, 0.55), transparent),
     radial-gradient(55% 55% at 88% 5%, rgba(15, 63, 63, 0.1), transparent);
 }
 @media (min-width: 1024px) {
-  .hero-section { padding: 4rem 0 5.5rem; }
+  .hero-section { padding: 2.75rem 0 5.5rem; }
 }
 
-.hero-top-grid {
+.hero-banner {
+  position: relative;
+  overflow: hidden;
+  border-radius: 2rem;
+  min-height: clamp(440px, 64vh, 600px);
   display: grid;
-  gap: 2rem;
-  align-items: end;
+  place-items: center;
+  padding: 3.5rem 1.75rem;
+  text-align: center;
+  background-color: var(--deep-teal);
+  border: 1px solid var(--color-line);
+  box-shadow: 0 28px 60px -30px rgba(15, 63, 63, 0.45);
 }
-@media (min-width: 960px) {
-  .hero-top-grid {
-    grid-template-columns: 1.25fr 0.85fr;
-    gap: 3.5rem;
-  }
-}
-
-.hero-title {
-  margin-top: 0.85rem;
-  font-size: clamp(2.85rem, 6.2vw, 5.25rem);
-  line-height: 1.03;
+@media (min-width: 768px) {
+  .hero-banner { padding: 5rem 3.5rem; }
 }
 
-.hero-side {
-  display: flex;
-  flex-direction: column;
-  gap: 1.5rem;
+.hero-banner-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.36;
+  transition: transform 0.8s var(--ease-soft);
+}
+.hero-banner:hover .hero-banner-bg { transform: scale(1.03); }
+
+.hero-banner::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(70% 80% at 50% 100%, rgba(182, 210, 152, 0.24), transparent),
+    linear-gradient(165deg, rgba(15, 63, 63, 0.85) 0%, rgba(15, 63, 63, 0.68) 55%, rgba(15, 63, 63, 0.88) 100%);
+  pointer-events: none;
 }
 
-.hero-desc {
-  font-size: 1.08rem;
+.hero-banner-content {
+  position: relative;
+  z-index: 2;
+  max-width: 46rem;
+  margin: 0 auto;
+}
+
+.hero-banner-title {
+  margin-top: 0.9rem;
+  font-size: clamp(2.65rem, 6vw, 4.85rem);
+  line-height: 1.08;
+  color: var(--beige);
+}
+.hero-banner-title .text-accent {
+  color: var(--celadon);
+}
+@media (min-width: 640px) {
+  .hero-banner-title .text-accent { white-space: nowrap; }
+}
+
+.hero-banner-desc {
+  margin: 1.25rem auto 2rem;
+  max-width: 36rem;
+  font-size: 1.05rem;
   line-height: 1.65;
-  color: var(--color-mute);
+  color: rgba(220, 226, 200, 0.92);
 }
 
 .hero-btns {
   display: flex;
   flex-wrap: wrap;
   gap: 0.75rem;
-}
-
-.hero-wide-frame {
-  margin: 2.75rem 0 0;
-  overflow: hidden;
-  border-radius: 1.5rem;
-  border: 1px solid var(--color-line);
-  background-color: var(--beige-card);
-  padding: 0.75rem;
-  box-shadow: 0 24px 50px -32px rgba(15, 63, 63, 0.35);
-}
-.hero-wide-frame img {
-  display: block;
-  width: 100%;
-  aspect-ratio: 16 / 9;
-  max-height: 540px;
-  object-fit: cover;
-  border-radius: 1.1rem;
-  transition: transform 0.7s var(--ease-soft);
-}
-.hero-wide-frame:hover img { transform: scale(1.02); }
-.hero-wide-caption {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.75rem;
-  padding: 0.85rem 0.5rem 0.25rem;
-  font-size: 0.875rem;
-  color: var(--color-mute);
-}
-.caption-tag {
-  display: inline-flex;
-  align-items: center;
-  padding: 0.3rem 0.85rem;
-  border-radius: 9999px;
-  background-color: var(--celadon);
-  color: var(--deep-teal);
-  font-size: 0.75rem;
-  font-weight: 700;
 }
 
 .hero-stats {
@@ -543,7 +539,6 @@ header:not(:has(.header-inner)) nav a[aria-current="page"]::after {
 .card-author strong { color: var(--deep-teal); }
 .card-author span { color: var(--color-mute); }
 
-/* Banner kêu gọi tái hiện dải chuyển sắc Forest Exhale */
 .cta-banner {
   border-radius: 2rem;
   background:
@@ -581,7 +576,7 @@ header:not(:has(.header-inner)) nav a[aria-current="page"]::after {
 }
 
 /* ==========================================================================
-   7. TRANG VỀ CHÚNG TÔI (about.html)
+   7. TRANG VỀ CHÚNG TÔI (about.html) & PAGE HERO CHUNG
    ========================================================================== */
 .page-hero {
   padding: 3.5rem 0 3rem;
@@ -600,7 +595,10 @@ header:not(:has(.header-inner)) nav a[aria-current="page"]::after {
 .page-hero-title {
   margin-top: 1rem;
   font-size: clamp(2.35rem, 5vw, 4rem);
-  line-height: 1.06;
+  line-height: 1.08;
+}
+@media (min-width: 640px) {
+  .page-hero-title .text-accent { white-space: nowrap; }
 }
 .page-hero-desc {
   max-width: 40rem;
@@ -658,12 +656,12 @@ header:not(:has(.header-inner)) nav a[aria-current="page"]::after {
 .team-body {
   padding-top: 1.1rem;
 }
+/* Xếp dọc đồng nhất Tên -> MSSV -> Vai trò cho cả 4 thành viên */
 .team-head {
   display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.5rem;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.45rem;
 }
 .team-head h3 {
   font-size: 1.35rem;
@@ -682,7 +680,7 @@ header:not(:has(.header-inner)) nav a[aria-current="page"]::after {
   letter-spacing: 0.04em;
 }
 .team-role {
-  margin-top: 0.35rem;
+  margin-top: 0.45rem;
   font-size: 0.875rem;
   color: var(--color-mute);
 }
