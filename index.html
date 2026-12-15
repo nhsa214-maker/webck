@@ -49,28 +49,101 @@
   </header>
 
   <main>
-    <!-- 1. HERO BANNER -->
+    <!-- 1. HERO BANNER SLIDER -->
     <section class="hero-section">
       <div class="container-x">
-        <div class="hero-banner reveal">
-          <img class="hero-banner-bg" src="images/evimage.jpg" alt="Hoạt động thu gom rác thải nhựa của dự án Xanh">
+        <div class="hero-slider" data-hero-slider aria-roledescription="carousel" aria-label="Chiến dịch nổi bật của Xanh">
 
-          <div class="hero-banner-content">
-            <p class="eyebrow-light">Dự án cộng đồng · TP. Hồ Chí Minh</p>
-            <h1 class="hero-banner-title">
-              Xanh.<br>
-              <span class="text-accent">Từ những điều nhỏ bé</span>
-            </h1>
-            <p class="hero-banner-desc">
-              Dự án cộng đồng thu gom rác thải nhựa, làm sạch kênh rạch và lan tỏa thói quen sống xanh bền vững tại TP. Hồ Chí Minh.
-            </p>
-            <div class="hero-btns justify-center">
-              <a href="contact.html" class="btn-light">Đăng ký tình nguyện viên</a>
-              <a href="detail.html" class="btn-outline-light">Xem các chiến dịch</a>
+          <!-- Ruy-băng góc trên bên phải -->
+          <div class="hero-ribbon" aria-hidden="true">
+            <span>Ra quân</span>
+            <strong>Cuối tuần</strong>
+            <small>07:00 · HCM</small>
+            <span class="ribbon-star">★</span>
+          </div>
+
+          <!-- Slide 1 -->
+          <div class="hero-slide is-active" data-slide>
+            <div class="hero-slide-text">
+              <h1 class="hero-banner-title">
+                Xanh.<br>
+                <span class="text-accent">Từ những điều nhỏ bé</span>
+              </h1>
+              <p class="hero-banner-desc">
+                Cùng thu gom rác thải nhựa, làm sạch kênh rạch và lan tỏa thói quen sống xanh bền vững tại TP. Hồ Chí Minh.
+              </p>
+              <div class="hero-btns">
+                <a href="contact.html" class="btn-primary">Đăng ký ngay</a>
+                <a href="detail.html" class="btn-outline">Xem chiến dịch</a>
+              </div>
             </div>
+            <div class="hero-slide-media">
+              <div class="hero-frame">
+                <img src="images/evimage.jpg" alt="Tình nguyện viên Xanh thu gom rác thải nhựa">
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="hero-slide" data-slide hidden>
+            <div class="hero-slide-text">
+              <h2 class="hero-banner-title">
+                Làm sạch<br>
+                <span class="text-accent">Kênh Nhiêu Lộc</span>
+              </h2>
+              <p class="hero-banner-desc">
+                Đợt ra quân Chủ nhật tuần này dọc tuyến bờ kè Trường Sa — trang bị đầy đủ găng tay, kẹp gắp và bao phân loại.
+              </p>
+              <div class="hero-btns">
+                <a href="detail.html#nhieu-loc" class="btn-primary">Xem lịch trình</a>
+                <a href="contact.html#meeting-points" class="btn-outline">Điểm tập kết</a>
+              </div>
+            </div>
+            <div class="hero-slide-media">
+              <div class="hero-frame">
+                <img src="images/don-rac-1.jpg" alt="Thu gom rác nhựa dọc bờ kè Kênh Nhiêu Lộc">
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 3 -->
+          <div class="hero-slide" data-slide hidden>
+            <div class="hero-slide-text">
+              <h2 class="hero-banner-title">
+                Phân loại sạch<br>
+                <span class="text-accent">1.2+ tấn nhựa</span>
+              </h2>
+              <p class="hero-banner-desc">
+                Tách riêng chai nhựa PET, nhựa cứng và túi nilon sạch để chuyển giao đúng quy trình đến đơn vị tái chế.
+              </p>
+              <div class="hero-btns">
+                <a href="achievements.html" class="btn-primary">Xem thành tựu</a>
+                <a href="about.html" class="btn-outline">Về đội ngũ Xanh</a>
+              </div>
+            </div>
+            <div class="hero-slide-media">
+              <div class="hero-frame">
+                <img src="images/don-rac-2.jpg" alt="Phân loại rác nhựa tái chế tại điểm tập kết">
+              </div>
+            </div>
+          </div>
+
+          <!-- Mũi tên trái / phải -->
+          <button type="button" class="hero-arrow hero-arrow-prev" data-hero-prev aria-label="Slide trước">‹</button>
+          <button type="button" class="hero-arrow hero-arrow-next" data-hero-next aria-label="Slide tiếp theo">›</button>
+
+          <!-- Thanh tiến trình + nút tạm dừng dưới đáy banner -->
+          <div class="hero-controls">
+            <div class="hero-bars" role="tablist" aria-label="Chọn slide">
+              <button type="button" class="hero-bar is-active" data-hero-dot="0" aria-label="Slide 1" aria-selected="true"><span></span></button>
+              <button type="button" class="hero-bar" data-hero-dot="1" aria-label="Slide 2" aria-selected="false"><span></span></button>
+              <button type="button" class="hero-bar" data-hero-dot="2" aria-label="Slide 3" aria-selected="false"><span></span></button>
+            </div>
+            <button type="button" class="hero-pause" data-hero-pause aria-label="Tạm dừng tự động chuyển">❚❚</button>
           </div>
         </div>
 
+        <!-- Dải số liệu ngay dưới Hero Banner -->
         <dl class="hero-stats reveal">
           <div>
             <dt>Đợt ra quân</dt>
