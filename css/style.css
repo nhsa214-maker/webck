@@ -1,39 +1,42 @@
 /* ==========================================================================
-   1. BẢNG MÀU XANH LÁ (50 -> 700)
-   50 #F7FDE8 · 100 #ECFACD · 200 #DAF5A1 · 300 #BFEC6A
-   400 #A5DE3D · 500 #86C41E · 600 #679C14 · 700 #4E7714
+   1. BẢNG MÀU FOREST EXHALE
+   Deep Teal #0F3F3F · Celadon #B6D298 · Beige #DCE2C8
    ========================================================================== */
 :root {
-  --green-50: #F7FDE8;
-  --green-100: #ECFACD;
-  --green-200: #DAF5A1;
-  --green-300: #BFEC6A;
-  --green-400: #A5DE3D;
-  --green-500: #86C41E;
-  --green-600: #679C14;
-  --green-700: #4E7714;
-  --green-800: #334f0b;
-  --green-900: #1e3107;
+  --deep-teal: #0F3F3F;
+  --celadon: #B6D298;
+  --beige: #DCE2C8;
 
-  /* Giữ biến cũ để tương thích mọi trang */
-  --g1: var(--green-700);
-  --g2: var(--green-500);
-  --ph: var(--green-50);
+  /* Sắc độ phụ trợ để giữ độ tương phản chữ và phân lớp thẻ */
+  --deep-teal-soft: #1a5452;
+  --celadon-text: #3d6338;
+  --beige-card: #e8ede0;
+  --beige-elevated: #f1f5ea;
+
+  /* Ánh xạ vào hệ biến chung của 5 trang */
+  --dark-green: var(--deep-teal);
+  --moss-green: var(--celadon-text);
+  --rosy-brown: var(--celadon);
+  --midnight-blue: var(--deep-teal);
+
+  --g1: var(--deep-teal);
+  --g2: var(--celadon);
+  --ph: var(--beige);
   --r: 20px;
 
   --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
   --font-display: "Fraunces", Georgia, serif;
 
-  --color-shell: var(--green-50);
-  --color-cream: var(--green-100);
-  --color-blush: var(--green-200);
-  --color-tint-300: var(--green-300);
-  --color-line: rgba(78, 119, 20, 0.22);
-  --color-ink: var(--green-900);
-  --color-mute: #44611b;
-  --color-plum: var(--green-700);
-  --color-plum-dark: var(--green-800);
-  --color-sage: var(--green-500);
+  --color-shell: var(--beige);
+  --color-cream: var(--beige-card);
+  --color-blush: var(--celadon);
+  --color-rose-tint: rgba(182, 210, 152, 0.35);
+  --color-line: rgba(15, 63, 63, 0.18);
+  --color-ink: var(--deep-teal);
+  --color-mute: #335754;
+  --color-plum: var(--deep-teal);
+  --color-plum-dark: #092929;
+  --color-sage: var(--celadon);
 
   --header-h: 4.5rem;
   --ease-soft: cubic-bezier(.2, .7, .2, 1);
@@ -59,14 +62,14 @@ h1, h2, h3, .font-display {
   font-weight: 600;
   line-height: 1.12;
   letter-spacing: -0.02em;
-  color: var(--green-900);
+  color: var(--deep-teal);
   margin: 0;
 }
 p { margin: 0; }
 a { color: inherit; }
 img, video, iframe { max-width: 100%; }
-::selection { background: var(--green-600); color: var(--green-50); }
-:focus-visible { outline: 2px solid var(--green-700); outline-offset: 3px; border-radius: 4px; }
+::selection { background: var(--deep-teal); color: var(--celadon); }
+:focus-visible { outline: 2px solid var(--deep-teal); outline-offset: 3px; border-radius: 4px; }
 summary { cursor: pointer; list-style: none; }
 summary::-webkit-details-marker { display: none; }
 [hidden] { display: none !important; }
@@ -81,7 +84,7 @@ summary::-webkit-details-marker { display: none; }
   .container-x { padding: 0 2rem; }
 }
 
-.text-accent { color: var(--green-600); font-style: italic; font-weight: 500; }
+.text-accent { color: var(--celadon-text); font-style: italic; font-weight: 500; }
 .text-center { text-align: center; }
 .justify-center { justify-content: center; }
 .w-full { width: 100%; }
@@ -91,21 +94,21 @@ summary::-webkit-details-marker { display: none; }
 .pt-0 { padding-top: 0 !important; }
 
 /* ==========================================================================
-   3. HEADER & LOGO CHỮ X MÀU XANH
+   3. HEADER & LOGO CHỮ X
    ========================================================================== */
 header, .site-header {
   position: sticky;
   top: 0;
   z-index: 40;
   border-bottom: 1px solid transparent;
-  background-color: rgba(247, 253, 232, 0.9);
+  background-color: rgba(220, 226, 200, 0.9);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   transition: box-shadow 0.3s ease, border-color 0.3s ease, background-color 0.3s ease;
 }
 header.is-scrolled, .site-header.is-scrolled {
   border-bottom-color: var(--color-line);
-  box-shadow: 0 10px 30px -24px rgba(78, 119, 20, 0.45);
+  box-shadow: 0 10px 30px -24px rgba(15, 63, 63, 0.4);
 }
 header.menu-open, header:has(nav.open) {
   background-color: var(--color-shell);
@@ -134,9 +137,9 @@ header:not(:has(.header-inner)) {
   width: 2.75rem;
   height: 2.75rem;
   border-radius: 0.8rem;
-  background-color: var(--green-200);
-  border: 1px solid rgba(78, 119, 20, 0.25);
-  color: var(--green-700);
+  background-color: var(--celadon);
+  border: 1px solid rgba(15, 63, 63, 0.2);
+  color: var(--deep-teal);
   font-family: var(--font-sans);
   font-size: 1.5rem;
   font-weight: 800;
@@ -145,8 +148,8 @@ header:not(:has(.header-inner)) {
   transition: background-color 0.25s ease, color 0.25s ease, transform 0.25s ease;
 }
 .brand:hover, header:not(:has(.header-inner)) > a:hover {
-  background-color: var(--green-700);
-  color: var(--green-50);
+  background-color: var(--deep-teal);
+  color: var(--beige);
   transform: translateY(-1px);
 }
 
@@ -166,7 +169,7 @@ header:not(:has(.header-inner)) {
   font-size: 0.875rem;
   font-weight: 600;
   letter-spacing: 0.03em;
-  color: var(--green-900);
+  color: var(--deep-teal);
   text-decoration: none;
   transition: color 0.25s ease;
 }
@@ -177,7 +180,7 @@ header:not(:has(.header-inner)) {
   right: 0;
   bottom: -2px;
   height: 2.5px;
-  background-color: var(--green-500);
+  background-color: var(--celadon-text);
   transform: scaleX(0);
   transform-origin: left;
   transition: transform 0.3s ease;
@@ -185,7 +188,7 @@ header:not(:has(.header-inner)) {
 .nav-link:hover, .nav-link[aria-current="page"],
 header:not(:has(.header-inner)) nav a:hover,
 header:not(:has(.header-inner)) nav a[aria-current="page"] {
-  color: var(--green-700);
+  color: var(--celadon-text);
 }
 .nav-link:hover::after, .nav-link[aria-current="page"]::after,
 header:not(:has(.header-inner)) nav a:hover::after,
@@ -208,12 +211,12 @@ header:not(:has(.header-inner)) nav a[aria-current="page"]::after {
   border: 0;
   border-radius: 9999px;
   background: transparent;
-  color: var(--green-700);
+  color: var(--deep-teal);
   font-size: 1.4rem;
   cursor: pointer;
   transition: background-color 0.25s ease;
 }
-.menu-toggle:hover { background-color: var(--green-200); }
+.menu-toggle:hover { background-color: var(--celadon); }
 
 .mobile-menu {
   position: fixed;
@@ -232,10 +235,10 @@ header:not(:has(.header-inner)) nav a[aria-current="page"]::after {
   padding: 1rem 0;
   font-family: var(--font-display);
   font-size: 1.75rem;
-  color: var(--green-900);
+  color: var(--deep-teal);
   text-decoration: none;
 }
-.mobile-link[aria-current="page"] { color: var(--green-600); }
+.mobile-link[aria-current="page"] { color: var(--celadon-text); }
 .menu-is-open, body:has(header nav.open) { overflow: hidden; }
 
 /* ==========================================================================
@@ -257,43 +260,44 @@ header:not(:has(.header-inner)) nav a[aria-current="page"]::after {
 }
 
 .btn, .btn-primary, .campaign-register, button[type="submit"], .campaign-details summary {
-  border: 0;
-  background-color: var(--green-700);
-  color: var(--green-50);
+  border: 1.5px solid var(--deep-teal);
+  background-color: var(--deep-teal);
+  color: var(--beige);
 }
 .btn:hover, .btn-primary:hover, .campaign-register:hover, button[type="submit"]:hover, .campaign-details summary:hover {
-  background-color: var(--green-600);
-  color: #fff;
+  border-color: var(--deep-teal);
+  background-color: var(--celadon);
+  color: var(--deep-teal);
   transform: translateY(-1px);
 }
 
 .btn-outline {
-  border: 1.5px solid var(--green-700);
+  border: 1.5px solid var(--deep-teal);
   background: transparent;
-  color: var(--green-700);
+  color: var(--deep-teal);
 }
 .btn-outline:hover {
-  background-color: var(--green-700);
-  color: var(--green-50);
+  background-color: var(--deep-teal);
+  color: var(--beige);
 }
 
 .btn-light {
   border: 0;
-  background-color: var(--green-300);
-  color: var(--green-900);
+  background-color: var(--celadon);
+  color: var(--deep-teal);
 }
 .btn-light:hover {
-  background-color: var(--green-400);
-  color: var(--green-900);
+  background-color: var(--beige);
+  color: var(--deep-teal);
 }
 
 .btn-outline-light {
-  border: 1.5px solid var(--green-300);
+  border: 1.5px solid var(--celadon);
   background: transparent;
-  color: var(--green-50);
+  color: var(--beige);
 }
 .btn-outline-light:hover {
-  background-color: rgba(191, 236, 106, 0.2);
+  background-color: rgba(182, 210, 152, 0.2);
   color: #fff;
   border-color: #fff;
 }
@@ -305,12 +309,12 @@ header:not(:has(.header-inner)) nav a[aria-current="page"]::after {
   margin-top: 1rem;
   font-size: 0.875rem;
   font-weight: 700;
-  color: var(--green-700);
+  color: var(--deep-teal);
   text-decoration: none;
   transition: gap 0.25s ease, color 0.25s ease;
 }
 .link-arrow::after { content: "→"; }
-.link-arrow:hover { gap: 0.75rem; color: var(--green-500); }
+.link-arrow:hover { gap: 0.75rem; color: var(--celadon-text); }
 
 /* ==========================================================================
    5. HERO & SECTIONS (TRANG CHỦ)
@@ -320,7 +324,7 @@ header:not(:has(.header-inner)) nav a[aria-current="page"]::after {
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.2em;
-  color: var(--green-600);
+  color: var(--celadon-text);
 }
 .section-title {
   margin-top: 0.65rem;
@@ -329,7 +333,7 @@ header:not(:has(.header-inner)) nav a[aria-current="page"]::after {
 }
 .section-space { padding: 4.5rem 0; }
 .section-cream {
-  background-color: var(--green-100);
+  background-color: var(--beige-card);
   padding: 4.5rem 0;
   border-top: 1px solid var(--color-line);
   border-bottom: 1px solid var(--color-line);
@@ -349,8 +353,8 @@ header:not(:has(.header-inner)) nav a[aria-current="page"]::after {
 .hero-section {
   padding: 2.75rem 0 4.5rem;
   background:
-    radial-gradient(65% 60% at 25% 0%, rgba(191, 236, 106, 0.42), transparent),
-    radial-gradient(55% 55% at 85% 5%, rgba(218, 245, 161, 0.55), transparent);
+    radial-gradient(65% 60% at 22% 0%, rgba(182, 210, 152, 0.55), transparent),
+    radial-gradient(55% 55% at 88% 5%, rgba(15, 63, 63, 0.1), transparent);
 }
 @media (min-width: 1024px) {
   .hero-section { padding: 4rem 0 5.5rem; }
@@ -397,9 +401,9 @@ header:not(:has(.header-inner)) nav a[aria-current="page"]::after {
   overflow: hidden;
   border-radius: 1.5rem;
   border: 1px solid var(--color-line);
-  background-color: var(--green-100);
+  background-color: var(--beige-card);
   padding: 0.75rem;
-  box-shadow: 0 24px 50px -32px rgba(78, 119, 20, 0.35);
+  box-shadow: 0 24px 50px -32px rgba(15, 63, 63, 0.35);
 }
 .hero-wide-frame img {
   display: block;
@@ -426,8 +430,8 @@ header:not(:has(.header-inner)) nav a[aria-current="page"]::after {
   align-items: center;
   padding: 0.3rem 0.85rem;
   border-radius: 9999px;
-  background-color: var(--green-300);
-  color: var(--green-900);
+  background-color: var(--celadon);
+  color: var(--deep-teal);
   font-size: 0.75rem;
   font-weight: 700;
 }
@@ -451,7 +455,7 @@ header:not(:has(.header-inner)) nav a[aria-current="page"]::after {
   margin: 0.35rem 0 0;
   font-family: var(--font-display);
   font-size: clamp(1.35rem, 2.5vw, 1.85rem);
-  color: var(--green-700);
+  color: var(--deep-teal);
 }
 .stat-sub {
   display: block;
@@ -482,14 +486,14 @@ header:not(:has(.header-inner)) nav a[aria-current="page"]::after {
   padding: 1.75rem;
   border-radius: 1.5rem;
   border: 1px solid var(--color-line);
-  background-color: var(--green-100);
+  background-color: var(--beige-card);
   transition: border-color 0.3s ease, transform 0.3s var(--ease-soft), box-shadow 0.3s ease;
 }
-.section-cream .card { background-color: var(--green-50); }
+.section-cream .card { background-color: var(--beige-elevated); }
 .card:hover {
-  border-color: var(--green-500);
+  border-color: var(--deep-teal);
   transform: translateY(-2px);
-  box-shadow: 0 18px 36px -26px rgba(78, 119, 20, 0.3);
+  box-shadow: 0 18px 36px -26px rgba(15, 63, 63, 0.28);
 }
 .card-icon {
   display: grid;
@@ -498,8 +502,8 @@ header:not(:has(.header-inner)) nav a[aria-current="page"]::after {
   height: 2.85rem;
   margin-bottom: 1.25rem;
   border-radius: 0.85rem;
-  background-color: var(--green-200);
-  color: var(--green-700);
+  background-color: var(--celadon);
+  color: var(--deep-teal);
 }
 .card h3 {
   margin-top: 0.45rem;
@@ -521,7 +525,7 @@ header:not(:has(.header-inner)) nav a[aria-current="page"]::after {
   font-size: 0.825rem;
   color: var(--color-mute);
 }
-.card-meta span:last-child { font-weight: 700; color: var(--green-700); }
+.card-meta span:last-child { font-weight: 700; color: var(--deep-teal); }
 
 .card-quote {
   flex: 1;
@@ -530,21 +534,22 @@ header:not(:has(.header-inner)) nav a[aria-current="page"]::after {
   font-size: 1.2rem;
   font-weight: 500;
   line-height: 1.45;
-  color: var(--green-900);
+  color: var(--deep-teal);
 }
 .card-author {
   margin-top: 1.35rem;
   font-size: 0.85rem;
 }
-.card-author strong { color: var(--green-700); }
+.card-author strong { color: var(--deep-teal); }
 .card-author span { color: var(--color-mute); }
 
+/* Banner kêu gọi tái hiện dải chuyển sắc Forest Exhale */
 .cta-banner {
   border-radius: 2rem;
   background:
-    radial-gradient(65% 90% at 50% 0%, rgba(165, 222, 61, 0.25), transparent),
-    linear-gradient(155deg, var(--green-700), var(--green-900));
-  color: var(--green-50);
+    radial-gradient(75% 95% at 85% 100%, rgba(182, 210, 152, 0.28), transparent),
+    linear-gradient(155deg, var(--deep-teal) 0%, #194d48 65%, #2f6250 100%);
+  color: var(--beige);
   padding: 3.5rem 2rem;
   text-align: center;
 }
@@ -560,18 +565,18 @@ header:not(:has(.header-inner)) nav a[aria-current="page"]::after {
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.22em;
-  color: var(--green-300);
+  color: var(--celadon);
 }
 .banner-title {
   margin-top: 0.75rem;
-  color: var(--green-50);
+  color: var(--beige);
   font-size: clamp(2rem, 4vw, 3rem);
   line-height: 1.12;
 }
 .banner-desc {
   margin: 1.125rem auto 2rem;
   max-width: 34rem;
-  color: rgba(247, 253, 232, 0.88);
+  color: rgba(220, 226, 200, 0.88);
   font-size: 1.05rem;
 }
 
@@ -581,8 +586,8 @@ header:not(:has(.header-inner)) nav a[aria-current="page"]::after {
 .page-hero {
   padding: 3.5rem 0 3rem;
   background:
-    radial-gradient(65% 60% at 25% 0%, rgba(191, 236, 106, 0.42), transparent),
-    radial-gradient(55% 55% at 85% 5%, rgba(218, 245, 161, 0.55), transparent);
+    radial-gradient(65% 60% at 22% 0%, rgba(182, 210, 152, 0.55), transparent),
+    radial-gradient(55% 55% at 88% 5%, rgba(15, 63, 63, 0.1), transparent);
 }
 @media (min-width: 1024px) {
   .page-hero { padding: 5rem 0 4rem; }
@@ -616,12 +621,12 @@ header:not(:has(.header-inner)) nav a[aria-current="page"]::after {
 }
 .team-bar-title {
   font-size: 1.5rem;
-  color: var(--green-900);
+  color: var(--deep-teal);
 }
 .team-count {
   font-size: 0.875rem;
   font-weight: 700;
-  color: var(--green-600);
+  color: var(--celadon-text);
 }
 
 .team-grid {
@@ -638,7 +643,7 @@ header:not(:has(.header-inner)) nav a[aria-current="page"]::after {
   overflow: hidden;
   border-radius: 1.35rem;
   border: 1px solid var(--color-line);
-  background-color: var(--green-100);
+  background-color: var(--beige-card);
 }
 .team-photo-wrap img {
   display: block;
@@ -662,15 +667,15 @@ header:not(:has(.header-inner)) nav a[aria-current="page"]::after {
 }
 .team-head h3 {
   font-size: 1.35rem;
-  color: var(--green-900);
+  color: var(--deep-teal);
 }
 .level-badge {
   display: inline-flex;
   align-items: center;
   padding: 0.25rem 0.7rem;
   border-radius: 9999px;
-  background-color: var(--green-200);
-  color: var(--green-700);
+  background-color: var(--celadon);
+  color: var(--deep-teal);
   font-family: var(--font-sans);
   font-size: 0.75rem;
   font-weight: 700;
@@ -693,7 +698,7 @@ header:not(:has(.header-inner)) nav a[aria-current="page"]::after {
   font-family: var(--font-display);
   font-size: 1.65rem;
   font-weight: 600;
-  color: var(--green-700);
+  color: var(--deep-teal);
 }
 
 .join-box {
@@ -703,7 +708,7 @@ header:not(:has(.header-inner)) nav a[aria-current="page"]::after {
   padding: 2.25rem;
   border-radius: 2rem;
   border: 1px solid var(--color-line);
-  background-color: var(--green-100);
+  background-color: var(--beige-card);
 }
 @media (min-width: 1024px) {
   .join-box {
@@ -714,7 +719,7 @@ header:not(:has(.header-inner)) nav a[aria-current="page"]::after {
 }
 .join-title {
   font-size: clamp(1.65rem, 3vw, 2.15rem);
-  color: var(--green-900);
+  color: var(--deep-teal);
 }
 .join-desc {
   margin-top: 0.75rem;
@@ -724,14 +729,14 @@ header:not(:has(.header-inner)) nav a[aria-current="page"]::after {
 }
 
 /* ==========================================================================
-   8. TRANG CHIẾN DỊCH & LIGHTBOX (detail.html)
+   8. TRANG CHIẾN DỊCH & THƯ VIỆN ẢNH LIGHTBOX (detail.html)
    ========================================================================== */
 .demo-note {
   display: inline-block;
   padding: 0.35rem 1rem;
   border-radius: 9999px;
-  background-color: var(--green-200);
-  color: var(--green-900);
+  background-color: var(--celadon);
+  color: var(--deep-teal);
   font-size: 0.85rem;
 }
 
@@ -743,7 +748,7 @@ header:not(:has(.header-inner)) nav a[aria-current="page"]::after {
   padding: 2rem;
   border-radius: 1.75rem;
   border: 1px solid var(--color-line);
-  background-color: var(--green-100);
+  background-color: var(--beige-card);
   scroll-margin-top: 6rem;
 }
 @media (min-width: 768px) {
@@ -759,7 +764,7 @@ header:not(:has(.header-inner)) nav a[aria-current="page"]::after {
 .campaign-heading {
   margin-top: 0.45rem;
   font-size: clamp(1.65rem, 3.2vw, 2.35rem);
-  color: var(--green-900);
+  color: var(--deep-teal);
 }
 .campaign-time {
   margin-top: 0.35rem;
@@ -779,34 +784,34 @@ header:not(:has(.header-inner)) nav a[aria-current="page"]::after {
   height: 2.75rem;
   border-radius: 9999px;
   border: 1px solid var(--color-line);
-  background-color: var(--green-50);
-  color: var(--green-900);
+  background-color: var(--color-shell);
+  color: var(--deep-teal);
   cursor: pointer;
   transition: all 0.25s ease;
 }
 .icon-btn:hover {
-  border-color: var(--green-600);
-  background-color: var(--green-200);
+  border-color: var(--deep-teal);
+  background-color: var(--celadon);
 }
 
 .campaign-card .campaign-details { margin-top: 1.25rem; }
 .campaign-card .campaign-details summary {
   background-color: transparent;
-  border: 1.5px solid var(--green-700);
-  color: var(--green-700);
+  border: 1.5px solid var(--deep-teal);
+  color: var(--deep-teal);
   padding: 0.65rem 1.35rem;
 }
 .campaign-card .campaign-details summary:hover,
 .campaign-card .campaign-details[open] summary {
-  background-color: var(--green-700);
-  color: var(--green-50);
+  background-color: var(--deep-teal);
+  color: var(--beige);
 }
 .campaign-card .campaign-content {
   margin-top: 1.25rem;
   padding: 1.5rem;
   border-radius: 1.25rem;
   border: 1px solid var(--color-line);
-  background-color: var(--green-50);
+  background-color: var(--beige-elevated);
   max-width: 100%;
 }
 .campaign-card .campaign-content h3 {
@@ -820,7 +825,7 @@ header:not(:has(.header-inner)) nav a[aria-current="page"]::after {
 }
 .inline-link {
   font-weight: 600;
-  color: var(--green-700);
+  color: var(--deep-teal);
   text-decoration: underline;
   text-underline-offset: 3px;
 }
@@ -830,7 +835,7 @@ header:not(:has(.header-inner)) nav a[aria-current="page"]::after {
   margin-bottom: 0.5rem;
   text-align: left;
   font-weight: 700;
-  color: var(--green-900);
+  color: var(--deep-teal);
 }
 .campaign-schedule th, .campaign-schedule td {
   padding: 0.75rem 1rem;
@@ -838,8 +843,8 @@ header:not(:has(.header-inner)) nav a[aria-current="page"]::after {
   border-bottom: 1px solid var(--color-line);
 }
 .campaign-schedule thead th {
-  background-color: var(--green-700);
-  color: var(--green-50);
+  background-color: var(--deep-teal);
+  color: var(--beige);
 }
 
 .look-grid {
@@ -861,7 +866,7 @@ header:not(:has(.header-inner)) nav a[aria-current="page"]::after {
   border: 1px solid var(--color-line);
   border-radius: 1.25rem;
   overflow: hidden;
-  background-color: var(--green-50);
+  background-color: var(--beige-elevated);
   cursor: zoom-in;
 }
 .look-open img {
@@ -884,12 +889,12 @@ header:not(:has(.header-inner)) nav a[aria-current="page"]::after {
   padding: 0;
   border: 1px solid var(--color-line);
   border-radius: 1.75rem;
-  background-color: var(--green-50);
-  color: var(--green-900);
-  box-shadow: 0 30px 70px -25px rgba(30, 49, 7, 0.55);
+  background-color: var(--beige-elevated);
+  color: var(--deep-teal);
+  box-shadow: 0 30px 70px -25px rgba(15, 63, 63, 0.55);
 }
 .lightbox::backdrop {
-  background-color: rgba(30, 49, 7, 0.72);
+  background-color: rgba(15, 63, 63, 0.72);
   backdrop-filter: blur(4px);
 }
 .lightbox-inner {
@@ -906,7 +911,7 @@ header:not(:has(.header-inner)) nav a[aria-current="page"]::after {
   min-height: 280px;
   max-height: 520px;
   object-fit: cover;
-  background-color: var(--green-900);
+  background-color: var(--deep-teal);
 }
 .lightbox-side {
   display: flex;
@@ -969,7 +974,7 @@ header:not(:has(.header-inner)) nav a[aria-current="page"]::after {
   padding: 1rem;
   border-radius: 1.75rem;
   border: 1px solid var(--color-line);
-  background-color: var(--green-200);
+  background-color: var(--celadon);
 }
 .ach-photo {
   display: block;
@@ -984,7 +989,7 @@ header:not(:has(.header-inner)) nav a[aria-current="page"]::after {
   margin-top: 1.25rem;
   font-size: 1.05rem;
   line-height: 1.72;
-  color: var(--green-900);
+  color: var(--deep-teal);
 }
 .ach-text {
   margin-top: 1rem;
@@ -1012,7 +1017,7 @@ header:not(:has(.header-inner)) nav a[aria-current="page"]::after {
   font-family: var(--font-display);
   font-size: 1.75rem;
   font-weight: 600;
-  color: var(--green-700);
+  color: var(--deep-teal);
 }
 
 .ach-records-head {
@@ -1032,7 +1037,7 @@ header:not(:has(.header-inner)) nav a[aria-current="page"]::after {
   padding: 1rem;
   border-radius: 1.5rem;
   border: 1px solid var(--color-line);
-  background-color: var(--green-50);
+  background-color: var(--beige-elevated);
   display: flex;
   flex-direction: column;
 }
@@ -1043,7 +1048,7 @@ header:not(:has(.header-inner)) nav a[aria-current="page"]::after {
   aspect-ratio: 16 / 10;
   object-fit: cover;
   border-radius: 1.1rem;
-  background-color: var(--green-900);
+  background-color: var(--deep-teal);
 }
 .media-caption {
   margin-top: 0.85rem;
@@ -1058,7 +1063,7 @@ header:not(:has(.header-inner)) nav a[aria-current="page"]::after {
   padding: 1.5rem 1.75rem;
   border-radius: 1.5rem;
   border: 1px solid var(--color-line);
-  background-color: var(--green-50);
+  background-color: var(--beige-elevated);
   display: grid;
   align-items: center;
   gap: 1.25rem;
@@ -1074,7 +1079,7 @@ header:not(:has(.header-inner)) nav a[aria-current="page"]::after {
   font-family: var(--font-display);
   font-size: 1.25rem;
   font-weight: 600;
-  color: var(--green-900);
+  color: var(--deep-teal);
 }
 .audio-card audio {
   display: block;
@@ -1086,8 +1091,8 @@ header:not(:has(.header-inner)) nav a[aria-current="page"]::after {
   border-radius: 2rem;
   border: 1px solid var(--color-line);
   background:
-    radial-gradient(65% 90% at 50% 0%, rgba(165, 222, 61, 0.35), transparent),
-    var(--green-200);
+    radial-gradient(65% 90% at 50% 0%, rgba(220, 226, 200, 0.45), transparent),
+    var(--celadon);
   padding: 3rem 2rem;
   text-align: center;
 }
@@ -1101,12 +1106,13 @@ header:not(:has(.header-inner)) nav a[aria-current="page"]::after {
   font-size: clamp(1.65rem, 3.2vw, 2.35rem);
   font-weight: 600;
   line-height: 1.28;
-  color: var(--green-900);
+  color: var(--deep-teal);
 }
 .quote-banner-source {
   margin-top: 1rem;
   font-size: 0.9rem;
-  color: var(--color-mute);
+  color: var(--deep-teal);
+  opacity: 0.85;
 }
 
 /* ==========================================================================
@@ -1132,9 +1138,9 @@ header:not(:has(.header-inner)) nav a[aria-current="page"]::after {
   padding: 2.25rem;
   border-radius: 1.75rem;
   background:
-    radial-gradient(75% 70% at 15% 0%, rgba(165, 222, 61, 0.25), transparent),
-    linear-gradient(160deg, var(--green-700), var(--green-900));
-  color: var(--green-50);
+    radial-gradient(85% 75% at 15% 100%, rgba(182, 210, 152, 0.28), transparent),
+    linear-gradient(160deg, var(--deep-teal) 0%, #1b4f4a 65%, #2f6250 100%);
+  color: var(--beige);
 }
 @media (min-width: 768px) {
   .contact-card { padding: 2.75rem; }
@@ -1142,20 +1148,20 @@ header:not(:has(.header-inner)) nav a[aria-current="page"]::after {
 .contact-card-title {
   margin-top: 0.65rem;
   font-size: clamp(1.85rem, 3vw, 2.4rem);
-  color: var(--green-50);
+  color: var(--beige);
 }
 .contact-card-desc {
   margin-top: 1rem;
   font-size: 0.95rem;
   line-height: 1.68;
-  color: rgba(247, 253, 232, 0.86);
+  color: rgba(220, 226, 200, 0.88);
 }
 
 .contact-methods {
   display: grid;
   gap: 1.25rem;
   padding-top: 1.75rem;
-  border-top: 1px solid rgba(247, 253, 232, 0.2);
+  border-top: 1px solid rgba(220, 226, 200, 0.22);
   font-style: normal;
 }
 .contact-method-item {
@@ -1168,18 +1174,18 @@ header:not(:has(.header-inner)) nav a[aria-current="page"]::after {
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.16em;
-  color: var(--green-300);
+  color: var(--celadon);
 }
 .contact-value,
 .contact-value-text {
   font-family: var(--font-display);
   font-size: 1.25rem;
   font-weight: 500;
-  color: var(--green-50);
+  color: var(--beige);
   text-decoration: none;
 }
 .contact-value:hover {
-  color: var(--green-300);
+  color: var(--celadon);
   text-decoration: underline;
   text-underline-offset: 4px;
 }
@@ -1188,7 +1194,7 @@ header:not(:has(.header-inner)) nav a[aria-current="page"]::after {
   padding: 2.25rem;
   border-radius: 1.75rem;
   border: 1px solid var(--color-line);
-  background-color: var(--green-100);
+  background-color: var(--beige-card);
   scroll-margin-top: 6rem;
 }
 @media (min-width: 768px) {
@@ -1224,7 +1230,7 @@ label {
   margin-bottom: 0.375rem;
   font-size: 0.875rem;
   font-weight: 600;
-  color: var(--green-900);
+  color: var(--deep-teal);
 }
 input[type="text"], input[type="tel"], input[type="email"], input[type="number"], select, textarea {
   width: 100%;
@@ -1232,15 +1238,15 @@ input[type="text"], input[type="tel"], input[type="email"], input[type="number"]
   padding: 0.75rem 1rem;
   border-radius: 0.75rem;
   border: 1px solid var(--color-line);
-  background-color: var(--green-50);
-  color: var(--green-900);
+  background-color: var(--beige-elevated);
+  color: var(--deep-teal);
   font: 500 0.95rem var(--font-sans);
 }
 input:focus, select:focus, textarea:focus {
   outline: none;
   background-color: #fff;
-  border-color: var(--green-600);
-  box-shadow: 0 0 0 3px rgba(134, 196, 30, 0.25);
+  border-color: var(--deep-teal);
+  box-shadow: 0 0 0 3px rgba(182, 210, 152, 0.45);
 }
 .field-hint {
   display: block;
@@ -1258,7 +1264,7 @@ input:focus, select:focus, textarea:focus {
   width: 1.125rem;
   height: 1.125rem;
   margin-top: 0.2rem;
-  accent-color: var(--green-700);
+  accent-color: var(--deep-teal);
 }
 .registration .form-consent label {
   margin: 0;
@@ -1271,10 +1277,10 @@ input:focus, select:focus, textarea:focus {
   margin-top: 1rem;
   padding: 1rem;
   border-radius: 0.75rem;
-  border-left: 5px solid var(--green-500);
-  background: var(--green-50);
+  border-left: 5px solid var(--deep-teal);
+  background: var(--celadon);
   font-weight: 600;
-  color: var(--green-900);
+  color: var(--deep-teal);
 }
 
 .meeting-points { scroll-margin-top: 5rem; }
@@ -1298,16 +1304,16 @@ input:focus, select:focus, textarea:focus {
   padding: 0.5rem 1.125rem;
   border-radius: 9999px;
   border: 1px solid var(--color-line);
-  background-color: var(--green-50);
+  background-color: var(--beige-elevated);
   font-size: 0.875rem;
   font-weight: 600;
   text-decoration: none;
   transition: all 0.25s ease;
 }
 .location-nav a:hover {
-  border-color: var(--green-700);
-  background-color: var(--green-700);
-  color: var(--green-50);
+  border-color: var(--deep-teal);
+  background-color: var(--deep-teal);
+  color: var(--beige);
 }
 
 .plastic-guide {
@@ -1315,14 +1321,14 @@ input:focus, select:focus, textarea:focus {
   padding: 1.25rem 1.5rem;
   border-radius: 1.5rem;
   border: 1px solid var(--color-line);
-  background-color: var(--green-50);
+  background-color: var(--beige-elevated);
 }
 .plastic-guide summary {
   display: flex;
   justify-content: space-between;
   align-items: center;
   font-weight: 700;
-  color: var(--green-900);
+  color: var(--deep-teal);
 }
 .plastic-guide summary::after { content: "+"; font-size: 1.4rem; }
 .plastic-guide[open] summary::after { transform: rotate(45deg); }
@@ -1345,13 +1351,13 @@ input:focus, select:focus, textarea:focus {
   padding: 1.75rem;
   border-radius: 1.5rem;
   border: 1px solid var(--color-line);
-  background-color: var(--green-50);
+  background-color: var(--beige-elevated);
   scroll-margin-top: 6rem;
   transition: border-color 0.3s ease, box-shadow 0.3s ease;
 }
 .location-card:hover {
-  border-color: var(--green-500);
-  box-shadow: 0 18px 36px -26px rgba(78, 119, 20, 0.3);
+  border-color: var(--deep-teal);
+  box-shadow: 0 18px 36px -26px rgba(15, 63, 63, 0.28);
 }
 .location-card-head {
   display: flex;
@@ -1364,23 +1370,23 @@ input:focus, select:focus, textarea:focus {
 .location-campaign-link {
   font-size: 0.825rem;
   font-weight: 700;
-  color: var(--green-700);
+  color: var(--deep-teal);
   text-decoration: none;
 }
 .location-campaign-link:hover {
-  color: var(--green-500);
+  color: var(--celadon-text);
   text-decoration: underline;
   text-underline-offset: 3px;
 }
 .location-title {
   font-size: 1.45rem;
-  color: var(--green-900);
+  color: var(--deep-teal);
 }
 .location-area {
   margin-top: 0.25rem;
   font-size: 0.875rem;
   font-weight: 700;
-  color: var(--green-600);
+  color: var(--celadon-text);
 }
 .location-specs {
   list-style: none;
@@ -1394,7 +1400,7 @@ input:focus, select:focus, textarea:focus {
   line-height: 1.55;
   color: var(--color-mute);
 }
-.location-specs strong { color: var(--green-900); }
+.location-specs strong { color: var(--deep-teal); }
 iframe {
   display: block;
   width: 100%;
@@ -1409,11 +1415,11 @@ iframe {
 }
 
 /* ==========================================================================
-   11. FOOTER
+   11. FOOTER (Deep Teal #0F3F3F + Celadon #B6D298 + Beige #DCE2C8)
    ========================================================================== */
 footer, .site-footer {
-  background-color: var(--green-900);
-  color: var(--green-50);
+  background-color: var(--deep-teal);
+  color: var(--beige);
 }
 .footer-grid {
   display: grid;
@@ -1437,7 +1443,7 @@ footer:not(.site-footer) > div:first-child a {
   font-family: var(--font-display);
   font-size: 2.5rem;
   font-weight: 600;
-  color: var(--green-50);
+  color: var(--beige);
   text-decoration: none;
 }
 
@@ -1445,7 +1451,7 @@ footer:not(.site-footer) > div:first-child a {
   font-family: var(--font-display);
   font-size: 2rem;
   font-weight: 600;
-  color: var(--green-50);
+  color: var(--beige);
   text-decoration: none;
 }
 .footer-about {
@@ -1453,7 +1459,7 @@ footer:not(.site-footer) > div:first-child a {
   max-width: 20rem;
   font-size: 0.875rem;
   line-height: 1.65;
-  color: rgba(247, 253, 232, 0.78);
+  color: rgba(220, 226, 200, 0.8);
 }
 .open-badge {
   display: inline-flex;
@@ -1461,11 +1467,11 @@ footer:not(.site-footer) > div:first-child a {
   gap: 0.5rem;
   padding: 0.375rem 0.875rem;
   border-radius: 9999px;
-  background-color: rgba(191, 236, 106, 0.14);
+  background-color: rgba(182, 210, 152, 0.14);
   font-size: 0.825rem;
-  color: var(--green-50);
+  color: var(--beige);
 }
-.open-dot { width: 0.5rem; height: 0.5rem; border-radius: 9999px; background-color: var(--green-400); }
+.open-dot { width: 0.5rem; height: 0.5rem; border-radius: 9999px; background-color: var(--celadon); }
 
 .footer-heading, footer:not(.site-footer) p strong {
   font-family: var(--font-sans);
@@ -1473,7 +1479,7 @@ footer:not(.site-footer) > div:first-child a {
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.2em;
-  color: var(--green-300);
+  color: var(--celadon);
 }
 .footer-list, footer:not(.site-footer) ul {
   list-style: none;
@@ -1487,22 +1493,22 @@ footer:not(.site-footer) > div:first-child a {
   margin-top: 1rem;
   font-style: normal;
   font-size: 0.875rem;
-  color: rgba(247, 253, 232, 0.82);
+  color: rgba(220, 226, 200, 0.84);
   display: grid;
   gap: 0.625rem;
 }
 .footer-link, footer:not(.site-footer) a {
-  color: rgba(247, 253, 232, 0.82);
+  color: rgba(220, 226, 200, 0.84);
   text-decoration: none;
   transition: color 0.2s ease;
 }
 .footer-link:hover, footer:not(.site-footer) a:hover {
-  color: var(--green-400);
+  color: var(--celadon);
   text-decoration: underline;
   text-underline-offset: 4px;
 }
 
-.footer-bottom { border-top: 1px solid rgba(247, 253, 232, 0.16); }
+.footer-bottom { border-top: 1px solid rgba(220, 226, 200, 0.16); }
 .footer-bottom-inner {
   display: flex;
   flex-wrap: wrap;
@@ -1512,7 +1518,7 @@ footer:not(.site-footer) > div:first-child a {
   padding-top: 1.5rem;
   padding-bottom: 1.5rem;
   font-size: 0.75rem;
-  color: rgba(247, 253, 232, 0.7);
+  color: rgba(220, 226, 200, 0.72);
 }
 .footer-socials { display: flex; gap: 1.25rem; list-style: none; margin: 0; padding: 0; }
 
