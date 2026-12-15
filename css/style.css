@@ -427,7 +427,7 @@ header:not(:has(.header-inner)) nav a[aria-current="page"]::after {
   .hero-ribbon { right: 1rem; width: 4.5rem; padding-bottom: 1.15rem; }
 }
 
-/* Bố cục 2 cột trái - phải */
+/* Bố cục 2 cột trái - phải (né ruy-băng trên mobile/tablet) */
 .hero-slide {
   display: grid;
   grid-template-columns: 0.95fr 1.05fr;
@@ -439,14 +439,22 @@ header:not(:has(.header-inner)) nav a[aria-current="page"]::after {
     grid-template-columns: 1fr;
     gap: 2rem;
   }
+  .hero-slide-text {
+    padding-right: 5.5rem;
+  }
+}
+@media (max-width: 640px) {
+  .hero-slide-text {
+    padding-right: 4.5rem;
+  }
 }
 
 .hero-banner-title {
-  font-size: clamp(2.35rem, 4.4vw, 3.85rem);
-  line-height: 1.08;
+  font-size: clamp(1.95rem, 4.4vw, 3.85rem);
+  line-height: 1.12;
   color: var(--deep-teal);
 }
-@media (min-width: 640px) {
+@media (min-width: 901px) {
   .hero-banner-title .text-accent { white-space: nowrap; }
 }
 
@@ -713,7 +721,6 @@ header:not(:has(.header-inner)) nav a[aria-current="page"]::after {
 .team-body {
   padding-top: 1.1rem;
 }
-/* Đồng nhất Tên -> MSSV -> Vai trò cho cả 4 thành viên */
 .team-head {
   display: flex;
   flex-direction: column;
@@ -1637,6 +1644,7 @@ footer:not(.site-footer) > div:first-child a {
   .js .reveal { opacity: 1; transform: none; transition: none; }
   *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
 }
+
 /* ==========================================================================
    13. NÚT MŨI TÊN LƯỚT LÊN ĐẦU TRANG (CHỈ HIỆN TRÊN MOBILE)
    ========================================================================== */
@@ -1675,7 +1683,6 @@ footer:not(.site-footer) > div:first-child a {
   transform: scale(0.95);
 }
 
-/* Ẩn nút khi đang mở menu mobile hoặc trên màn hình máy tính */
 body.menu-is-open .back-to-top,
 body:has(header nav.open) .back-to-top {
   opacity: 0;
