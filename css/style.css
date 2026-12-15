@@ -7,11 +7,13 @@
   --celadon: #B6D298;
   --beige: #DCE2C8;
 
+  /* Sắc độ phụ trợ để giữ độ tương phản chữ và phân lớp thẻ */
   --deep-teal-soft: #1a5452;
   --celadon-text: #3d6338;
   --beige-card: #e8ede0;
   --beige-elevated: #f1f5ea;
 
+  /* Ánh xạ vào hệ biến chung của 5 trang */
   --dark-green: var(--deep-teal);
   --moss-green: var(--celadon-text);
   --rosy-brown: var(--celadon);
@@ -92,7 +94,7 @@ summary::-webkit-details-marker { display: none; }
 .pt-0 { padding-top: 0 !important; }
 
 /* ==========================================================================
-   3. HEADER & LOGO CHỮ X
+   3. HEADER & LOGO (logo.svg + Xanh.)
    ========================================================================== */
 header, .site-header {
   position: sticky;
@@ -130,24 +132,29 @@ header:not(:has(.header-inner)) {
 }
 
 .brand, header:not(:has(.header-inner)) > a {
-  display: inline-grid;
-  place-items: center;
-  width: 2.75rem;
-  height: 2.75rem;
-  border-radius: 0.8rem;
-  background-color: var(--celadon);
-  border: 1px solid rgba(15, 63, 63, 0.2);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.25rem 0.4rem;
+  border-radius: 0.75rem;
+  background: transparent;
+  border: 0;
   color: var(--deep-teal);
-  font-family: var(--font-sans);
-  font-size: 1.5rem;
-  font-weight: 800;
+  font-family: var(--font-display);
+  font-size: 1.55rem;
+  font-weight: 600;
   line-height: 1;
   text-decoration: none;
-  transition: background-color 0.25s ease, color 0.25s ease, transform 0.25s ease;
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+.brand img {
+  display: block;
+  width: 2.25rem;
+  height: 2.25rem;
+  object-fit: contain;
 }
 .brand:hover, header:not(:has(.header-inner)) > a:hover {
-  background-color: var(--deep-teal);
-  color: var(--beige);
+  opacity: 0.85;
   transform: translateY(-1px);
 }
 
@@ -315,7 +322,7 @@ header:not(:has(.header-inner)) nav a[aria-current="page"]::after {
 .link-arrow:hover { gap: 0.75rem; color: var(--celadon-text); }
 
 /* ==========================================================================
-   5. HERO BANNER SLIDER (THEO MẪU THAM CHIẾU)
+   5. HERO BANNER (TRANG CHỦ)
    ========================================================================== */
 .eyebrow {
   font-size: 0.75rem;
@@ -364,15 +371,15 @@ header:not(:has(.header-inner)) nav a[aria-current="page"]::after {
     radial-gradient(60% 80% at 15% 20%, rgba(241, 245, 234, 0.92) 0%, transparent 70%),
     radial-gradient(70% 85% at 82% 85%, rgba(182, 210, 152, 0.68) 0%, transparent 72%),
     linear-gradient(125deg, #edf2e4 0%, #DCE2C8 52%, #c9deb2 100%);
-  padding: 3.5rem 3.75rem 4.25rem;
-  min-height: 460px;
+  padding: 3.75rem 3.5rem;
+  min-height: 440px;
   display: grid;
   align-items: center;
   box-shadow: 0 24px 55px -32px rgba(15, 63, 63, 0.35);
 }
 @media (max-width: 900px) {
   .hero-slider {
-    padding: 3rem 1.75rem 4rem;
+    padding: 2.75rem 1.75rem;
     min-height: auto;
   }
 }
@@ -420,23 +427,18 @@ header:not(:has(.header-inner)) nav a[aria-current="page"]::after {
   .hero-ribbon { right: 1rem; width: 4.5rem; padding-bottom: 1.15rem; }
 }
 
-/* Bố cục 2 cột trái - phải bên trong mỗi slide */
+/* Bố cục 2 cột trái - phải */
 .hero-slide {
   display: grid;
   grid-template-columns: 0.95fr 1.05fr;
   align-items: center;
   gap: 2.5rem;
-  animation: heroFade 0.55s var(--ease-soft);
 }
 @media (max-width: 900px) {
   .hero-slide {
     grid-template-columns: 1fr;
     gap: 2rem;
   }
-}
-@keyframes heroFade {
-  from { opacity: 0; transform: translateY(8px); }
-  to { opacity: 1; transform: none; }
 }
 
 .hero-banner-title {
@@ -463,7 +465,7 @@ header:not(:has(.header-inner)) nav a[aria-current="page"]::after {
   gap: 0.75rem;
 }
 
-/* Khung ảnh showcase bên phải + hiệu ứng bóng phản chiếu */
+/* Khung ảnh showcase bên phải */
 .hero-slide-media {
   position: relative;
 }
@@ -484,96 +486,6 @@ header:not(:has(.header-inner)) nav a[aria-current="page"]::after {
 }
 .hero-slider:hover .hero-frame img {
   transform: scale(1.025);
-}
-
-/* Mũi tên tròn trái / phải */
-.hero-arrow {
-  position: absolute;
-  top: 50%;
-  transform: translateY(-50%);
-  z-index: 3;
-  width: 2.5rem;
-  height: 2.5rem;
-  border: 0;
-  border-radius: 9999px;
-  background-color: rgba(15, 63, 63, 0.32);
-  color: #fff;
-  font-size: 1.45rem;
-  line-height: 1;
-  display: grid;
-  place-items: center;
-  cursor: pointer;
-  transition: background-color 0.25s ease, transform 0.25s ease;
-}
-.hero-arrow:hover {
-  background-color: var(--deep-teal);
-  transform: translateY(-50%) scale(1.06);
-}
-.hero-arrow-prev { left: 0.9rem; }
-.hero-arrow-next { right: 0.9rem; }
-@media (max-width: 640px) {
-  .hero-arrow { width: 2.1rem; height: 2.1rem; font-size: 1.2rem; }
-  .hero-arrow-prev { left: 0.45rem; }
-  .hero-arrow-next { right: 0.45rem; }
-}
-
-/* Thanh tiến trình phân đoạn + nút Pause dưới đáy banner */
-.hero-controls {
-  position: absolute;
-  left: 50%;
-  bottom: 1.2rem;
-  transform: translateX(-50%);
-  z-index: 3;
-  display: flex;
-  align-items: center;
-  gap: 0.85rem;
-}
-.hero-bars {
-  display: flex;
-  align-items: center;
-  gap: 0.55rem;
-}
-.hero-bar {
-  width: 4.25rem;
-  height: 1.25rem;
-  padding: 0;
-  border: 0;
-  background: transparent;
-  cursor: pointer;
-  display: flex;
-  align-items: center;
-}
-@media (max-width: 640px) {
-  .hero-bar { width: 2.6rem; }
-}
-.hero-bar span {
-  display: block;
-  width: 100%;
-  height: 2.5px;
-  border-radius: 9999px;
-  background-color: rgba(15, 63, 63, 0.24);
-  overflow: hidden;
-  position: relative;
-}
-.hero-bar.is-active span::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background-color: var(--deep-teal);
-}
-.hero-pause {
-  border: 0;
-  background: transparent;
-  color: var(--deep-teal);
-  font-size: 0.72rem;
-  font-weight: 800;
-  letter-spacing: 1px;
-  cursor: pointer;
-  padding: 0.25rem 0.4rem;
-  border-radius: 4px;
-}
-.hero-pause:hover {
-  background-color: rgba(15, 63, 63, 0.12);
 }
 
 .hero-stats {
@@ -644,6 +556,7 @@ header:not(:has(.header-inner)) nav a[aria-current="page"]::after {
   border-radius: 0.85rem;
   background-color: var(--celadon);
   color: var(--deep-teal);
+  font-weight: 700;
 }
 .card h3 {
   margin-top: 0.45rem;
@@ -1557,7 +1470,7 @@ iframe {
 }
 
 /* ==========================================================================
-   11. FOOTER (Deep Teal #0F3F3F + Celadon #B6D298 + Beige #DCE2C8)
+   11. FOOTER (Deep Teal #0F3F3F + Celadon #B6D298 + Beige #DCE2C8 + Logo)
    ========================================================================== */
 footer, .site-footer {
   background-color: var(--deep-teal);
@@ -1590,11 +1503,23 @@ footer:not(.site-footer) > div:first-child a {
 }
 
 .footer-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
   font-family: var(--font-display);
   font-size: 2rem;
   font-weight: 600;
   color: var(--beige);
   text-decoration: none;
+}
+.footer-brand img {
+  display: block;
+  width: 2.15rem;
+  height: 2.15rem;
+  padding: 0.25rem;
+  border-radius: 0.6rem;
+  background-color: var(--celadon);
+  object-fit: contain;
 }
 .footer-about {
   margin-top: 0.85rem;
@@ -1711,4 +1636,54 @@ footer:not(.site-footer) > div:first-child a {
 @media (prefers-reduced-motion: reduce) {
   .js .reveal { opacity: 1; transform: none; transition: none; }
   *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
+/* ==========================================================================
+   13. NÚT MŨI TÊN LƯỚT LÊN ĐẦU TRANG (CHỈ HIỆN TRÊN MOBILE)
+   ========================================================================== */
+.back-to-top {
+  position: fixed;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  z-index: 35;
+  display: grid;
+  place-items: center;
+  width: 2.85rem;
+  height: 2.85rem;
+  border-radius: 9999px;
+  border: 1.5px solid var(--celadon);
+  background-color: var(--deep-teal);
+  color: var(--beige);
+  box-shadow: 0 12px 26px -10px rgba(15, 63, 63, 0.6);
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(12px);
+  pointer-events: none;
+  transition: opacity 0.25s ease, transform 0.25s ease, background-color 0.25s ease, visibility 0.25s ease;
+}
+
+.back-to-top.is-visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+.back-to-top:active {
+  background-color: var(--celadon);
+  color: var(--deep-teal);
+  transform: scale(0.95);
+}
+
+/* Ẩn nút khi đang mở menu mobile hoặc trên màn hình máy tính */
+body.menu-is-open .back-to-top,
+body:has(header nav.open) .back-to-top {
+  opacity: 0;
+  pointer-events: none;
+}
+
+@media (min-width: 961px) {
+  .back-to-top {
+    display: none !important;
+  }
 }

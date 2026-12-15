@@ -4,6 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Xanh. — Từ những điều nhỏ bé</title>
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg">
   <meta name="description" content="Dự án cộng đồng thu gom rác thải nhựa, làm sạch kênh rạch và lan tỏa thói quen sống xanh tại TP. Hồ Chí Minh.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -16,7 +17,10 @@
   <!-- HEADER -->
   <header class="site-header">
     <div class="container-x header-inner">
-      <a href="index.html" class="brand" aria-label="Trang chủ Xanh">X</a>
+      <a href="index.html" class="brand" aria-label="Trang chủ Xanh">
+        <img src="images/logo.svg" alt="" width="36" height="36">
+        <span>Xanh.</span>
+      </a>
 
       <nav class="desktop-nav" aria-label="Điều hướng chính">
         <ul>
@@ -49,10 +53,10 @@
   </header>
 
   <main>
-    <!-- 1. HERO BANNER SLIDER -->
+    <!-- 1. HERO BANNER -->
     <section class="hero-section">
       <div class="container-x">
-        <div class="hero-slider" data-hero-slider aria-roledescription="carousel" aria-label="Chiến dịch nổi bật của Xanh">
+        <div class="hero-slider reveal">
 
           <!-- Ruy-băng góc trên bên phải -->
           <div class="hero-ribbon" aria-hidden="true">
@@ -62,8 +66,7 @@
             <span class="ribbon-star">★</span>
           </div>
 
-          <!-- Slide 1 -->
-          <div class="hero-slide is-active" data-slide>
+          <div class="hero-slide">
             <div class="hero-slide-text">
               <h1 class="hero-banner-title">
                 Xanh.<br>
@@ -84,70 +87,13 @@
             </div>
           </div>
 
-          <!-- Slide 2 -->
-          <div class="hero-slide" data-slide hidden>
-            <div class="hero-slide-text">
-              <h2 class="hero-banner-title">
-                Làm sạch<br>
-                <span class="text-accent">Kênh Nhiêu Lộc</span>
-              </h2>
-              <p class="hero-banner-desc">
-                Đợt ra quân Chủ nhật tuần này dọc tuyến bờ kè Trường Sa — trang bị đầy đủ găng tay, kẹp gắp và bao phân loại.
-              </p>
-              <div class="hero-btns">
-                <a href="detail.html#nhieu-loc" class="btn-primary">Xem lịch trình</a>
-                <a href="contact.html#meeting-points" class="btn-outline">Điểm tập kết</a>
-              </div>
-            </div>
-            <div class="hero-slide-media">
-              <div class="hero-frame">
-                <img src="images/don-rac-1.jpg" alt="Thu gom rác nhựa dọc bờ kè Kênh Nhiêu Lộc">
-              </div>
-            </div>
-          </div>
-
-          <!-- Slide 3 -->
-          <div class="hero-slide" data-slide hidden>
-            <div class="hero-slide-text">
-              <h2 class="hero-banner-title">
-                Phân loại sạch<br>
-                <span class="text-accent">1.2+ tấn nhựa</span>
-              </h2>
-              <p class="hero-banner-desc">
-                Tách riêng chai nhựa PET, nhựa cứng và túi nilon sạch để chuyển giao đúng quy trình đến đơn vị tái chế.
-              </p>
-              <div class="hero-btns">
-                <a href="achievements.html" class="btn-primary">Xem thành tựu</a>
-                <a href="about.html" class="btn-outline">Về đội ngũ Xanh</a>
-              </div>
-            </div>
-            <div class="hero-slide-media">
-              <div class="hero-frame">
-                <img src="images/don-rac-2.jpg" alt="Phân loại rác nhựa tái chế tại điểm tập kết">
-              </div>
-            </div>
-          </div>
-
-          <!-- Mũi tên trái / phải -->
-          <button type="button" class="hero-arrow hero-arrow-prev" data-hero-prev aria-label="Slide trước">‹</button>
-          <button type="button" class="hero-arrow hero-arrow-next" data-hero-next aria-label="Slide tiếp theo">›</button>
-
-          <!-- Thanh tiến trình + nút tạm dừng dưới đáy banner -->
-          <div class="hero-controls">
-            <div class="hero-bars" role="tablist" aria-label="Chọn slide">
-              <button type="button" class="hero-bar is-active" data-hero-dot="0" aria-label="Slide 1" aria-selected="true"><span></span></button>
-              <button type="button" class="hero-bar" data-hero-dot="1" aria-label="Slide 2" aria-selected="false"><span></span></button>
-              <button type="button" class="hero-bar" data-hero-dot="2" aria-label="Slide 3" aria-selected="false"><span></span></button>
-            </div>
-            <button type="button" class="hero-pause" data-hero-pause aria-label="Tạm dừng tự động chuyển">❚❚</button>
-          </div>
         </div>
 
         <!-- Dải số liệu ngay dưới Hero Banner -->
         <dl class="hero-stats reveal">
           <div>
             <dt>Đợt ra quân</dt>
-            <dd>04 điểm hẹn <span class="stat-sub">Tổ chức định kỳ sáng cuối tuần</span></dd>
+            <dd>03 điểm hẹn <span class="stat-sub">Tổ chức định kỳ sáng cuối tuần</span></dd>
           </div>
           <div>
             <dt>Cộng đồng tham gia</dt>
@@ -161,7 +107,7 @@
       </div>
     </section>
 
-    <!-- 2. CÁC CHIẾN DỊCH NỔI BẬT -->
+    <!-- 2. CÁC CHIẾN DỊCH NỔI BẬT (3 TUYẾN ĐIỂM) -->
     <section class="section-space pt-0">
       <div class="container-x">
         <div class="section-head reveal">
@@ -172,7 +118,7 @@
           <a href="detail.html" class="link-arrow">Xem chi tiết lịch trình</a>
         </div>
 
-        <div class="cards-4">
+        <div class="cards-3">
           <article class="card reveal">
             <span class="card-icon" aria-hidden="true">01</span>
             <p class="eyebrow">Quận Bình Thạnh</p>
@@ -207,18 +153,6 @@
               <span>30 chỗ trống</span>
             </div>
             <a href="detail.html#thanh-da" class="link-arrow">Xem điểm hẹn</a>
-          </article>
-
-          <article class="card reveal">
-            <span class="card-icon" aria-hidden="true">04</span>
-            <p class="eyebrow">TP. Thủ Đức</p>
-            <h3>Công viên bờ sông Thủ Thiêm</h3>
-            <p>Chiến dịch dọn rác nhựa kết hợp đổi chai nhựa lấy cây xanh nhỏ dành cho người dân tham gia.</p>
-            <div class="card-meta">
-              <span>Thứ bảy · 07:00</span>
-              <span>40 chỗ trống</span>
-            </div>
-            <a href="detail.html#thu-thiem" class="link-arrow">Xem điểm hẹn</a>
           </article>
         </div>
       </div>

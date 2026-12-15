@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Xanh. — Về chúng tôi</title>
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg" />
   <meta name="description" content="Với sứ mệnh lan toả bảo vệ môi trường Xanh. Gặp gỡ đội ngũ thực hiện dự án thu gom rác thải nhựa và sống xanh." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -15,12 +16,15 @@
 
   <header id="site-header" class="site-header">
     <div class="container-x header-inner">
-      <a href="index.html" class="brand" aria-label="Trang chủ Xanh.">X</a>
+      <a href="index.html" class="brand" aria-label="Trang chủ Xanh.">
+        <img src="images/logo.svg" alt="" width="36" height="36" />
+        <span>Xanh.</span>
+      </a>
 
       <nav aria-label="Menu chính" class="desktop-nav">
         <ul>
           <li><a href="index.html" class="nav-link">Trang chủ</a></li>
-          <li><a href="about.html" class="nav-link">Về chúng tôi</a></li>
+          <li><a href="about.html" class="nav-link" aria-current="page">Về chúng tôi</a></li>
           <li><a href="detail.html" class="nav-link">Chiến dịch</a></li>
           <li><a href="achievements.html" class="nav-link">Thành tựu</a></li>
           <li><a href="contact.html" class="nav-link">Đăng ký &amp; Liên hệ</a></li>
@@ -40,7 +44,7 @@
       <nav aria-label="Điều hướng di động" class="container-x mobile-nav-inner">
         <ul>
           <li><a href="index.html" class="mobile-link">Trang chủ</a></li>
-          <li><a href="about.html" class="mobile-link">Về chúng tôi</a></li>
+          <li><a href="about.html" class="mobile-link" aria-current="page">Về chúng tôi</a></li>
           <li><a href="detail.html" class="mobile-link">Chiến dịch</a></li>
           <li><a href="achievements.html" class="mobile-link">Thành tựu</a></li>
           <li><a href="contact.html" class="mobile-link">Đăng ký &amp; Liên hệ</a></li>
@@ -51,7 +55,7 @@
   </header>
 
   <main id="main">
-    <!-- 1. PAGE HERO CĂN GIỮA GIỐNG REF -->
+    <!-- 1. PAGE HERO CĂN GIỮA -->
     <section class="page-hero">
       <div class="container-x page-hero-inner reveal">
         <p class="eyebrow">Về chúng tôi · Đội ngũ Xanh</p>
@@ -64,7 +68,7 @@
       </div>
     </section>
 
-    <!-- 2. LƯỚI THÀNH VIÊN (BỐ CỤC CARD GIỐNG REF, KHUNG ẢNH CHỮ NHẬT BO GÓC) -->
+    <!-- 2. LƯỚI THÀNH VIÊN -->
     <section id="thanh-vien" class="section-space pt-0" aria-labelledby="team-heading">
       <div class="container-x">
         <div class="team-bar reveal">
@@ -132,7 +136,7 @@
       </div>
     </section>
 
-    <!-- 3. KHU VỰC NỀN CREAM 3 CỘT GIỐNG REF -->
+    <!-- 3. NGUYÊN TẮC HÀNH ĐỘNG 3 CỘT -->
     <section class="section-cream" aria-labelledby="values-title">
       <div class="container-x">
         <div class="reveal values-intro">
@@ -163,7 +167,7 @@
       </div>
     </section>
 
-    <!-- 4. KHUNG VIỀN ĐỒNG HÀNH Ở CUỐI TRANG GIỐNG REF -->
+    <!-- 4. KHUNG VIỀN ĐỒNG HÀNH Ở CUỐI TRANG -->
     <section class="section-space" aria-labelledby="join-title">
       <div class="container-x">
         <div class="join-box reveal">
@@ -180,7 +184,10 @@
   <footer class="site-footer">
     <div class="container-x footer-grid">
       <div>
-        <a href="index.html" class="footer-brand" aria-label="Trang chủ Xanh.">Xanh.</a>
+        <a href="index.html" class="footer-brand" aria-label="Trang chủ Xanh.">
+          <img src="images/logo.svg" alt="" width="32" height="32" />
+          <span>Xanh.</span>
+        </a>
         <p class="footer-about">Dự án cộng đồng thu gom rác thải nhựa, làm sạch kênh rạch và lan tỏa thói quen sống xanh tại TP. Hồ Chí Minh.</p>
         <p class="mt-4"><span class="open-badge"><span class="open-dot" aria-hidden="true"></span><span>Ra quân định kỳ cuối tuần</span></span></p>
       </div>
@@ -223,6 +230,6 @@
     </div>
   </footer>
 
-  <script src="js/main.js?v=8"></script>
+  <script src="js/main.js?v=12"></script>
 </body>
 </html>
