@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Xanh. — Về chúng tôi</title>
+  <meta name="description" content="Với sứ mệnh lan toả bảo vệ môi trường Xanh. Gặp gỡ đội ngũ thực hiện dự án thu gom rác thải nhựa và sống xanh." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,500..600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" />
+  <link rel="stylesheet" href="css/style.css?v=8" />
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+  <header id="site-header" class="site-header">
+    <div class="container-x header-inner">
+      <a href="index.html" class="brand" aria-label="Trang chủ Xanh.">X</a>
+
+      <nav aria-label="Menu chính" class="desktop-nav">
+        <ul>
+          <li><a href="index.html" class="nav-link">Trang chủ</a></li>
+          <li><a href="about.html" class="nav-link">Về chúng tôi</a></li>
+          <li><a href="detail.html" class="nav-link">Chiến dịch</a></li>
+          <li><a href="achievements.html" class="nav-link">Thành tựu</a></li>
+          <li><a href="contact.html" class="nav-link">Đăng ký &amp; Liên hệ</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="contact.html" class="btn-primary hide-xs">Đăng ký ngay</a>
+        <button id="menu-toggle" type="button" class="menu-toggle" aria-label="Mở menu" aria-expanded="false" aria-controls="mobile-menu">
+          <svg data-icon-open viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
+          <svg data-icon-close viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.75" hidden aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" hidden class="mobile-menu">
+      <nav aria-label="Điều hướng di động" class="container-x mobile-nav-inner">
+        <ul>
+          <li><a href="index.html" class="mobile-link">Trang chủ</a></li>
+          <li><a href="about.html" class="mobile-link">Về chúng tôi</a></li>
+          <li><a href="detail.html" class="mobile-link">Chiến dịch</a></li>
+          <li><a href="achievements.html" class="mobile-link">Thành tựu</a></li>
+          <li><a href="contact.html" class="mobile-link">Đăng ký &amp; Liên hệ</a></li>
+        </ul>
+        <a href="contact.html" class="btn-primary w-full mt-6">Đăng ký tham gia</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 1. PAGE HERO CĂN GIỮA GIỐNG REF -->
+    <section class="page-hero">
+      <div class="container-x page-hero-inner reveal">
+        <p class="eyebrow">Về chúng tôi · Đội ngũ Xanh</p>
+        <h1 class="page-hero-title">Với sứ mệnh lan toả bảo vệ <em class="text-accent">môi trường Xanh.</em></h1>
+        <p class="page-hero-desc">Khi mỗi người góp một tay và bỏ rác nhựa đúng nơi, những nỗ lực nhỏ bé sẽ cộng hưởng thành sự thay đổi có thật — biến những thói quen xanh giản dị thành nhịp sống quen thuộc mỗi ngày.</p>
+        <div class="hero-btns justify-center">
+          <a href="#thanh-vien" class="btn-primary">Gặp gỡ thành viên</a>
+          <a href="detail.html" class="btn-outline">Xem chiến dịch</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. LƯỚI THÀNH VIÊN (BỐ CỤC CARD GIỐNG REF, KHUNG ẢNH CHỮ NHẬT BO GÓC) -->
+    <section id="thanh-vien" class="section-space pt-0" aria-labelledby="team-heading">
+      <div class="container-x">
+        <div class="team-bar reveal">
+          <h2 id="team-heading" class="team-bar-title">Đội ngũ Xanh</h2>
+          <p class="team-count">4 thành viên thực hiện</p>
+        </div>
+
+        <div class="team-grid">
+          <!-- Thành viên 1 -->
+          <article class="team-card reveal">
+            <div class="team-photo-wrap">
+              <img src="images/thanh-vien-a.jpg" alt="Ảnh Nguyễn Thục Đoan" width="400" height="480" loading="lazy" />
+            </div>
+            <div class="team-body">
+              <div class="team-head">
+                <h3>Nguyễn Thục Đoan</h3>
+                <span class="level-badge">N24DCPT008</span>
+              </div>
+              <p class="team-role">Thành viên dự án · Xanh.</p>
+            </div>
+          </article>
+
+          <!-- Thành viên 2 -->
+          <article class="team-card reveal">
+            <div class="team-photo-wrap">
+              <img src="images/thanh-vien-b.jpg" alt="Ảnh Quách Học Kỳ" width="400" height="480" loading="lazy" />
+            </div>
+            <div class="team-body">
+              <div class="team-head">
+                <h3>Quách Học Kỳ</h3>
+                <span class="level-badge">N24DCPT021</span>
+              </div>
+              <p class="team-role">Thành viên dự án · Xanh.</p>
+            </div>
+          </article>
+
+          <!-- Thành viên 3 -->
+          <article class="team-card reveal">
+            <div class="team-photo-wrap">
+              <img src="images/thanh-vien-c.jpg" alt="Ảnh Nguyễn Lâm Phúc" width="400" height="480" loading="lazy" />
+            </div>
+            <div class="team-body">
+              <div class="team-head">
+                <h3>Nguyễn Lâm Phúc</h3>
+                <span class="level-badge">N24DCPT046</span>
+              </div>
+              <p class="team-role">Thành viên dự án · Xanh.</p>
+            </div>
+          </article>
+
+          <!-- Thành viên 4 -->
+          <article class="team-card reveal">
+            <div class="team-photo-wrap">
+              <img src="images/thanh-vien-d.jpg" alt="Ảnh Nguyễn Hoàng Sa" width="400" height="480" loading="lazy" />
+            </div>
+            <div class="team-body">
+              <div class="team-head">
+                <h3>Nguyễn Hoàng Sa</h3>
+                <span class="level-badge">N24DCPT050</span>
+              </div>
+              <p class="team-role">Thành viên dự án · Xanh.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. KHU VỰC NỀN CREAM 3 CỘT GIỐNG REF -->
+    <section class="section-cream" aria-labelledby="values-title">
+      <div class="container-x">
+        <div class="reveal values-intro">
+          <p class="eyebrow">Nguyên tắc hành động</p>
+          <h2 id="values-title" class="section-title">Từ những việc làm nhỏ đến thay đổi bền vững</h2>
+          <p class="values-desc">Mỗi hoạt động của Xanh đều hướng tới sự thiết thực và duy trì lâu dài: làm sạch tận gốc, phân loại đúng nguồn và theo dõi sau khi hoàn thành.</p>
+        </div>
+
+        <div class="cards-3">
+          <div class="card reveal">
+            <p class="eyebrow">Bước 01</p>
+            <p class="value-stat">Thu gom thực tế</p>
+            <p>Trực tiếp ra quân dọn dẹp rác thải nhựa dọc các tuyến kênh rạch và khu vực công cộng vào dịp cuối tuần.</p>
+          </div>
+
+          <div class="card reveal">
+            <p class="eyebrow">Bước 02</p>
+            <p class="value-stat">Phân loại tại nguồn</p>
+            <p>Tách riêng nhựa tái chế và đưa về đúng điểm tập kết để giảm tải lượng rác chôn lấp ra môi trường.</p>
+          </div>
+
+          <div class="card reveal">
+            <p class="eyebrow">Bước 03</p>
+            <p class="value-stat">Giám sát 2 tuần</p>
+            <p>Kiểm tra lại các điểm đã dọn sau hai tuần nhằm hạn chế tình trạng xả rác trở lại và giữ cảnh quan sạch đẹp.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. KHUNG VIỀN ĐỒNG HÀNH Ở CUỐI TRANG GIỐNG REF -->
+    <section class="section-space" aria-labelledby="join-title">
+      <div class="container-x">
+        <div class="join-box reveal">
+          <div>
+            <h2 id="join-title" class="join-title">Đồng hành cùng đội ngũ Xanh</h2>
+            <p class="join-desc">Bạn có thể tham gia các buổi ra quân cuối tuần hoặc gửi thông tin điểm rác cần hỗ trợ thu gom. Xanh luôn chào đón thêm những người bạn chung mục tiêu sống xanh.</p>
+          </div>
+          <a href="contact.html" class="btn-outline join-btn">Đăng ký tham gia</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container-x footer-grid">
+      <div>
+        <a href="index.html" class="footer-brand" aria-label="Trang chủ Xanh.">Xanh.</a>
+        <p class="footer-about">Dự án cộng đồng thu gom rác thải nhựa, làm sạch kênh rạch và lan tỏa thói quen sống xanh tại TP. Hồ Chí Minh.</p>
+        <p class="mt-4"><span class="open-badge"><span class="open-dot" aria-hidden="true"></span><span>Ra quân định kỳ cuối tuần</span></span></p>
+      </div>
+
+      <nav aria-label="Điều hướng chân trang">
+        <h2 class="footer-heading">Khám phá</h2>
+        <ul class="footer-list">
+          <li><a href="about.html" class="footer-link">Giới Thiệu</a></li>
+          <li><a href="detail.html" class="footer-link">Chiến Dịch</a></li>
+          <li><a href="achievements.html" class="footer-link">Thành Tựu</a></li>
+          <li><a href="contact.html" class="footer-link">Đăng ký &amp; Liên hệ</a></li>
+        </ul>
+      </nav>
+
+      <div>
+        <h2 class="footer-heading">Liên hệ Xanh qua</h2>
+        <address class="footer-address">
+          <p>TP. Hồ Chí Minh, Việt Nam</p>
+          <p>Hotline: <a href="tel:0346563" class="footer-link">034 6563</a></p>
+          <p>Email: <a href="mailto:xanh@social.com" class="footer-link">xanh@social.com</a></p>
+        </address>
+      </div>
+
+      <div>
+        <h2 class="footer-heading">Tham gia nhanh</h2>
+        <p class="footer-about">Đăng ký nhận thông tin đợt ra quân tiếp theo hoặc tìm điểm thu gom rác nhựa gần khu vực bạn sống.</p>
+        <a href="contact.html" class="btn-light mt-4">Đăng ký ngay &rarr;</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container-x footer-bottom-inner">
+        <p>&copy; 2026 Xanh. All Rights Reserved.</p>
+        <ul class="footer-socials">
+          <li><a href="detail.html" class="footer-link">Chiến dịch</a></li>
+          <li><a href="achievements.html" class="footer-link">Thành tựu</a></li>
+          <li><a href="contact.html" class="footer-link">Liên hệ</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js?v=8"></script>
+</body>
+</html>

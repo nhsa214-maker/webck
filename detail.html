@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Xanh. - Chiến dịch</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header>
+    <a href="index.html">X</a>
+
+    <nav aria-label="Menu chính">
+      <ul>
+        <li><a href="index.html">Trang chủ</a></li>
+        <li><a href="about.html">Về chúng tôi</a></li>
+        <li><a href="detail.html">Chiến dịch</a></li>
+        <li><a href="achievements.html">Thành tựu</a></li>
+        <li><a href="contact.html">Đăng ký &amp; Liên hệ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="campaigns">
+    <h1>Chiến dịch thu gom rác nhựa</h1>
+    <p>Lịch thu gom sắp tới của Xanh tại TP.HCM.</p>
+    <p><small>Lịch, địa điểm tập trung và hình ảnh chỉ dùng để minh họa cho đồ án.</small></p>
+
+    <nav class="campaign-nav" aria-label="Chọn khu vực thu gom">
+      <ul>
+        <li><a href="#song-sai-gon">Sông Sài Gòn</a></li>
+        <li><a href="#kenh-nhieu-loc">Kênh Nhiêu Lộc – Thị Nghè</a></li>
+        <li><a href="#bien-can-gio">Biển Cần Giờ</a></li>
+      </ul>
+    </nav>
+
+    <article class="campaign" id="song-sai-gon" aria-labelledby="ten-song-sai-gon">
+      <div class="campaign-info">
+        <h2 id="ten-song-sai-gon">Hồi sinh dòng sông</h2>
+        <p class="campaign-location">Sông Sài Gòn · Công viên Bến Bạch Đằng</p>
+        <p class="campaign-time">
+          <time datetime="2027-01-10">Chủ nhật, 10/01/2027</time> từ
+          <time datetime="2027-01-10T07:00:00+07:00">07:00</time> đến
+          <time datetime="2027-01-10T09:00:00+07:00">09:00</time>
+        </p>
+      </div>
+
+      <div class="campaign-actions">
+        <details class="campaign-details">
+          <summary>Chi tiết</summary>
+          <div class="campaign-content">
+            <p>Cùng nhặt chai và túi nhựa trên lối đi ven sông trước khi chúng trôi xuống nước.</p>
+            <p><strong>Điểm hẹn</strong>: Gặp nhóm ở phía cột cờ Thủ Ngữ, dọc đường Tôn Đức Thắng.</p>
+            <a href="contact.html#ben-bach-dang">Xem bản đồ Công viên Bến Bạch Đằng</a>
+            <table class="campaign-schedule">
+              <caption>Lịch trình ngày 10/01/2027</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Thời gian</th>
+                  <th scope="col">Hoạt động</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">07:00–07:15</th>
+                  <td>Điểm danh ở bàn Xanh, nhận găng tay và kẹp gắp.</td>
+                </tr>
+                <tr>
+                  <th scope="row">07:15–08:30</th>
+                  <td>Chia nhóm nhặt chai, nắp và túi nhựa trên lối đi ven sông.</td>
+                </tr>
+                <tr>
+                  <th scope="row">08:30–09:00</th>
+                  <td>Tách chai nhựa khỏi rác lẫn tạp chất, cân từng nhóm và ghi kết quả.</td>
+                </tr>
+              </tbody>
+            </table>
+            <h3>Chuẩn bị tham gia</h3>
+            <ul>
+              <li><strong>Quy mô dự kiến</strong>: 40 người.</li>
+              <li><strong>Độ tuổi</strong>: Từ 12 tuổi. Bạn dưới 18 tuổi đi cùng người lớn và hỗ trợ phân loại tại bàn.</li>
+              <li>Mang bình nước cá nhân và đội mũ. Chỉ thu gom trên lối đi, không trèo qua lan can.</li>
+            </ul>
+          </div>
+        </details>
+        <a class="campaign-register" href="contact.html#dang-ky">Tham gia ngay</a>
+      </div>
+
+      <div class="campaign-gallery" role="group" aria-label="Ảnh minh họa khu vực Sông Sài Gòn">
+        <img
+          src="images/song-sai-gon-toan-canh.jpg"
+          alt="Toàn cảnh sông Sài Gòn và hai bờ thành phố nhìn từ trên cao"
+          width="300" height="225"
+        />
+        <img
+          src="images/song-sai-gon-ven-bo.jpeg"
+          alt="Túi nhựa và hộp xốp mắc trong đám lục bình sát bờ sông"
+          width="300" height="200" loading="lazy"
+        />
+        <img
+          src="images/song-sai-gon-landmark.jpg"
+          alt="Rác nhựa dọc bờ sông nhìn về phía tòa nhà Landmark 81"
+          width="300" height="200" loading="lazy"
+        />
+      </div>
+    </article>
+
+    <article class="campaign" id="kenh-nhieu-loc" aria-labelledby="ten-kenh-nhieu-loc">
+      <div class="campaign-info">
+        <h2 id="ten-kenh-nhieu-loc">Vì một dòng kênh xanh</h2>
+        <p class="campaign-location">Kênh Nhiêu Lộc – Thị Nghè · Cầu Kiệu</p>
+        <p class="campaign-time">
+          <time datetime="2027-01-17">Chủ nhật, 17/01/2027</time> từ
+          <time datetime="2027-01-17T07:00:00+07:00">07:00</time> đến
+          <time datetime="2027-01-17T09:30:00+07:00">09:30</time>
+        </p>
+      </div>
+
+      <div class="campaign-actions">
+        <details class="campaign-details">
+          <summary>Chi tiết</summary>
+          <div class="campaign-content">
+            <p>Tìm những đoạn rác thường dồn lại dọc bờ kênh để nhóm lên lịch thu gom lần sau.</p>
+            <p><strong>Điểm hẹn</strong>: Gặp nhóm trên lối đi bộ dọc đường Hoàng Sa, cạnh chân cầu Kiệu.</p>
+            <a href="contact.html#cau-kieu">Xem bản đồ Cầu Kiệu</a>
+            <table class="campaign-schedule">
+              <caption>Lịch trình ngày 17/01/2027</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Thời gian</th>
+                  <th scope="col">Hoạt động</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">07:00–07:20</th>
+                  <td>Gặp điều phối viên, nhận dụng cụ và chọn đoạn đường phụ trách.</td>
+                </tr>
+                <tr>
+                  <th scope="row">07:20–08:45</th>
+                  <td>Nhặt bao bì và chai nhựa dọc đường Hoàng Sa, đánh dấu nơi có nhiều rác.</td>
+                </tr>
+                <tr>
+                  <th scope="row">08:45–09:30</th>
+                  <td>Phân loại tại bàn, cân rác và bàn giao túi đã buộc kín.</td>
+                </tr>
+              </tbody>
+            </table>
+            <h3>Chuẩn bị tham gia</h3>
+            <ul>
+              <li><strong>Quy mô dự kiến</strong>: 30 người.</li>
+              <li><strong>Độ tuổi</strong>: Từ 16 tuổi. Bạn dưới 18 tuổi cần có người lớn đi cùng.</li>
+              <li>Đi giày kín mũi và mang bình nước. Làm việc ở phía trong lan can, không xuống kênh.</li>
+            </ul>
+          </div>
+        </details>
+        <a class="campaign-register" href="contact.html#dang-ky">Tham gia ngay</a>
+      </div>
+
+      <div class="campaign-gallery" role="group" aria-label="Ảnh minh họa khu vực Kênh Nhiêu Lộc – Thị Nghè">
+        <img
+          src="images/nhieu-loc-mat-kenh.jpg"
+          alt="Rác nổi dọc bờ kênh Nhiêu Lộc – Thị Nghè bên hàng cây"
+          width="300" height="225" loading="lazy"
+        />
+        <img
+          src="images/nhieu-loc-vot-rac.jpg"
+          alt="Nhóm mặc áo phao dùng vợt gom rác trên kênh"
+          width="300" height="200" loading="lazy"
+        />
+        <img
+          src="images/nhieu-loc-luc-binh.jpg"
+          alt="Nhân viên môi trường thu gom chai nhựa mắc trong lục bình"
+          width="300" height="225" loading="lazy"
+        />
+        <img
+          src="images/nhieu-loc-thu-gom.jpg"
+          alt="Công nhân chuyển rác từ mặt kênh lên thuyền chuyên dụng"
+          width="300" height="188" loading="lazy"
+        />
+      </div>
+    </article>
+
+    <article class="campaign" id="bien-can-gio" aria-labelledby="ten-bien-can-gio">
+      <div class="campaign-info">
+        <h2 id="ten-bien-can-gio">Trả xanh cho biển</h2>
+        <p class="campaign-location">Biển Cần Giờ · Bãi biển 30/4</p>
+        <p class="campaign-time">
+          <time datetime="2027-01-24">Chủ nhật, 24/01/2027</time> từ
+          <time datetime="2027-01-24T06:30:00+07:00">06:30</time> đến
+          <time datetime="2027-01-24T09:30:00+07:00">09:30</time>
+        </p>
+      </div>
+
+      <div class="campaign-actions">
+        <details class="campaign-details">
+          <summary>Chi tiết</summary>
+          <div class="campaign-content">
+            <p>Thu gom bao bì nhựa trên bãi cát và ghi lại những loại rác xuất hiện nhiều nhất.</p>
+            <p><strong>Điểm hẹn</strong>: Gặp nhóm tại bàn Xanh ở lối xuống bãi biển 30/4, phía đường Thạnh Thới.</p>
+            <a href="contact.html#bai-bien-30-4">Xem bản đồ Bãi biển 30/4</a>
+            <table class="campaign-schedule">
+              <caption>Lịch trình ngày 24/01/2027</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Thời gian</th>
+                  <th scope="col">Hoạt động</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">06:30–06:50</th>
+                  <td>Điểm danh, nhận bao đựng rác và nghe hướng dẫn chia khu vực.</td>
+                </tr>
+                <tr>
+                  <th scope="row">06:50–08:30</th>
+                  <td>Thu gom chai nhựa, túi và mảnh xốp trên dải cát khô theo từng nhóm.</td>
+                </tr>
+                <tr>
+                  <th scope="row">08:30–09:30</th>
+                  <td>Tách rác có thể tái chế, cân từng loại và chuyển về điểm tập kết.</td>
+                </tr>
+              </tbody>
+            </table>
+            <h3>Chuẩn bị tham gia</h3>
+            <ul>
+              <li><strong>Quy mô dự kiến</strong>: 50 người.</li>
+              <li><strong>Độ tuổi</strong>: Từ 18 tuổi.</li>
+              <li>Mang mũ, nước uống và giày kín mũi. Đi cùng nhóm trên cát khô, tránh các bãi đá trơn.</li>
+            </ul>
+          </div>
+        </details>
+        <a class="campaign-register" href="contact.html#dang-ky">Tham gia ngay</a>
+      </div>
+
+      <div class="campaign-gallery" role="group" aria-label="Ảnh minh họa khu vực Biển Cần Giờ">
+        <img
+          src="images/can-gio-tinh-nguyen.jpg"
+          alt="Tình nguyện viên áo vàng nhặt rác dọc bờ biển"
+          width="300" height="200" loading="lazy"
+        />
+        <img
+          src="images/can-gio-bao-bi.webp"
+          alt="Túi nhựa và bao bì dạt vào mép nước"
+          width="300" height="225" loading="lazy"
+        />
+        <img
+          src="images/can-gio-don-rac.jpg"
+          alt="Nhóm thu gom kéo rác mắc trong cành cây ven bờ"
+          width="300" height="200" loading="lazy"
+        />
+        <img
+          src="images/can-gio-bo-bien.webp"
+          alt="Rác nhựa trên bãi biển phía trước bờ kè"
+          width="300" height="200" loading="lazy"
+        />
+      </div>
+    </article>
+
+    <p class="campaign-results">
+      Sau mỗi buổi, nhóm tổng hợp khối lượng nhựa thu được và số người tham gia.
+      <a href="achievements.html">Xem thành tựu của Xanh</a>
+    </p>
+  </main>
+
+  <footer>
+    <div>
+      <a href="index.html">Xanh</a>
+    </div>
+
+    <div>
+      <p><strong>XANH</strong></p>
+      <ul>
+        <li><a href="about.html">Giới Thiệu</a></li>
+        <li><a href="detail.html">Chiến Dịch</a></li>
+        <li><a href="achievements.html">Thành Tựu</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <p><strong>LIÊN HỆ XANH QUA</strong></p>
+      <p>Hotline: <a href="tel:0346563">034 6563</a></p>
+      <p>Email: <a href="mailto:xanh@social.com">xanh@social.com</a></p>
+    </div>
+  </footer>
+    <script src="js/main.js"></script>
+
+</body>
+</html>
