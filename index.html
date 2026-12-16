@@ -1,24 +1,24 @@
 <!doctype html>
 <html lang="vi">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Xanh. — Từ những điều nhỏ bé</title>
-  <link rel="icon" type="image/svg+xml" href="images/logo.svg">
-  <meta name="description" content="Dự án cộng đồng thu gom rác thải nhựa, làm sạch kênh rạch và lan tỏa thói quen sống xanh tại TP. Hồ Chí Minh.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=12">
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg" />
+  <meta name="description" content="Dự án cộng đồng thu gom rác thải nhựa, làm sạch sông ngòi, kênh rạch và bờ biển tại TP. Hồ Chí Minh." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css?v=26" />
   <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
 
   <!-- HEADER -->
-  <header class="site-header">
+  <header id="site-header" class="site-header">
     <div class="container-x header-inner">
-      <a href="index.html" class="brand" aria-label="Trang chủ Xanh">
-        <img src="images/logo.svg" alt="" width="36" height="36">
+      <a href="index.html" class="brand" aria-label="Trang chủ Xanh.">
+        <img src="images/logo.svg" alt="" width="36" height="36" />
         <span>Xanh.</span>
       </a>
 
@@ -34,7 +34,10 @@
 
       <div class="header-actions">
         <a href="contact.html" class="btn-primary hide-xs">Đăng ký ngay</a>
-        <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Mở menu">☰</button>
+        <button id="menu-toggle" type="button" class="menu-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Mở menu">
+          <svg data-icon-open viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+          <svg data-icon-close viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" hidden aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+        </button>
       </div>
     </div>
 
@@ -53,57 +56,65 @@
   </header>
 
   <main>
-    <!-- 1. HERO BANNER -->
+    <!-- 1. HERO BANNER TRÀN VIỀN -->
     <section class="hero-section">
-      <div class="container-x">
-        <div class="hero-slider reveal">
+      <div class="container-x hero-container">
+        <div class="hero-content reveal">
+          <p class="hero-eyebrow">Dự án cộng đồng · TP. Hồ Chí Minh</p>
+          <h1 class="hero-banner-title">
+            Xanh.<br>
+            <span class="text-accent">Từ những điều nhỏ bé</span>
+          </h1>
+          <p class="hero-banner-desc">
+            Cùng thu gom rác thải nhựa, làm sạch sông ngòi, kênh rạch và bờ biển, lan tỏa thói quen sống xanh bền vững tại TP. Hồ Chí Minh.
+          </p>
 
-          <!-- Ruy-băng góc trên bên phải -->
-          <div class="hero-ribbon" aria-hidden="true">
-            <span>Ra quân</span>
-            <strong>Cuối tuần</strong>
-            <small>07:00 · HCM</small>
-            <span class="ribbon-star">★</span>
+          <div class="hero-btns">
+            <a href="contact.html" class="btn-primary">Đăng ký ngay &rarr;</a>
+            <a href="detail.html" class="btn-outline">Xem chiến dịch</a>
           </div>
 
-          <div class="hero-slide">
-            <div class="hero-slide-text">
-              <h1 class="hero-banner-title">
-                Xanh.<br>
-                <span class="text-accent">Từ những điều nhỏ bé</span>
-              </h1>
-              <p class="hero-banner-desc">
-                Cùng thu gom rác thải nhựa, làm sạch kênh rạch và lan tỏa thói quen sống xanh bền vững tại TP. Hồ Chí Minh.
-              </p>
-              <div class="hero-btns">
-                <a href="contact.html" class="btn-primary">Đăng ký ngay</a>
-                <a href="detail.html" class="btn-outline">Xem chiến dịch</a>
+          <dl class="hero-pillars">
+            <div class="hero-pillar">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/>
+                <path d="m9 12 2 2 4-4"/>
+              </svg>
+              <div>
+                <dt>03 điểm hẹn</dt>
+                <dd>Sông · Kênh · Biển</dd>
               </div>
             </div>
-            <div class="hero-slide-media">
-              <div class="hero-frame">
-                <img src="images/evimage.jpg" alt="Tình nguyện viên Xanh thu gom rác thải nhựa">
-              </div>
-            </div>
-          </div>
 
+            <div class="hero-pillar">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+                <circle cx="9" cy="7" r="4"/>
+                <path d="M22 21v-2a4 4 0 0 0-3-3.87"/>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+              </svg>
+              <div>
+                <dt>150+ tình nguyện viên</dt>
+                <dd>Sinh viên &amp; cư dân</dd>
+              </div>
+            </div>
+
+            <div class="hero-pillar">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/>
+                <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/>
+              </svg>
+              <div>
+                <dt>10+ tấn rác nhựa</dt>
+                <dd>Thu gom &amp; tái chế</dd>
+              </div>
+            </div>
+          </dl>
         </div>
+      </div>
 
-        <!-- Dải số liệu ngay dưới Hero Banner -->
-        <dl class="hero-stats reveal">
-          <div>
-            <dt>Đợt ra quân</dt>
-            <dd>03 điểm hẹn <span class="stat-sub">Tổ chức định kỳ sáng cuối tuần</span></dd>
-          </div>
-          <div>
-            <dt>Cộng đồng tham gia</dt>
-            <dd>150+ tình nguyện viên <span class="stat-sub">Sinh viên và cư dân địa phương</span></dd>
-          </div>
-          <div>
-            <dt>Rác nhựa tái chế</dt>
-            <dd>1.2+ tấn <span class="stat-sub">Phân loại sạch &amp; chuyển giao tái chế</span></dd>
-          </div>
-        </dl>
+      <div class="hero-media">
+        <img src="images/banner.jpg" alt="Tình nguyện viên Xanh thu gom rác thải nhựa" />
       </div>
     </section>
 
@@ -121,38 +132,38 @@
         <div class="cards-3">
           <article class="card reveal">
             <span class="card-icon" aria-hidden="true">01</span>
-            <p class="eyebrow">Quận Bình Thạnh</p>
-            <h3>Kênh Nhiêu Lộc – Thị Nghè</h3>
-            <p>Thu gom chai nhựa, túi nilon dọc tuyến bờ kè và phân loại rác tái chế ngay tại điểm tập kết.</p>
+            <p class="eyebrow">Sông Sài Gòn · Quận 1</p>
+            <h3>Công viên Bến Bạch Đằng</h3>
+            <p>Chiến dịch <strong>Hồi sinh dòng sông</strong>: tập trung tại cột cờ Thủ Ngữ (đường Tôn Đức Thắng), dọn rác ven sông và tiếp nhận chai nhựa PET, nắp chai tách rời.</p>
             <div class="card-meta">
-              <span>Chủ nhật · 07:00</span>
-              <span>35 chỗ trống</span>
+              <span>Chủ nhật, 10/01/2027</span>
+              <span>07:00 – 09:00</span>
             </div>
-            <a href="detail.html#nhieu-loc" class="link-arrow">Xem điểm hẹn</a>
+            <a href="detail.html#song-sai-gon" class="link-arrow">Xem điểm hẹn</a>
           </article>
 
           <article class="card reveal">
             <span class="card-icon" aria-hidden="true">02</span>
-            <p class="eyebrow">Quận Phú Nhuận</p>
-            <h3>Công viên Gia Định</h3>
-            <p>Làm sạch mảng xanh công viên, dọn rác nhựa sau cuối tuần và hướng dẫn phân loại rác tại nguồn.</p>
+            <p class="eyebrow">Kênh Nhiêu Lộc – Thị Nghè · Quận 1 – Phú Nhuận</p>
+            <h3>Cầu Kiệu</h3>
+            <p>Chiến dịch <strong>Vì một dòng kênh xanh</strong>: tập trung dưới chân cầu Kiệu (phía đường Hoàng Sa), làm sạch bờ kênh và nhận chai nhựa PET, HDPE đã rửa sạch.</p>
             <div class="card-meta">
-              <span>Thứ bảy · 07:30</span>
-              <span>28 chỗ trống</span>
+              <span>Chủ nhật, 17/01/2027</span>
+              <span>07:00 – 09:30</span>
             </div>
-            <a href="detail.html#gia-dinh" class="link-arrow">Xem điểm hẹn</a>
+            <a href="detail.html#kenh-nhieu-loc" class="link-arrow">Xem điểm hẹn</a>
           </article>
 
           <article class="card reveal">
             <span class="card-icon" aria-hidden="true">03</span>
-            <p class="eyebrow">Bán đảo Thanh Đa</p>
-            <h3>Bờ kè Thanh Đa</h3>
-            <p>Thu gom rác thải nhựa trôi dạt ven sông Sài Gòn và ghi nhận hiện trạng ô nhiễm theo từng đoạn.</p>
+            <p class="eyebrow">Biển Cần Giờ · Huyện Cần Giờ</p>
+            <h3>Bãi biển 30/4</h3>
+            <p>Chiến dịch <strong>Trả xanh cho biển</strong>: tập trung tại lối xuống bãi biển 30/4 (phía đường Thạnh Thới), thu gom rác ven biển và nhận chai PET, hộp nhựa PP sạch.</p>
             <div class="card-meta">
-              <span>Chủ nhật · 06:45</span>
-              <span>30 chỗ trống</span>
+              <span>Chủ nhật, 24/01/2027</span>
+              <span>06:30 – 09:30</span>
             </div>
-            <a href="detail.html#thanh-da" class="link-arrow">Xem điểm hẹn</a>
+            <a href="detail.html#bien-can-gio" class="link-arrow">Xem điểm hẹn</a>
           </article>
         </div>
       </div>
@@ -179,13 +190,13 @@
           <article class="card reveal">
             <p class="eyebrow">Bước 02 · Thu gom &amp; Phân loại</p>
             <h3>Tách riêng rác nhựa tái chế</h3>
-            <p>Chai nhựa PET, nhựa cứng HDPE và túi nilon sạch được tách riêng khỏi rác hữu cơ để nâng cao tỷ lệ tái chế thực tế.</p>
+            <p>Chai nhựa PET, nắp chai rời, nhựa cứng HDPE và hộp thực phẩm PP sạch được phân loại đúng nhóm ngay tại điểm tập kết.</p>
           </article>
 
           <article class="card reveal">
-            <p class="eyebrow">Bước 03 · Chuyển giao</p>
-            <h3>Cân đo và bàn giao đơn vị xử lý</h3>
-            <p>Khối lượng rác thu gom sau mỗi buổi đều được cân đối chiếu công khai và chuyển đến cơ sở tái chế hợp chuẩn.</p>
+            <p class="eyebrow">Bước 03 · Chuyển giao &amp; Giám sát</p>
+            <h3>Bàn giao xử lý &amp; kiểm tra sau 2 tuần</h3>
+            <p>Rác nhựa sau thu gom được chuyển đến đơn vị tái chế hợp chuẩn, đồng thời điểm dọn được kiểm tra lại sau hai tuần để giữ cảnh quan sạch đẹp.</p>
           </article>
         </div>
       </div>
@@ -204,17 +215,17 @@
 
         <div class="cards-3">
           <article class="card reveal">
-            <blockquote class="card-quote">“Chỉ mất một buổi sáng cuối tuần nhưng nhìn đoạn bờ kè sạch hẳn rác nhựa, ai cũng thấy công sức bỏ ra rất xứng đáng.”</blockquote>
+            <blockquote class="card-quote">“Chỉ mất một buổi sáng cuối tuần nhưng nhìn đoạn bờ sông Bến Bạch Đằng và lòng kênh sạch hẳn rác nhựa, ai cũng thấy công sức bỏ ra rất xứng đáng.”</blockquote>
             <p class="card-author"><strong>Minh Anh</strong> · <span>Tình nguyện viên đợt 03</span></p>
           </article>
 
           <article class="card reveal">
-            <blockquote class="card-quote">“Nhóm chuẩn bị găng tay, kẹp gắp rất chu đáo và hướng dẫn phân loại từng loại nhựa rõ ràng ngay từ đầu buổi.”</blockquote>
+            <blockquote class="card-quote">“Nhóm chuẩn bị găng tay, kẹp gắp rất chu đáo và hướng dẫn phân loại rõ từng loại nhựa PET, HDPE, PP ngay tại điểm tập trung.”</blockquote>
             <p class="card-author"><strong>Hoàng Nam</strong> · <span>Sinh viên tại Thủ Đức</span></p>
           </article>
 
           <article class="card reveal">
-            <blockquote class="card-quote">“Từ khi đi cùng Xanh, mình bắt đầu giữ thói quen mang bình nước cá nhân và rửa sạch chai nhựa trước khi bỏ thùng.”</blockquote>
+            <blockquote class="card-quote">“Từ khi đi dọn rác ven kênh và bãi biển cùng Xanh, mình giữ thói quen mang bình nước cá nhân và rửa sạch hộp nhựa trước khi phân loại.”</blockquote>
             <p class="card-author"><strong>Thu Thảo</strong> · <span>Thành viên cộng đồng Xanh</span></p>
           </article>
         </div>
@@ -243,8 +254,12 @@
   <footer class="site-footer">
     <div class="container-x footer-grid">
       <div>
-        <a href="index.html" class="footer-brand">Xanh.</a>
-        <p class="footer-about">Dự án cộng đồng thu gom rác thải nhựa, làm sạch kênh rạch và lan tỏa thói quen sống xanh tại TP. Hồ Chí Minh.</p>
+        <a href="index.html" class="footer-brand" aria-label="Trang chủ Xanh.">
+          <img src="images/logo.svg" alt="" width="32" height="32" />
+          <span>Xanh.</span>
+        </a>
+        <p class="footer-about">Dự án cộng đồng thu gom rác thải nhựa, làm sạch sông ngòi, kênh rạch và bờ biển tại TP. Hồ Chí Minh.</p>
+        <p class="mt-4"><span class="open-badge"><span class="open-dot" aria-hidden="true"></span><span>Ra quân định kỳ cuối tuần</span></span></p>
       </div>
 
       <div>
@@ -276,15 +291,10 @@
     <div class="footer-bottom">
       <div class="container-x footer-bottom-inner">
         <p>&copy; 2026 Xanh. All Rights Reserved.</p>
-        <ul class="footer-socials">
-          <li><a href="detail.html" class="footer-link">Chiến dịch</a></li>
-          <li><a href="achievements.html" class="footer-link">Thành tựu</a></li>
-          <li><a href="contact.html" class="footer-link">Liên hệ</a></li>
-        </ul>
       </div>
     </div>
   </footer>
 
-  <script src="js/main.js?v=12"></script>
+  <script src="js/main.js?v=20"></script>
 </body>
 </html>

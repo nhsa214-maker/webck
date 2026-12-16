@@ -5,11 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Xanh. — Đăng ký &amp; Liên hệ</title>
   <link rel="icon" type="image/svg+xml" href="images/logo.svg" />
-  <meta name="description" content="Đăng ký tham gia tình nguyện viên thu gom rác thải nhựa cùng Xanh hoặc tra cứu địa điểm, giờ nhận nhựa tái chế tại TP.HCM." />
+  <meta name="description" content="Đăng ký tham gia tình nguyện viên thu gom rác thải nhựa cùng Xanh hoặc tra cứu địa điểm, giờ nhận nhựa tái chế tại Sông Sài Gòn, Kênh Nhiêu Lộc và Biển Cần Giờ." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,500..600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" />
-  <link rel="stylesheet" href="css/style.css?v=12" />
+  <link rel="stylesheet" href="css/style.css?v=20" />
   <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
@@ -60,7 +60,7 @@
       <div class="container-x page-hero-inner reveal">
         <p class="eyebrow">Đăng ký &amp; Liên hệ · TP. Hồ Chí Minh</p>
         <h1 id="tieu-de-lien-he" class="page-hero-title">Chung tay <em class="text-accent">cùng Xanh.</em></h1>
-        <p class="page-hero-desc">Chọn một buổi thu gom phù hợp với lịch của bạn. Bạn có thể tham gia một mình hoặc rủ thêm bạn bè, người thân cùng góp sức làm sạch kênh rạch và bờ biển.</p>
+        <p class="page-hero-desc">Chọn một buổi thu gom phù hợp với lịch của bạn. Bạn có thể tham gia một mình hoặc rủ thêm bạn bè, người thân cùng góp sức làm sạch sông ngòi, kênh rạch và bờ biển.</p>
         <div class="hero-btns justify-center">
           <a href="#dang-ky" class="btn-primary">Điền phiếu đăng ký</a>
           <a href="#ban-do" class="btn-outline">Xem điểm nhận nhựa</a>
@@ -78,7 +78,7 @@
             <h2 class="contact-card-title">Liên hệ với Xanh</h2>
             <p class="contact-card-desc">Nếu bạn muốn đăng ký theo nhóm đông người, đề xuất điểm thu gom mới hoặc cần hỗ trợ trước buổi ra quân, hãy nhắn cho nhóm qua các kênh bên dưới.</p>
 
-            <a href="detail.html" class="btn-outline-light mt-6">Xem lịch và yêu cầu độ tuổi &rarr;</a>
+            <a href="detail.html" class="btn-outline-light mt-6">Xem chi tiết lịch trình chiến dịch &rarr;</a>
           </div>
 
           <address class="contact-methods">
@@ -92,7 +92,7 @@
             </div>
             <div class="contact-method-item">
               <span class="contact-label">Khu vực hoạt động</span>
-              <span class="contact-value-text">Sông Sài Gòn · Kênh Nhiêu Lộc · Cần Giờ</span>
+              <span class="contact-value-text">Sông Sài Gòn · Kênh Nhiêu Lộc · Biển Cần Giờ</span>
             </div>
           </address>
         </aside>
@@ -135,9 +135,9 @@
                 <label for="chien-dich">Chiến dịch *</label>
                 <select id="chien-dich" name="chien-dich" required>
                   <option value="">Chọn một buổi thu gom</option>
-                  <option value="song-sai-gon">10/01/2027 – Hồi sinh dòng sông</option>
-                  <option value="kenh-nhieu-loc">17/01/2027 – Vì một dòng kênh xanh</option>
-                  <option value="bien-can-gio">24/01/2027 – Trả xanh cho biển</option>
+                  <option value="song-sai-gon">Chủ nhật, 10/01/2027 (07:00–09:00) – Hồi sinh dòng sông</option>
+                  <option value="kenh-nhieu-loc">Chủ nhật, 17/01/2027 (07:00–09:30) – Vì một dòng kênh xanh</option>
+                  <option value="bien-can-gio">Chủ nhật, 24/01/2027 (06:30–09:30) – Trả xanh cho biển</option>
                 </select>
               </div>
 
@@ -157,7 +157,7 @@
 
             <div class="form-consent">
               <input type="checkbox" id="dong-y" name="dong-y" required />
-              <label for="dong-y">Tôi đã đọc yêu cầu về độ tuổi và đồng ý làm theo hướng dẫn của ban tổ chức. *</label>
+              <label for="dong-y">Tôi đã đọc thông tin chiến dịch và đồng ý làm theo hướng dẫn của ban tổ chức. *</label>
             </div>
 
             <button type="submit" class="btn-primary w-full">Đăng ký ngay &rarr;</button>
@@ -167,6 +167,7 @@
     </section>
 
     <!-- 3. ĐIỂM HẸN VÀ GIỜ NHẬN NHỰA -->
+    <span id="meeting-points" aria-hidden="true"></span>
     <section class="section-cream meeting-points" id="ban-do" tabindex="-1" aria-labelledby="tieu-de-ban-do">
       <div class="container-x">
         <div class="section-head reveal">
@@ -180,7 +181,7 @@
             <ul>
               <li><a href="#ben-bach-dang">Sông Sài Gòn – Bến Bạch Đằng</a></li>
               <li><a href="#cau-kieu">Kênh Nhiêu Lộc – Cầu Kiệu</a></li>
-              <li><a href="#bai-bien-30-4">Cần Giờ – Bãi biển 30/4</a></li>
+              <li><a href="#bai-bien-30-4">Biển Cần Giờ – Bãi biển 30/4</a></li>
             </ul>
           </nav>
         </div>
@@ -190,8 +191,8 @@
           <ul class="plastic-list">
             <li>Cả ba điểm đều nhận <strong>chai nước PET</strong> đã rửa sạch.</li>
             <li>Mang <strong>nắp chai</strong> đã tách riêng đến <a href="#ben-bach-dang" class="inline-link">Bến Bạch Đằng</a>.</li>
-            <li>Mang <strong>chai nhựa HDPE</strong> đã rửa sạch đến <a href="#cau-kieu" class="inline-link">cầu Kiệu</a>.</li>
-            <li>Mang <strong>hộp thực phẩm bằng nhựa PP</strong> đã làm sạch đến <a href="#bai-bien-30-4" class="inline-link">bãi biển 30/4</a>.</li>
+            <li>Mang <strong>chai nhựa HDPE</strong> đã rửa sạch đến <a href="#cau-kieu" class="inline-link">Cầu Kiệu</a>.</li>
+            <li>Mang <strong>hộp thực phẩm bằng nhựa PP</strong> đã làm sạch đến <a href="#bai-bien-30-4" class="inline-link">Bãi biển 30/4</a>.</li>
           </ul>
         </details>
 
@@ -200,11 +201,11 @@
           <!-- Địa điểm 1 -->
           <article class="location-card reveal" id="ben-bach-dang" aria-labelledby="ten-ben-bach-dang">
             <div class="location-card-head">
-              <span class="level-badge">10/01/2027</span>
+              <span class="level-badge">Chủ nhật, 10/01/2027</span>
               <a href="detail.html#song-sai-gon" class="location-campaign-link">Hồi sinh dòng sông &rarr;</a>
             </div>
             <h3 id="ten-ben-bach-dang" class="location-title">Công viên Bến Bạch Đằng</h3>
-            <p class="location-area">Khu vực Sông Sài Gòn</p>
+            <p class="location-area">Sông Sài Gòn · Quận 1</p>
 
             <ul class="location-specs">
               <li><strong>Tình nguyện viên:</strong> Tập trung lúc 07:00 tại cột cờ Thủ Ngữ, đường Tôn Đức Thắng.</li>
@@ -213,7 +214,7 @@
             </ul>
 
             <iframe
-              title="Bản đồ khu vực Công viên Bến Bạch Đằng, TP.HCM"
+              title="Bản đồ khu vực Công viên Bến Bạch Đằng, Quận 1, TP.HCM"
               src="https://maps.google.com/maps?q=C%E1%BB%99t%20c%E1%BB%9D%20Th%E1%BB%A7%20Ng%E1%BB%AF%2C%20B%E1%BA%BFn%20B%E1%BA%A1ch%20%C4%90%E1%BA%B1ng%2C%20TP.%20H%E1%BB%93%20Ch%C3%AD%20Minh&amp;t=&amp;z=16&amp;ie=UTF8&amp;iwloc=&amp;output=embed"
               width="300" height="240" loading="lazy"
               referrerpolicy="no-referrer-when-downgrade" allowfullscreen>
@@ -227,11 +228,11 @@
           <!-- Địa điểm 2 -->
           <article class="location-card reveal" id="cau-kieu" aria-labelledby="ten-cau-kieu">
             <div class="location-card-head">
-              <span class="level-badge">17/01/2027</span>
+              <span class="level-badge">Chủ nhật, 17/01/2027</span>
               <a href="detail.html#kenh-nhieu-loc" class="location-campaign-link">Vì một dòng kênh xanh &rarr;</a>
             </div>
             <h3 id="ten-cau-kieu" class="location-title">Cầu Kiệu</h3>
-            <p class="location-area">Khu vực Kênh Nhiêu Lộc – Thị Nghè</p>
+            <p class="location-area">Kênh Nhiêu Lộc – Thị Nghè · Quận 1 – Phú Nhuận</p>
 
             <ul class="location-specs">
               <li><strong>Tình nguyện viên:</strong> Tập trung lúc 07:00 trên lối đi bộ dưới chân cầu Kiệu, phía đường Hoàng Sa.</li>
@@ -240,7 +241,7 @@
             </ul>
 
             <iframe
-              title="Bản đồ khu vực Cầu Kiệu, TP.HCM"
+              title="Bản đồ khu vực Cầu Kiệu, Quận 1 – Phú Nhuận, TP.HCM"
               src="https://maps.google.com/maps?q=C%E1%BA%A7u%20Ki%E1%BB%87u%2C%20TP.%20H%E1%BB%93%20Ch%C3%AD%20Minh&amp;t=&amp;z=16&amp;ie=UTF8&amp;iwloc=&amp;output=embed"
               width="300" height="240" loading="lazy"
               referrerpolicy="no-referrer-when-downgrade" allowfullscreen>
@@ -254,11 +255,11 @@
           <!-- Địa điểm 3 -->
           <article class="location-card reveal" id="bai-bien-30-4" aria-labelledby="ten-bai-bien-30-4">
             <div class="location-card-head">
-              <span class="level-badge">24/01/2027</span>
+              <span class="level-badge">Chủ nhật, 24/01/2027</span>
               <a href="detail.html#bien-can-gio" class="location-campaign-link">Trả xanh cho biển &rarr;</a>
             </div>
             <h3 id="ten-bai-bien-30-4" class="location-title">Bãi biển 30/4</h3>
-            <p class="location-area">Khu vực Biển Cần Giờ</p>
+            <p class="location-area">Biển Cần Giờ · Huyện Cần Giờ</p>
 
             <ul class="location-specs">
               <li><strong>Tình nguyện viên:</strong> Tập trung lúc 06:30 tại lối xuống bãi biển 30/4, phía đường Thạnh Thới.</li>
@@ -267,7 +268,7 @@
             </ul>
 
             <iframe
-              title="Bản đồ khu vực Bãi biển 30/4, TP.HCM"
+              title="Bản đồ khu vực Bãi biển 30/4, Huyện Cần Giờ, TP.HCM"
               src="https://maps.google.com/maps?q=B%C3%A3i%20bi%E1%BB%83n%2030%2F4%2C%20C%E1%BA%A7n%20Gi%E1%BB%9D%2C%20TP.%20H%E1%BB%93%20Ch%C3%AD%20Minh&amp;t=&amp;z=16&amp;ie=UTF8&amp;iwloc=&amp;output=embed"
               width="300" height="240" loading="lazy"
               referrerpolicy="no-referrer-when-downgrade" allowfullscreen>
@@ -293,7 +294,7 @@
           <img src="images/logo.svg" alt="" width="32" height="32" />
           <span>Xanh.</span>
         </a>
-        <p class="footer-about">Dự án cộng đồng thu gom rác thải nhựa, làm sạch kênh rạch và lan tỏa thói quen sống xanh tại TP. Hồ Chí Minh.</p>
+        <p class="footer-about">Dự án cộng đồng thu gom rác thải nhựa, làm sạch sông ngòi, kênh rạch và bờ biển tại TP. Hồ Chí Minh.</p>
         <p class="mt-4"><span class="open-badge"><span class="open-dot" aria-hidden="true"></span><span>Ra quân định kỳ cuối tuần</span></span></p>
       </div>
 
@@ -326,15 +327,10 @@
     <div class="footer-bottom">
       <div class="container-x footer-bottom-inner">
         <p>&copy; 2026 Xanh. All Rights Reserved.</p>
-        <ul class="footer-socials">
-          <li><a href="detail.html" class="footer-link">Chiến dịch</a></li>
-          <li><a href="achievements.html" class="footer-link">Thành tựu</a></li>
-          <li><a href="contact.html" class="footer-link">Liên hệ</a></li>
-        </ul>
       </div>
     </div>
   </footer>
 
-  <script src="js/main.js?v=12"></script>
+  <script src="js/main.js?v=20"></script>
 </body>
 </html>
