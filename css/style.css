@@ -323,7 +323,7 @@ header:not(:has(.header-inner)) nav a[aria-current="page"]::after {
 .link-arrow:hover { gap: 0.75rem; color: var(--celadon-text); }
 
 /* ==========================================================================
-   5. HERO BANNER (TRANG CHỦ — TRÀN VIỀN & HÒA TAN LIỀN MẠCH)
+   5. HERO BANNER (TRANG CHỦ — NỀN PHỦ MOBILE & HÒA TAN MỀM DESKTOP)
    ========================================================================== */
 .eyebrow {
   font-size: 0.75rem;
@@ -383,7 +383,7 @@ header:not(:has(.header-inner)) nav a[aria-current="page"]::after {
 }
 
 .hero-content {
-  padding: 3rem 0 2rem;
+  padding: 2.75rem 0 3.5rem;
 }
 @media (min-width: 960px) {
   .hero-content {
@@ -415,7 +415,12 @@ header:not(:has(.header-inner)) nav a[aria-current="page"]::after {
   max-width: 31rem;
   font-size: 1rem;
   line-height: 1.65;
-  color: var(--color-mute);
+  color: var(--deep-teal);
+}
+@media (min-width: 960px) {
+  .hero-banner-desc {
+    color: var(--color-mute);
+  }
 }
 
 .hero-btns {
@@ -470,20 +475,23 @@ header:not(:has(.header-inner)) nav a[aria-current="page"]::after {
   .hero-pillar svg { margin-bottom: 0; flex-shrink: 0; }
 }
 
-/* Ảnh bên phải sắc nét sát thanh menu trên, tan mờ sang trái và xuống nền dưới */
+/* Ảnh phủ toàn khung làm bìa sau chữ trên điện thoại; tan rộng mượt trên laptop */
 .hero-media {
-  position: relative;
+  position: absolute;
+  inset: 0;
   width: 100%;
-  height: 300px;
+  height: 100%;
+  z-index: 1;
+  pointer-events: none;
 }
 .hero-media::after {
   content: "";
   position: absolute;
   inset: 0;
   background: linear-gradient(
-    to bottom,
-    rgba(220, 226, 200, 0) 68%,
-    rgba(220, 226, 200, 0.72) 88%,
+    180deg,
+    rgba(242, 245, 235, 0.84) 0%,
+    rgba(238, 242, 230, 0.76) 68%,
     var(--color-shell) 100%
   );
   pointer-events: none;
@@ -497,16 +505,45 @@ header:not(:has(.header-inner)) nav a[aria-current="page"]::after {
 }
 @media (min-width: 960px) {
   .hero-media {
-    position: absolute;
-    top: 0;
-    right: 0;
-    bottom: 0;
-    width: 54%;
-    height: 100%;
-    z-index: 1;
-    pointer-events: none;
-    -webkit-mask-image: linear-gradient(to right, transparent 0%, rgba(0, 0, 0, 0.72) 18%, #000 38%);
-    mask-image: linear-gradient(to right, transparent 0%, rgba(0, 0, 0, 0.72) 18%, #000 38%);
+    left: auto;
+    width: 70%;
+    -webkit-mask-image: linear-gradient(
+      to right,
+      transparent 0%,
+      rgba(0, 0, 0, 0.06) 14%,
+      rgba(0, 0, 0, 0.24) 28%,
+      rgba(0, 0, 0, 0.56) 42%,
+      rgba(0, 0, 0, 0.86) 56%,
+      #000 70%
+    );
+    mask-image: linear-gradient(
+      to right,
+      transparent 0%,
+      rgba(0, 0, 0, 0.06) 14%,
+      rgba(0, 0, 0, 0.24) 28%,
+      rgba(0, 0, 0, 0.56) 42%,
+      rgba(0, 0, 0, 0.86) 56%,
+      #000 70%
+    );
+  }
+  .hero-media img {
+    filter: saturate(0.86) brightness(1.03) contrast(0.96);
+  }
+  .hero-media::after {
+    background:
+      linear-gradient(
+        to right,
+        #eef2e6 0%,
+        rgba(238, 242, 230, 0.5) 20%,
+        rgba(238, 242, 230, 0.12) 38%,
+        rgba(238, 242, 230, 0) 55%
+      ),
+      linear-gradient(
+        to bottom,
+        rgba(220, 226, 200, 0) 70%,
+        rgba(220, 226, 200, 0.72) 89%,
+        var(--color-shell) 100%
+      );
   }
 }
 /* ==========================================================================
@@ -1326,10 +1363,11 @@ header:not(:has(.header-inner)) nav a[aria-current="page"]::after {
 
 .form-row-2 {
   display: grid;
-  gap: 1.125rem;
+  gap: 0 1.125rem;
 }
 @media (min-width: 640px) {
   .form-row-2 { grid-template-columns: 1fr 1fr; }
+  .registration-form .form-row-2:has(select) { grid-template-columns: 1fr; }
 }
 .form-field { margin-bottom: 1.125rem; }
 label {
@@ -1348,6 +1386,9 @@ input[type="text"], input[type="tel"], input[type="email"], input[type="number"]
   background-color: var(--beige-elevated);
   color: var(--deep-teal);
   font: 500 0.95rem var(--font-sans);
+}
+textarea {
+  resize: none;
 }
 input:focus, select:focus, textarea:focus {
   outline: none;
@@ -1533,7 +1574,6 @@ iframe {
   margin-top: 2.5rem;
   text-align: center;
 }
-
 /* ==========================================================================
    11. FOOTER (Deep Teal #0F3F3F + Celadon #B6D298 + Beige #DCE2C8 + Logo)
    ========================================================================== */
